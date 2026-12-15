@@ -1,0 +1,1522 @@
+[
+ {
+  "id": "la/i-beachshore",
+  "file": "tiles/la/i-beachshore.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/i-cliff",
+  "file": "tiles/la/i-cliff.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/i-dirt",
+  "file": "tiles/la/i-dirt.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/i-la-boardwalk",
+  "file": "tiles/la/i-la-boardwalk.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/i-la-hillroad",
+  "file": "tiles/la/i-la-hillroad.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/i-la-jumpramp",
+  "file": "tiles/la/i-la-jumpramp.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/i-la-pier-deck",
+  "file": "tiles/la/i-la-pier-deck.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/i-la-pier-deck-worn",
+  "file": "tiles/la/i-la-pier-deck-worn.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/i-la-wash-bank",
+  "file": "tiles/la/i-la-wash-bank.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/i-la-wash-bank-e",
+  "file": "tiles/la/i-la-wash-bank-e.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/i-la-wash-bank-ground",
+  "file": "tiles/la/i-la-wash-bank-ground.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/i-la-wash-floor",
+  "file": "tiles/la/i-la-wash-floor.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/i-la-wash-floor-dry",
+  "file": "tiles/la/i-la-wash-floor-dry.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/i-la-wash-floor-smooth",
+  "file": "tiles/la/i-la-wash-floor-smooth.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/i-la-wash-ford",
+  "file": "tiles/la/i-la-wash-ford.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/i-roadtunnel",
+  "file": "tiles/la/i-roadtunnel.png",
+  "size": [
+   64,
+   128
+  ]
+ },
+ {
+  "id": "la/i-rocks",
+  "file": "tiles/la/i-rocks.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/i-slope",
+  "file": "tiles/la/i-slope.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/x-avenue-corner",
+  "file": "tiles/la/x-avenue-corner.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "la/x-avenue-street-cross",
+  "file": "tiles/la/x-avenue-street-cross.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "la/x-avenue-t",
+  "file": "tiles/la/x-avenue-t.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "la/x-beach-inner",
+  "file": "tiles/la/x-beach-inner.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/x-beach-outer",
+  "file": "tiles/la/x-beach-outer.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/x-la-avenue",
+  "file": "tiles/la/x-la-avenue.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "la/x-la-avenue-cross",
+  "file": "tiles/la/x-la-avenue-cross.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "la/x-la-avenue-ford",
+  "file": "tiles/la/x-la-avenue-ford.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "la/x-la-avenue-street-t",
+  "file": "tiles/la/x-la-avenue-street-t.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "la/x-la-dirt-dry",
+  "file": "tiles/la/x-la-dirt-dry.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/x-la-grass",
+  "file": "tiles/la/x-la-grass.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/x-la-grass-b",
+  "file": "tiles/la/x-la-grass-b.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/x-la-lot",
+  "file": "tiles/la/x-la-lot.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/x-la-pavement",
+  "file": "tiles/la/x-la-pavement.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/x-la-pavement-b",
+  "file": "tiles/la/x-la-pavement-b.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/x-la-pavement-c",
+  "file": "tiles/la/x-la-pavement-c.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/x-la-plaza",
+  "file": "tiles/la/x-la-plaza.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/x-la-port-apron",
+  "file": "tiles/la/x-la-port-apron.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/x-la-street",
+  "file": "tiles/la/x-la-street.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/x-la-water",
+  "file": "tiles/la/x-la-water.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "la/x-sand",
+  "file": "tiles/la/x-sand.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/i-nyc-pond-ice",
+  "file": "tiles/nyc/i-nyc-pond-ice.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/i-nyc-pond-shore",
+  "file": "tiles/nyc/i-nyc-pond-shore.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/i-nyc-pond-shore-corner",
+  "file": "tiles/nyc/i-nyc-pond-shore-corner.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/i-snowground",
+  "file": "tiles/nyc/i-snowground.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/i-snowroad",
+  "file": "tiles/nyc/i-snowroad.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/nyc-ave-cross-slush",
+  "file": "tiles/nyc/nyc-ave-cross-slush.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "nyc/nyc-ave-slush",
+  "file": "tiles/nyc/nyc-ave-slush.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "nyc/nyc-ave-slush-corner",
+  "file": "tiles/nyc/nyc-ave-slush-corner.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "nyc/nyc-ave-slush-street-cross",
+  "file": "tiles/nyc/nyc-ave-slush-street-cross.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "nyc/nyc-ave-slush-street-t",
+  "file": "tiles/nyc/nyc-ave-slush-street-t.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "nyc/nyc-ave-slush-t",
+  "file": "tiles/nyc/nyc-ave-slush-t.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "nyc/nyc-bridge-deck-snow",
+  "file": "tiles/nyc/nyc-bridge-deck-snow.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "nyc/nyc-diagonal-ave",
+  "file": "tiles/nyc/nyc-diagonal-ave.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "nyc/nyc-frozen-pond",
+  "file": "tiles/nyc/nyc-frozen-pond.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "nyc/nyc-pier-snow",
+  "file": "tiles/nyc/nyc-pier-snow.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/nyc-redgate-liftspan-2lane",
+  "file": "tiles/nyc/nyc-redgate-liftspan-2lane.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "nyc/nyc-snow-hill",
+  "file": "tiles/nyc/nyc-snow-hill.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/nyc-street-slush",
+  "file": "tiles/nyc/nyc-street-slush.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/nyc-street-slush-b",
+  "file": "tiles/nyc/nyc-street-slush-b.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/nyc-street-slush-corner",
+  "file": "tiles/nyc/nyc-street-slush-corner.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/nyc-street-slush-cross",
+  "file": "tiles/nyc/nyc-street-slush-cross.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/nyc-street-slush-t",
+  "file": "tiles/nyc/nyc-street-slush-t.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/x-nyc-lot",
+  "file": "tiles/nyc/x-nyc-lot.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/x-nyc-park",
+  "file": "tiles/nyc/x-nyc-park.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/x-nyc-park-b",
+  "file": "tiles/nyc/x-nyc-park-b.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/x-nyc-pavement",
+  "file": "tiles/nyc/x-nyc-pavement.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/x-nyc-pavement-b",
+  "file": "tiles/nyc/x-nyc-pavement-b.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/x-nyc-plaza",
+  "file": "tiles/nyc/x-nyc-plaza.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/x-nyc-water",
+  "file": "tiles/nyc/x-nyc-water.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/x-snow-avenue",
+  "file": "tiles/nyc/x-snow-avenue.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "nyc/x-snow-avenue-corner",
+  "file": "tiles/nyc/x-snow-avenue-corner.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "nyc/x-snow-avenue-street-cross",
+  "file": "tiles/nyc/x-snow-avenue-street-cross.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "nyc/x-snow-avenue-street-t",
+  "file": "tiles/nyc/x-snow-avenue-street-t.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "nyc/x-snow-avenue-t",
+  "file": "tiles/nyc/x-snow-avenue-t.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "nyc/x-snow-corner",
+  "file": "tiles/nyc/x-snow-corner.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/x-snow-cross",
+  "file": "tiles/nyc/x-snow-cross.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "nyc/x-snow-t",
+  "file": "tiles/nyc/x-snow-t.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "paris/i-cobble",
+  "file": "tiles/paris/i-cobble.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "paris/i-paris-avenue-wet",
+  "file": "tiles/paris/i-paris-avenue-wet.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "paris/i-paris-avenue-wet-b",
+  "file": "tiles/paris/i-paris-avenue-wet-b.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "paris/i-paris-basin-oct",
+  "file": "tiles/paris/i-paris-basin-oct.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "paris/i-paris-bridge-narrow",
+  "file": "tiles/paris/i-paris-bridge-narrow.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "paris/i-paris-bridge-stone",
+  "file": "tiles/paris/i-paris-bridge-stone.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "paris/i-paris-cobble-cross",
+  "file": "tiles/paris/i-paris-cobble-cross.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "paris/i-paris-cobble-curve",
+  "file": "tiles/paris/i-paris-cobble-curve.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "paris/i-paris-cobble-t",
+  "file": "tiles/paris/i-paris-cobble-t.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "paris/i-paris-gravel-allee",
+  "file": "tiles/paris/i-paris-gravel-allee.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "paris/i-paris-parterre",
+  "file": "tiles/paris/i-paris-parterre.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "paris/i-paris-quay-wall",
+  "file": "tiles/paris/i-paris-quay-wall.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "paris/i-paris-ramp-courtyard",
+  "file": "tiles/paris/i-paris-ramp-courtyard.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "paris/i-paris-star-ring",
+  "file": "tiles/paris/i-paris-star-ring.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "paris/i-tramcorner",
+  "file": "tiles/paris/i-tramcorner.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "paris/i-tramstraight",
+  "file": "tiles/paris/i-tramstraight.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "paris/x-paris-avenue-corner",
+  "file": "tiles/paris/x-paris-avenue-corner.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "paris/x-paris-avenue-corner-b",
+  "file": "tiles/paris/x-paris-avenue-corner-b.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "paris/x-paris-avenue-street-cross",
+  "file": "tiles/paris/x-paris-avenue-street-cross.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "paris/x-paris-avenue-street-cross-b",
+  "file": "tiles/paris/x-paris-avenue-street-cross-b.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "paris/x-paris-avenue-street-t",
+  "file": "tiles/paris/x-paris-avenue-street-t.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "paris/x-paris-avenue-street-t-b",
+  "file": "tiles/paris/x-paris-avenue-street-t-b.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "paris/x-paris-avenue-t",
+  "file": "tiles/paris/x-paris-avenue-t.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "paris/x-paris-avenue-t-b",
+  "file": "tiles/paris/x-paris-avenue-t-b.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "paris/x-paris-lot",
+  "file": "tiles/paris/x-paris-lot.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "paris/x-paris-park",
+  "file": "tiles/paris/x-paris-park.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "paris/x-paris-pavement",
+  "file": "tiles/paris/x-paris-pavement.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "paris/x-paris-plaza",
+  "file": "tiles/paris/x-paris-plaza.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "paris/x-paris-water",
+  "file": "tiles/paris/x-paris-water.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-avenue",
+  "file": "tiles/shared/i-avenue.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-avenuecross",
+  "file": "tiles/shared/i-avenuecross.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "shared/i-breakwater",
+  "file": "tiles/shared/i-breakwater.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-bufferstop",
+  "file": "tiles/shared/i-bufferstop.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-canal",
+  "file": "tiles/shared/i-canal.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-canalcorner",
+  "file": "tiles/shared/i-canalcorner.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-canalt",
+  "file": "tiles/shared/i-canalt.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-doubletrack",
+  "file": "tiles/shared/i-doubletrack.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-grass",
+  "file": "tiles/shared/i-grass.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-helipad",
+  "file": "tiles/shared/i-helipad.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-highway",
+  "file": "tiles/shared/i-highway.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-highwaycurve",
+  "file": "tiles/shared/i-highwaycurve.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "shared/i-highwayramp",
+  "file": "tiles/shared/i-highwayramp.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-levelcrossing",
+  "file": "tiles/shared/i-levelcrossing.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-lockgate",
+  "file": "tiles/shared/i-lockgate.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-marina",
+  "file": "tiles/shared/i-marina.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-opencut",
+  "file": "tiles/shared/i-opencut.png",
+  "size": [
+   64,
+   128
+  ]
+ },
+ {
+  "id": "shared/i-parkinglot",
+  "file": "tiles/shared/i-parkinglot.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-parkpath",
+  "file": "tiles/shared/i-parkpath.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-plaza",
+  "file": "tiles/shared/i-plaza.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-quaywall",
+  "file": "tiles/shared/i-quaywall.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-railbridgesteel",
+  "file": "tiles/shared/i-railbridgesteel.png",
+  "size": [
+   64,
+   128
+  ]
+ },
+ {
+  "id": "shared/i-railcross",
+  "file": "tiles/shared/i-railcross.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-railcurve",
+  "file": "tiles/shared/i-railcurve.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "shared/i-railstraight",
+  "file": "tiles/shared/i-railstraight.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-railswitch",
+  "file": "tiles/shared/i-railswitch.png",
+  "size": [
+   64,
+   128
+  ]
+ },
+ {
+  "id": "shared/i-railyard",
+  "file": "tiles/shared/i-railyard.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "shared/i-river",
+  "file": "tiles/shared/i-river.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "shared/i-roadbridge",
+  "file": "tiles/shared/i-roadbridge.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-roadbridgeramp",
+  "file": "tiles/shared/i-roadbridgeramp.png",
+  "size": [
+   64,
+   128
+  ]
+ },
+ {
+  "id": "shared/i-roadbusstop",
+  "file": "tiles/shared/i-roadbusstop.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-roadcorner",
+  "file": "tiles/shared/i-roadcorner.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-roadcross",
+  "file": "tiles/shared/i-roadcross.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-roadcrosswalk",
+  "file": "tiles/shared/i-roadcrosswalk.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-roadend",
+  "file": "tiles/shared/i-roadend.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-roadparking",
+  "file": "tiles/shared/i-roadparking.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-roadstraight",
+  "file": "tiles/shared/i-roadstraight.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-roadt",
+  "file": "tiles/shared/i-roadt.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-roundabout",
+  "file": "tiles/shared/i-roundabout.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "shared/i-shore",
+  "file": "tiles/shared/i-shore.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-shoreinner",
+  "file": "tiles/shared/i-shoreinner.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-shoreouter",
+  "file": "tiles/shared/i-shoreouter.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-sidewalk",
+  "file": "tiles/shared/i-sidewalk.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-stairs",
+  "file": "tiles/shared/i-stairs.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-transformers",
+  "file": "tiles/shared/i-transformers.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/i-weir",
+  "file": "tiles/shared/i-weir.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "shared/x-path-cross",
+  "file": "tiles/shared/x-path-cross.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/x-quay-inner",
+  "file": "tiles/shared/x-quay-inner.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "shared/x-quay-outer",
+  "file": "tiles/shared/x-quay-outer.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/i-neonstreet",
+  "file": "tiles/tokyo/i-neonstreet.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/i-neonstreet-wet",
+  "file": "tiles/tokyo/i-neonstreet-wet.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/i-viaductcurve",
+  "file": "tiles/tokyo/i-viaductcurve.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "tokyo/tokyo-canal-sakura",
+  "file": "tiles/tokyo/tokyo-canal-sakura.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/tokyo-canalbridge",
+  "file": "tiles/tokyo/tokyo-canalbridge.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/tokyo-neonalley",
+  "file": "tiles/tokyo/tokyo-neonalley.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/tokyo-portapron",
+  "file": "tiles/tokyo/tokyo-portapron.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/tokyo-scramblecross",
+  "file": "tiles/tokyo/tokyo-scramblecross.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "tokyo/tokyo-shrinestreet",
+  "file": "tiles/tokyo/tokyo-shrinestreet.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/tokyo-wetavenue",
+  "file": "tiles/tokyo/tokyo-wetavenue.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-avenue-bridge",
+  "file": "tiles/tokyo/x-avenue-bridge.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-canal-mouth",
+  "file": "tiles/tokyo/x-canal-mouth.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-neon-avenue",
+  "file": "tiles/tokyo/x-neon-avenue.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-neon-avenue-corner",
+  "file": "tiles/tokyo/x-neon-avenue-corner.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "tokyo/x-neon-avenue-street-cross",
+  "file": "tiles/tokyo/x-neon-avenue-street-cross.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-neon-avenue-street-t",
+  "file": "tiles/tokyo/x-neon-avenue-street-t.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-neon-avenue-street-t-wet",
+  "file": "tiles/tokyo/x-neon-avenue-street-t-wet.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-neon-avenue-t",
+  "file": "tiles/tokyo/x-neon-avenue-t.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "tokyo/x-neon-avenue-t-wet",
+  "file": "tiles/tokyo/x-neon-avenue-t-wet.png",
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "tokyo/x-neon-avenue-wet",
+  "file": "tiles/tokyo/x-neon-avenue-wet.png",
+  "size": [
+   128,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-neon-corner",
+  "file": "tiles/tokyo/x-neon-corner.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-neon-corner-wet",
+  "file": "tiles/tokyo/x-neon-corner-wet.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-neon-cross",
+  "file": "tiles/tokyo/x-neon-cross.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-neon-cross-wet",
+  "file": "tiles/tokyo/x-neon-cross-wet.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-neon-t",
+  "file": "tiles/tokyo/x-neon-t.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-neon-t-wet",
+  "file": "tiles/tokyo/x-neon-t-wet.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-tokyo-lot",
+  "file": "tiles/tokyo/x-tokyo-lot.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-tokyo-park",
+  "file": "tiles/tokyo/x-tokyo-park.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-tokyo-park-b",
+  "file": "tiles/tokyo/x-tokyo-park-b.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-tokyo-pavement",
+  "file": "tiles/tokyo/x-tokyo-pavement.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-tokyo-plaza",
+  "file": "tiles/tokyo/x-tokyo-plaza.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-tokyo-plaza-b",
+  "file": "tiles/tokyo/x-tokyo-plaza-b.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-tokyo-portapron-b",
+  "file": "tiles/tokyo/x-tokyo-portapron-b.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-tokyo-portapron-c",
+  "file": "tiles/tokyo/x-tokyo-portapron-c.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-tokyo-water",
+  "file": "tiles/tokyo/x-tokyo-water.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "tokyo/x-viaduct-curve-ne",
+  "file": "tiles/tokyo/x-viaduct-curve-ne.png",
+  "size": [
+   128,
+   128
+  ]
+ }
+]

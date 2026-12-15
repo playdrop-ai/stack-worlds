@@ -1,0 +1,8 @@
+.DS_Store
+build/
+__pycache__/
+.venv/
+node_modules/
+*.pyc
+.ruff_cache/
+.pytest_cache/
