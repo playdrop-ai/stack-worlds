@@ -1,0 +1,20 @@
+{
+  "name": "stack-worlds-gallery",
+  "private": true,
+  "version": "2.0.0",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node bundle.mjs",
+    "check": "node --check src/main.js && node --check src/stage.js && node --check src/palette.js && node --check src/paint.js",
+    "test": "node --test test/*.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "@fontsource-variable/outfit": "5.3.1",
+    "three": "0.181.2"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.3"
+  }
+}

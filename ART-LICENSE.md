@@ -2,7 +2,7 @@
 
 © 2026 PlayDrop Inc. and Stack Worlds contributors
 
-The original art in this repository is offered under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/). The [legal code](https://creativecommons.org/licenses/by/4.0/legalcode.en) is the controlling text. This covers the artwork in `models`, `icons`, `tiles`, `extras`, `masters`, and the example art, plus the corresponding renders and mesh exports provided in our GitHub releases.
+The original art in this repository is offered under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/). The [legal code](https://creativecommons.org/licenses/by/4.0/legalcode.en) is the controlling text. This covers the artwork in `models`, `icons`, `tiles`, `extras`, `masters`, `rigs`, and the example art, plus the corresponding renders and mesh exports provided in our GitHub releases.
 
 You can use, adapt and redistribute the art in personal or commercial projects. Credit the creators, link to the license and indicate changes. Keep the attribution with redistributed packs. A game credits page, an about screen or a README can carry the notice.
 

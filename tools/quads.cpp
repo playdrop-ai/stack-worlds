@@ -9,6 +9,11 @@
 #include <cmath>
 #include <cstdint>
 #include <iostream>
+#ifdef _WIN32
+#include <cstdio>
+#include <fcntl.h>
+#include <io.h>
+#endif
 #include <stdexcept>
 #include <vector>
 using namespace std;
@@ -17,6 +22,11 @@ struct Rectangle {
 };
 static_assert(sizeof(Rectangle) == 9*4);
 int main() try {
+#ifdef _WIN32
+    // Do not rewrite CR/LF or stop at byte 0x1a in either binary stream.
+    _setmode(_fileno(stdin), _O_BINARY);
+    _setmode(_fileno(stdout), _O_BINARY);
+#endif
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
     array<uint32_t,3> size{};

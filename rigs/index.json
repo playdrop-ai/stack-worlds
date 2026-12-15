@@ -1,0 +1,1561 @@
+[
+  {
+    "id": "wildlife/zoo-anteater-pup",
+    "file": "rigs/wildlife/zoo-anteater-pup/rig.json",
+    "parts": 19,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Ants"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-anteater",
+    "file": "rigs/wildlife/zoo-anteater/rig.json",
+    "parts": 19,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Ants"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-bat-fox-kit",
+    "file": "rigs/wildlife/zoo-bat-fox-kit/rig.json",
+    "parts": 21,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "EarSearch"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-bat-fox",
+    "file": "rigs/wildlife/zoo-bat-fox/rig.json",
+    "parts": 21,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "EarSearch"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-bat-ray-pup",
+    "file": "rigs/wildlife/zoo-bat-ray-pup/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Swim",
+      "Sift"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-bat-ray",
+    "file": "rigs/wildlife/zoo-bat-ray/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Swim",
+      "Sift"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-beaver-kit",
+    "file": "rigs/wildlife/zoo-beaver-kit/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Weave"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-beaver",
+    "file": "rigs/wildlife/zoo-beaver/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Weave"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-bison-calf",
+    "file": "rigs/wildlife/zoo-bison-calf/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Dust"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-bison",
+    "file": "rigs/wildlife/zoo-bison/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Dust"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-blacktip-pup",
+    "file": "rigs/wildlife/zoo-blacktip-pup/rig.json",
+    "parts": 6,
+    "clips": [
+      "Idle",
+      "Swim"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-blacktip",
+    "file": "rigs/wildlife/zoo-blacktip/rig.json",
+    "parts": 6,
+    "clips": [
+      "Idle",
+      "Swim"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-bottlenose-calf",
+    "file": "rigs/wildlife/zoo-bottlenose-calf/rig.json",
+    "parts": 6,
+    "clips": [
+      "Idle",
+      "Swim"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-bottlenose",
+    "file": "rigs/wildlife/zoo-bottlenose/rig.json",
+    "parts": 6,
+    "clips": [
+      "Idle",
+      "Swim"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-bullfrog-froglet",
+    "file": "rigs/wildlife/zoo-bullfrog-froglet/rig.json",
+    "parts": 14,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-bullfrog",
+    "file": "rigs/wildlife/zoo-bullfrog/rig.json",
+    "parts": 13,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-capybara-pup",
+    "file": "rigs/wildlife/zoo-capybara-pup/rig.json",
+    "parts": 14,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-capybara",
+    "file": "rigs/wildlife/zoo-capybara/rig.json",
+    "parts": 14,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-cassowary-chick",
+    "file": "rigs/wildlife/zoo-cassowary-chick/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "FruitSearch"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-cassowary",
+    "file": "rigs/wildlife/zoo-cassowary/rig.json",
+    "parts": 14,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "FruitSearch"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-chameleon-hatchling",
+    "file": "rigs/wildlife/zoo-chameleon-hatchling/rig.json",
+    "parts": 18,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-chameleon",
+    "file": "rigs/wildlife/zoo-chameleon/rig.json",
+    "parts": 18,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-cheetah-cub",
+    "file": "rigs/wildlife/zoo-cheetah-cub/rig.json",
+    "parts": 23,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-cheetah",
+    "file": "rigs/wildlife/zoo-cheetah/rig.json",
+    "parts": 23,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-crowned-crane-chick",
+    "file": "rigs/wildlife/zoo-crowned-crane-chick/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-crowned-crane",
+    "file": "rigs/wildlife/zoo-crowned-crane/rig.json",
+    "parts": 14,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-dromedary-calf",
+    "file": "rigs/wildlife/zoo-dromedary-calf/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Fold"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-dromedary",
+    "file": "rigs/wildlife/zoo-dromedary/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Fold"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-dugong-calf",
+    "file": "rigs/wildlife/zoo-dugong-calf/rig.json",
+    "parts": 10,
+    "clips": [
+      "Idle",
+      "Swim",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-dugong",
+    "file": "rigs/wildlife/zoo-dugong/rig.json",
+    "parts": 10,
+    "clips": [
+      "Idle",
+      "Swim",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-elephant-calf",
+    "file": "rigs/wildlife/zoo-elephant-calf/rig.json",
+    "parts": 20,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Splash"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-elephant",
+    "file": "rigs/wildlife/zoo-elephant/rig.json",
+    "parts": 20,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Splash"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-flamingo-chick",
+    "file": "rigs/wildlife/zoo-flamingo-chick/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Stand"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-flamingo",
+    "file": "rigs/wildlife/zoo-flamingo/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Stand"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-gentoo-chick",
+    "file": "rigs/wildlife/zoo-gentoo-chick/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Preen"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-gentoo",
+    "file": "rigs/wildlife/zoo-gentoo/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Preen"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-giant-panda-cub",
+    "file": "rigs/wildlife/zoo-giant-panda-cub/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-giant-panda",
+    "file": "rigs/wildlife/zoo-giant-panda/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-giant-tortoise-hatchling",
+    "file": "rigs/wildlife/zoo-giant-tortoise-hatchling/rig.json",
+    "parts": 15,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Stretch"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-giant-tortoise",
+    "file": "rigs/wildlife/zoo-giant-tortoise/rig.json",
+    "parts": 15,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Stretch"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-giraffe-calf",
+    "file": "rigs/wildlife/zoo-giraffe-calf/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Browse"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-giraffe",
+    "file": "rigs/wildlife/zoo-giraffe/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Browse"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-gorilla-female",
+    "file": "rigs/wildlife/zoo-gorilla-female/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Beat"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-gorilla-infant",
+    "file": "rigs/wildlife/zoo-gorilla-infant/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Beat"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-gorilla",
+    "file": "rigs/wildlife/zoo-gorilla/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Beat"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-green-turtle-hatchling",
+    "file": "rigs/wildlife/zoo-green-turtle-hatchling/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Swim",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-green-turtle",
+    "file": "rigs/wildlife/zoo-green-turtle/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Swim",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-grizzly-cub",
+    "file": "rigs/wildlife/zoo-grizzly-cub/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-grizzly",
+    "file": "rigs/wildlife/zoo-grizzly/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-harbor-seal-pup",
+    "file": "rigs/wildlife/zoo-harbor-seal-pup/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-harbor-seal",
+    "file": "rigs/wildlife/zoo-harbor-seal/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-hippo-calf",
+    "file": "rigs/wildlife/zoo-hippo-calf/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Yawn"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-hippo",
+    "file": "rigs/wildlife/zoo-hippo/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Yawn"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-jaguar-cub",
+    "file": "rigs/wildlife/zoo-jaguar-cub/rig.json",
+    "parts": 23,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Fish"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-jaguar",
+    "file": "rigs/wildlife/zoo-jaguar/rig.json",
+    "parts": 23,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Fish"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-kangaroo-doe",
+    "file": "rigs/wildlife/zoo-kangaroo-doe/rig.json",
+    "parts": 24,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-kangaroo-joey",
+    "file": "rigs/wildlife/zoo-kangaroo-joey/rig.json",
+    "parts": 23,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-kangaroo",
+    "file": "rigs/wildlife/zoo-kangaroo/rig.json",
+    "parts": 23,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-kudu-calf",
+    "file": "rigs/wildlife/zoo-kudu-calf/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "EarTurn"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-kudu-cow",
+    "file": "rigs/wildlife/zoo-kudu-cow/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "EarTurn"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-kudu",
+    "file": "rigs/wildlife/zoo-kudu/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "EarTurn"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-lemur-infant",
+    "file": "rigs/wildlife/zoo-lemur-infant/rig.json",
+    "parts": 19,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Sunbathe"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-lemur",
+    "file": "rigs/wildlife/zoo-lemur/rig.json",
+    "parts": 19,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Sunbathe"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-leopard-shark-pup",
+    "file": "rigs/wildlife/zoo-leopard-shark-pup/rig.json",
+    "parts": 6,
+    "clips": [
+      "Idle",
+      "Swim"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-leopard-shark",
+    "file": "rigs/wildlife/zoo-leopard-shark/rig.json",
+    "parts": 6,
+    "clips": [
+      "Idle",
+      "Swim"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-lion-cub",
+    "file": "rigs/wildlife/zoo-lion-cub/rig.json",
+    "parts": 23,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Roar"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-lion",
+    "file": "rigs/wildlife/zoo-lion/rig.json",
+    "parts": 23,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Roar"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-lioness",
+    "file": "rigs/wildlife/zoo-lioness/rig.json",
+    "parts": 23,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Roar"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-little-otter-pup",
+    "file": "rigs/wildlife/zoo-little-otter-pup/rig.json",
+    "parts": 18,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Juggle"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-little-otter",
+    "file": "rigs/wildlife/zoo-little-otter/rig.json",
+    "parts": 18,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Juggle"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-lynx-kitten",
+    "file": "rigs/wildlife/zoo-lynx-kitten/rig.json",
+    "parts": 20,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Listen"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-lynx",
+    "file": "rigs/wildlife/zoo-lynx/rig.json",
+    "parts": 20,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Listen"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-macaw-chick",
+    "file": "rigs/wildlife/zoo-macaw-chick/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-macaw",
+    "file": "rigs/wildlife/zoo-macaw/rig.json",
+    "parts": 14,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-manta-pup",
+    "file": "rigs/wildlife/zoo-manta-pup/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Swim",
+      "Filter"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-manta",
+    "file": "rigs/wildlife/zoo-manta/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Swim",
+      "Filter"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-markhor-kid",
+    "file": "rigs/wildlife/zoo-markhor-kid/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-markhor-nanny",
+    "file": "rigs/wildlife/zoo-markhor-nanny/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-markhor",
+    "file": "rigs/wildlife/zoo-markhor/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-meerkat-pup",
+    "file": "rigs/wildlife/zoo-meerkat-pup/rig.json",
+    "parts": 21,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Lookout"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-meerkat",
+    "file": "rigs/wildlife/zoo-meerkat/rig.json",
+    "parts": 21,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Lookout"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-moose-calf",
+    "file": "rigs/wildlife/zoo-moose-calf/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "PondWeed"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-moose-cow",
+    "file": "rigs/wildlife/zoo-moose-cow/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "PondWeed"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-moose",
+    "file": "rigs/wildlife/zoo-moose/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "PondWeed"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-mute-swan-cygnet",
+    "file": "rigs/wildlife/zoo-mute-swan-cygnet/rig.json",
+    "parts": 13,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Sail"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-mute-swan",
+    "file": "rigs/wildlife/zoo-mute-swan/rig.json",
+    "parts": 15,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Sail"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-nile-crocodile-hatchling",
+    "file": "rigs/wildlife/zoo-nile-crocodile-hatchling/rig.json",
+    "parts": 18,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Gape"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-nile-crocodile",
+    "file": "rigs/wildlife/zoo-nile-crocodile/rig.json",
+    "parts": 18,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Gape"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-octopus",
+    "file": "rigs/wildlife/zoo-octopus/rig.json",
+    "parts": 28,
+    "clips": [
+      "Idle",
+      "Swim",
+      "Glean"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-okapi-calf",
+    "file": "rigs/wildlife/zoo-okapi-calf/rig.json",
+    "parts": 18,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "LickEar"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-okapi-cow",
+    "file": "rigs/wildlife/zoo-okapi-cow/rig.json",
+    "parts": 18,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "LickEar"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-okapi",
+    "file": "rigs/wildlife/zoo-okapi/rig.json",
+    "parts": 18,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "LickEar"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-orangutan-female",
+    "file": "rigs/wildlife/zoo-orangutan-female/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-orangutan-infant",
+    "file": "rigs/wildlife/zoo-orangutan-infant/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-orangutan",
+    "file": "rigs/wildlife/zoo-orangutan/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-oryx-calf",
+    "file": "rigs/wildlife/zoo-oryx-calf/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Spar"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-oryx",
+    "file": "rigs/wildlife/zoo-oryx/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Spar"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-ostrich-chick",
+    "file": "rigs/wildlife/zoo-ostrich-chick/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-ostrich-hen",
+    "file": "rigs/wildlife/zoo-ostrich-hen/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-ostrich",
+    "file": "rigs/wildlife/zoo-ostrich/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-peafowl-peachick",
+    "file": "rigs/wildlife/zoo-peafowl-peachick/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-peafowl",
+    "file": "rigs/wildlife/zoo-peafowl/rig.json",
+    "parts": 39,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Unfurl"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-peahen",
+    "file": "rigs/wildlife/zoo-peahen/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-pelican-chick",
+    "file": "rigs/wildlife/zoo-pelican-chick/rig.json",
+    "parts": 13,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-pelican",
+    "file": "rigs/wildlife/zoo-pelican/rig.json",
+    "parts": 15,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-polar-bear-cub",
+    "file": "rigs/wildlife/zoo-polar-bear-cub/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-polar-bear",
+    "file": "rigs/wildlife/zoo-polar-bear/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-red-fox-kit",
+    "file": "rigs/wildlife/zoo-red-fox-kit/rig.json",
+    "parts": 21,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-red-fox",
+    "file": "rigs/wildlife/zoo-red-fox/rig.json",
+    "parts": 21,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-red-panda-cub",
+    "file": "rigs/wildlife/zoo-red-panda-cub/rig.json",
+    "parts": 20,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "ReachUp"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-red-panda",
+    "file": "rigs/wildlife/zoo-red-panda/rig.json",
+    "parts": 20,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "ReachUp"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-reindeer-calf",
+    "file": "rigs/wildlife/zoo-reindeer-calf/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "SnowDig"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-reindeer",
+    "file": "rigs/wildlife/zoo-reindeer/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "SnowDig"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-rhino-calf",
+    "file": "rigs/wildlife/zoo-rhino-calf/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-rhino",
+    "file": "rigs/wildlife/zoo-rhino/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-sea-lion-pup",
+    "file": "rigs/wildlife/zoo-sea-lion-pup/rig.json",
+    "parts": 13,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-sea-lion",
+    "file": "rigs/wildlife/zoo-sea-lion/rig.json",
+    "parts": 13,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-sea-otter-pup",
+    "file": "rigs/wildlife/zoo-sea-otter-pup/rig.json",
+    "parts": 15,
+    "clips": [
+      "Idle",
+      "Swim",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-sea-otter",
+    "file": "rigs/wildlife/zoo-sea-otter/rig.json",
+    "parts": 15,
+    "clips": [
+      "Idle",
+      "Swim",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-serval-kitten",
+    "file": "rigs/wildlife/zoo-serval-kitten/rig.json",
+    "parts": 23,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-serval",
+    "file": "rigs/wildlife/zoo-serval/rig.json",
+    "parts": 23,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-shoveler-duckling",
+    "file": "rigs/wildlife/zoo-shoveler-duckling/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Sieve"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-shoveler-hen",
+    "file": "rigs/wildlife/zoo-shoveler-hen/rig.json",
+    "parts": 14,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Sieve"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-shoveler",
+    "file": "rigs/wildlife/zoo-shoveler/rig.json",
+    "parts": 14,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Sieve"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-siamang-infant",
+    "file": "rigs/wildlife/zoo-siamang-infant/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-siamang",
+    "file": "rigs/wildlife/zoo-siamang/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-sloth-infant",
+    "file": "rigs/wildlife/zoo-sloth-infant/rig.json",
+    "parts": 13,
+    "clips": [
+      "Idle",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-sloth",
+    "file": "rigs/wildlife/zoo-sloth/rig.json",
+    "parts": 13,
+    "clips": [
+      "Idle",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-snow-leopard-cub",
+    "file": "rigs/wildlife/zoo-snow-leopard-cub/rig.json",
+    "parts": 23,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-snow-leopard",
+    "file": "rigs/wildlife/zoo-snow-leopard/rig.json",
+    "parts": 23,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-snowy-owl-owlet",
+    "file": "rigs/wildlife/zoo-snowy-owl-owlet/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-snowy-owl",
+    "file": "rigs/wildlife/zoo-snowy-owl/rig.json",
+    "parts": 14,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-springbok-fawn",
+    "file": "rigs/wildlife/zoo-springbok-fawn/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-springbok",
+    "file": "rigs/wildlife/zoo-springbok/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-sunfish",
+    "file": "rigs/wildlife/zoo-sunfish/rig.json",
+    "parts": 7,
+    "clips": [
+      "Idle",
+      "Swim",
+      "Plankton"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-tapir-calf",
+    "file": "rigs/wildlife/zoo-tapir-calf/rig.json",
+    "parts": 18,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Snorkel"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-tapir",
+    "file": "rigs/wildlife/zoo-tapir/rig.json",
+    "parts": 18,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Snorkel"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-tiger-cub",
+    "file": "rigs/wildlife/zoo-tiger-cub/rig.json",
+    "parts": 23,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Bathe"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-tiger",
+    "file": "rigs/wildlife/zoo-tiger/rig.json",
+    "parts": 23,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Bathe"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-toucan-chick",
+    "file": "rigs/wildlife/zoo-toucan-chick/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-toucan",
+    "file": "rigs/wildlife/zoo-toucan/rig.json",
+    "parts": 14,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-warthog-piglet",
+    "file": "rigs/wildlife/zoo-warthog-piglet/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-warthog",
+    "file": "rigs/wildlife/zoo-warthog/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-wildebeest-calf",
+    "file": "rigs/wildlife/zoo-wildebeest-calf/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-wildebeest",
+    "file": "rigs/wildlife/zoo-wildebeest/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-wolf-pup",
+    "file": "rigs/wildlife/zoo-wolf-pup/rig.json",
+    "parts": 21,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Howl"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-wolf",
+    "file": "rigs/wildlife/zoo-wolf/rig.json",
+    "parts": 21,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello",
+      "Howl"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-zebra-foal",
+    "file": "rigs/wildlife/zoo-zebra-foal/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "wildlife/zoo-zebra",
+    "file": "rigs/wildlife/zoo-zebra/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Hello"
+    ]
+  },
+  {
+    "id": "footfall/heroes-moru",
+    "file": "rigs/footfall/heroes-moru/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Call"
+    ]
+  }
+]
