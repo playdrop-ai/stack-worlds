@@ -1,3 +1,5 @@
+import { gameLinks, motionFor, publicAsset } from './discover.js'
+
 const el = (id) => document.getElementById(id)
 const txt = (tag, title) => Object.assign(document.createElement(tag), { textContent: title })
 const button = (title, fn) => Object.assign(txt('button', title), { type: 'button', onclick: fn })
@@ -6,7 +8,8 @@ const number = (n) => n.toLocaleString('en-US')
 const pretty = (name) => name.replace(/([a-z])([A-Z])/g, '$1 $2').replaceAll('_', ' ')
 const BASE = 'https://github.com/playdrop-ai/stack-worlds'
 const PLAY = 'https://www.playdrop.ai'
-const DOWNLOAD = BASE + '/releases/download/v2.0.0/stack-worlds-'
+const collectionZip = (id) =>
+  BASE + '/releases/download/v' + catalog.version + '/stack-worlds-' + id + '.zip'
 const MORU = 'footfall/heroes-moru'
 const skyline = {
   fair: ['Cloud fair', 'metropolis/vista-crown'],
@@ -22,6 +25,16 @@ const category = {
   icon: 'Pixel icon',
 }
 const stories = {
+  'menagerie/menagerie-spinosaurus':
+    'Choose Feed to see the jaw open and the tail balance the head.',
+  'menagerie/menagerie-tide-otter':
+    'Compare the otter’s leap with its paddle. The same paws work in air and water.',
+  'legion/legion-bull':
+    'Give the basalt warden a new crest in Paint or watch it guard a living dungeon.',
+  'legion/legion-orra':
+    'A relic hunter in the sunken temples. Try Hop to see how she lands.',
+  'banners/banners-sea-drake':
+    'Try Charge, then paint the two wings to match your island colors.',
   'streets/l-paris-eiffel':
     'Four open lattice legs, three observation decks and a long iron spire. Turn the model to look through the arches.',
   'wildlife/zoo-peafowl':
@@ -237,15 +250,11 @@ function files(r, moving) {
       BASE + '/blob/main/' + (icon ? 'icons/' : 'models/') + r.id + (icon ? '.png' : '.vox'),
     ),
   )
-  const native = moving
-    ? r.id === MORU
-      ? variant === 'plain'
-        ? 'moving-moru'
-        : 'moru-' + variant
-      : 'moving-' + leaf.replace(/^zoo-/, '')
-    : leaf
+  const native = publicAsset(r.id, moving, variant)
   list.append(link('Open in PlayDrop', PLAY + '/creators/olivier/assets/sw-' + native))
-  list.append(link('Collection ZIP', DOWNLOAD + catalog.themes[r.theme].id + '.zip'))
+  for (const game of gameLinks(r, catalog.themes[r.theme]).slice(1))
+    list.append(link('Play ' + catalog.games[game], PLAY + '/@olivier/' + game))
+  list.append(link('Collection ZIP', collectionZip(catalog.themes[r.theme].id)))
 }
 function meta(r, moving) {
   const theme = catalog.themes[r.theme]
@@ -278,12 +287,9 @@ function meta(r, moving) {
   else if (r.kind === 'icon')
     s.textContent =
       'A transparent, native-size pixel icon. Use nearest-neighbor sampling to keep the edges crisp.'
-  else {
-    s.textContent = theme.about
-    if (theme.games.length === 1) {
-      const game = theme.games[0]
-      s.append(' ', link(catalog.games[game] + ' ↗', PLAY + '/@olivier/' + game))
-    }
+  else s.textContent = theme.about
+  for (const game of gameLinks(r, theme).slice(0, 1)) {
+    s.append(' ', link(catalog.games[game] + ' ↗', PLAY + '/@olivier/' + game))
   }
   el('variants').hidden = !moru
   if (moru) {
@@ -339,15 +345,7 @@ async function select(row, skin, clip) {
         : null
   const icon = row.kind === 'icon'
   const moving = !!row.clips && !['detail', 'static'].includes(variant)
-  clipName = moving
-    ? row.clips.includes(clip)
-      ? clip
-      : row.id === MORU
-        ? 'Walk'
-        : row.id === 'wildlife/zoo-peafowl'
-          ? 'Unfurl'
-          : row.clips[0]
-    : null
+  clipName = moving ? motionFor(row, clip) : null
   el('options').open = false
   delete el('model').dataset.activeModel
   turn(false)
@@ -470,7 +468,7 @@ function filter() {
     const t = catalog.themes.find((t) => t.id === theme)
     about.replaceChildren(
       txt('span', t.about),
-      link('Get the ZIP', DOWNLOAD + theme + '.zip'),
+      link('Get the ZIP', collectionZip(theme)),
       link('View on PlayDrop ↗', PLAY + '/asset-packs/olivier/stack-worlds-' + theme),
     )
   }
@@ -610,7 +608,7 @@ async function init() {
         r.kind,
         t.title,
         ...(r.clips || []),
-        ...(t.games.length === 1 ? [catalog.games[t.games[0]]] : []),
+        ...gameLinks(r, t).map((slug) => catalog.games[slug]),
       ].join(' '),
     )
   }

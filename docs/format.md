@@ -18,7 +18,7 @@ A ZIP contains exports for its selection. In a source checkout generated folders
 
 ## Catalog
 
-[`library.json`](../library.json) is an array. Use the full `id` as the stable key, including the set prefix such as `streets/`. Titles are for people and may change. Each `design` belongs to one of the 44 themes in [`collections.json`](../collections.json). Extras include variants, parts and studies. The [motion index](../rigs/index.json) points to other versions of the same designs. Tiles are separate.
+[`library.json`](../library.json) is an array. Use the full `id` as the stable key, including the set prefix such as `streets/`. Titles are for people and may change. Each `design` belongs to one of the 55 themes in [`collections.json`](../collections.json). Extras include variants, parts and studies. The [motion index](../rigs/index.json) points to other versions of the same designs. Tiles are separate.
 
 | Field | Meaning |
 | --- | --- |
@@ -32,9 +32,10 @@ A ZIP contains exports for its selection. In a source checkout generated folders
 | `scene` | The VOX is split into positioned volumes. Use the master for readers limited to a single grid. |
 | `sourceTurn` | Historical rotation already applied during conversion. Don't apply it again. |
 | `pitch`, `yaw` | Optional preview angles in degrees. These have no effect on geometry. |
+| `games` | Optional list of game keys for this design. Look up names in [the theme index](../collections.json). A shared design appears on one shelf and can serve several games. |
 | `recipe`, `closeUp` | An optional construction script and a separate high-density source |
 
-The downloadable catalog can also include `glb`, `preview`, `animated`, `rig` and `towns` relative paths. The full collection contains both primary and extra entries. Filter on `tier == "design"` to count the 5,615 designs.
+The downloadable catalog can also include `glb`, `preview`, `animated`, `rig` and `towns` relative paths. The full collection contains both primary and extra entries. Filter on `tier == "design"` to count the 6,304 designs.
 
 ## Coordinates and scale
 
@@ -111,9 +112,11 @@ With no destination, the tool prints the most common colors and their frequencie
 
 ![A peacock spreads its fan beside an elephant and a red panda](img/animals.jpg)
 
-Use the [animated GLBs](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/stack-worlds-motion.zip) for ordinary runtime playback. Each clip has a name. Select one, play it on a loop and advance with elapsed seconds. For ground movement translate a parent in your game. The delivered static VOX is a single pose. The joint files let you swap parts without depending on how an editor interprets scene animation.
+Use the [animated GLBs](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-motion.zip) for ordinary runtime playback. Each clip has a name. Select one, play it on a loop and advance with elapsed seconds. For ground movement translate a parent in your game. The delivered static VOX is a single pose. The joint files let you swap parts without depending on how an editor interprets scene animation.
 
-[`rig.json` for Moru](../rigs/footfall/heroes-moru/rig.json) is a small example. Version 1 describes rigid nodes.
+[`rig.json` for Moru](../rigs/footfall/heroes-moru/rig.json) is a small example. For an animal with a long chain of moving parts, see the [Spinosaurus](../rigs/menagerie/menagerie-spinosaurus/rig.json). Version 1 describes rigid nodes.
+
+A rotating wheel can complete a full turn and land on the *negative* of its starting quaternion. The pose is identical. Use the shortest arc between adjacent rotation samples. Do not force every quaternion to have a positive last component. At rest, write each joint’s occupied cells in part order. Later solid cells win where two pieces overlap at a socket.
 
 - `parts` uses zero-based order. Each `parent` is an earlier index or −1 for a root. A part file sits next to `rig.json`. Use a single grid VOX or an RGBA atlas with `size`.
 - `pivotXYZ` is the rotation center in the local **voxel grid**, measured from the minimum corner. The exporter subtracts it before the meter conversion. A half cell is valid.

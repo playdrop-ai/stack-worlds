@@ -47,7 +47,7 @@ def data(source, target):
     temporary.replace(path)
 
 
-def thumbnail(src, key):
+def thumbnail(src, key, pixel=False):
     target = dest(f"thumbs/{key}.webp")
     if target.exists() and target.stat().st_mtime >= src.stat().st_mtime:
         return
@@ -55,9 +55,11 @@ def thumbnail(src, key):
         img = source.convert("RGBA")
     if img.getbbox() is None:
         raise ValueError(src)
-    img.thumbnail((224, 224), Image.Resampling.LANCZOS)
+    img.thumbnail(
+        (224, 224), Image.Resampling.NEAREST if pixel else Image.Resampling.LANCZOS
+    )
     tmp = target.with_suffix(".part")
-    img.save(tmp, format="WEBP", quality=91, method=4)
+    img.save(tmp, format="WEBP", quality=91, method=4, lossless=pixel)
     tmp.replace(target)
 
 
@@ -74,6 +76,7 @@ def item(r, rigs, quick):
             "kind",
             "cells",
             "colors",
+            "games",
             "voxelsPerMeter",
             "scaleEstimated",
             "yaw",
@@ -107,7 +110,7 @@ def item(r, rigs, quick):
             write(a, r["title"], close["voxelsPerMeter"], path)
             data(path, f"detail/{key}.bin")
             dest(f"detail/{key}.png").write_bytes((ROOT / close["master"]).read_bytes())
-    thumbnail(source, key)
+    thumbnail(source, key, r["kind"] == "icon")
     return row
 
 
@@ -130,6 +133,16 @@ def main():
     order = list(
         dict.fromkeys(
             [
+                "menagerie/menagerie-spinosaurus",
+                "legion/legion-bull",
+                "banners/banners-rook-keep",
+                "menagerie/menagerie-tide-otter",
+                "legion/legion-orra",
+                "banners/banners-sea-drake",
+                "legion/legion-plum-wyrm",
+                "banners/banners-snowline-motor",
+                "menagerie/menagerie-firekite",
+                "legion/legion-shrine-hart",
                 "footfall/heroes-moru",
                 "streets/l-paris-eiffel",
                 "wildlife/zoo-peafowl",

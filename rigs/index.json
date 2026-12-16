@@ -1557,5 +1557,2537 @@
       "Walk",
       "Call"
     ]
+  },
+  {
+    "id": "banners/banners-rook-keep",
+    "file": "rigs/banners/banners-rook-keep/rig.json",
+    "parts": 4,
+    "clips": [
+      "Wind"
+    ]
+  },
+  {
+    "id": "banners/banners-rook-watch",
+    "file": "rigs/banners/banners-rook-watch/rig.json",
+    "parts": 4,
+    "clips": [
+      "Wind"
+    ]
+  },
+  {
+    "id": "banners/banners-rook-gate",
+    "file": "rigs/banners/banners-rook-gate/rig.json",
+    "parts": 3,
+    "clips": [
+      "Draw"
+    ]
+  },
+  {
+    "id": "banners/banners-rook-debris",
+    "file": "rigs/banners/banners-rook-debris/rig.json",
+    "parts": 13,
+    "clips": [
+      "Embers"
+    ]
+  },
+  {
+    "id": "banners/banners-rook-timbers",
+    "file": "rigs/banners/banners-rook-timbers/rig.json",
+    "parts": 13,
+    "clips": [
+      "Embers"
+    ]
+  },
+  {
+    "id": "banners/banners-rook-harvest",
+    "file": "rigs/banners/banners-rook-harvest/rig.json",
+    "parts": 4,
+    "clips": [
+      "Wind"
+    ]
+  },
+  {
+    "id": "banners/banners-rook-vesper",
+    "file": "rigs/banners/banners-rook-vesper/rig.json",
+    "parts": 3,
+    "clips": [
+      "Wind"
+    ]
+  },
+  {
+    "id": "banners/banners-rook-mason",
+    "file": "rigs/banners/banners-rook-mason/rig.json",
+    "parts": 3,
+    "clips": [
+      "Wind"
+    ]
+  },
+  {
+    "id": "banners/banners-rook-diadem",
+    "file": "rigs/banners/banners-rook-diadem/rig.json",
+    "parts": 3,
+    "clips": [
+      "Wind"
+    ]
+  },
+  {
+    "id": "banners/banners-rook-mill",
+    "file": "rigs/banners/banners-rook-mill/rig.json",
+    "parts": 2,
+    "clips": [
+      "Turn"
+    ]
+  },
+  {
+    "id": "banners/banners-rook-barracks",
+    "file": "rigs/banners/banners-rook-barracks/rig.json",
+    "parts": 2,
+    "clips": [
+      "Wind"
+    ]
+  },
+  {
+    "id": "banners/banners-rook-bell",
+    "file": "rigs/banners/banners-rook-bell/rig.json",
+    "parts": 2,
+    "clips": [
+      "Chime"
+    ]
+  },
+  {
+    "id": "banners/banners-host-lord",
+    "file": "rigs/banners/banners-host-lord/rig.json",
+    "parts": 7,
+    "clips": [
+      "March",
+      "Watch",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-host-foot",
+    "file": "rigs/banners/banners-host-foot/rig.json",
+    "parts": 7,
+    "clips": [
+      "March",
+      "Watch",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-host-bow",
+    "file": "rigs/banners/banners-host-bow/rig.json",
+    "parts": 6,
+    "clips": [
+      "March",
+      "Watch",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-host-villager",
+    "file": "rigs/banners/banners-host-villager/rig.json",
+    "parts": 7,
+    "clips": [
+      "March",
+      "Watch",
+      "Work"
+    ]
+  },
+  {
+    "id": "banners/banners-host-engineer",
+    "file": "rigs/banners/banners-host-engineer/rig.json",
+    "parts": 7,
+    "clips": [
+      "March",
+      "Watch",
+      "Work"
+    ]
+  },
+  {
+    "id": "banners/banners-host-millhand",
+    "file": "rigs/banners/banners-host-millhand/rig.json",
+    "parts": 7,
+    "clips": [
+      "March",
+      "Watch",
+      "Work"
+    ]
+  },
+  {
+    "id": "banners/banners-host-reaper",
+    "file": "rigs/banners/banners-host-reaper/rig.json",
+    "parts": 7,
+    "clips": [
+      "March",
+      "Watch",
+      "Work"
+    ]
+  },
+  {
+    "id": "banners/banners-host-forester",
+    "file": "rigs/banners/banners-host-forester/rig.json",
+    "parts": 7,
+    "clips": [
+      "March",
+      "Watch",
+      "Work"
+    ]
+  },
+  {
+    "id": "banners/banners-host-bursar",
+    "file": "rigs/banners/banners-host-bursar/rig.json",
+    "parts": 7,
+    "clips": [
+      "March",
+      "Watch",
+      "Work"
+    ]
+  },
+  {
+    "id": "banners/banners-host-standard",
+    "file": "rigs/banners/banners-host-standard/rig.json",
+    "parts": 7,
+    "clips": [
+      "March",
+      "Watch",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-host-raider",
+    "file": "rigs/banners/banners-host-raider/rig.json",
+    "parts": 6,
+    "clips": [
+      "March",
+      "Watch",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-host-rider",
+    "file": "rigs/banners/banners-host-rider/rig.json",
+    "parts": 17,
+    "clips": [
+      "March",
+      "Watch",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-host-regent",
+    "file": "rigs/banners/banners-host-regent/rig.json",
+    "parts": 19,
+    "clips": [
+      "March",
+      "Watch",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-host-wagon",
+    "file": "rigs/banners/banners-host-wagon/rig.json",
+    "parts": 6,
+    "clips": [
+      "March",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-ice-command",
+    "file": "rigs/banners/banners-ice-command/rig.json",
+    "parts": 2,
+    "clips": [
+      "Listen"
+    ]
+  },
+  {
+    "id": "banners/banners-ice-coil",
+    "file": "rigs/banners/banners-ice-coil/rig.json",
+    "parts": 3,
+    "clips": [
+      "Generate"
+    ]
+  },
+  {
+    "id": "banners/banners-ice-depot",
+    "file": "rigs/banners/banners-ice-depot/rig.json",
+    "parts": 3,
+    "clips": [
+      "Unload"
+    ]
+  },
+  {
+    "id": "banners/banners-ice-camp",
+    "file": "rigs/banners/banners-ice-camp/rig.json",
+    "parts": 2,
+    "clips": [
+      "Colors"
+    ]
+  },
+  {
+    "id": "banners/banners-ice-mill",
+    "file": "rigs/banners/banners-ice-mill/rig.json",
+    "parts": 2,
+    "clips": [
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-ice-sentry",
+    "file": "rigs/banners/banners-ice-sentry/rig.json",
+    "parts": 2,
+    "clips": [
+      "Sentinel"
+    ]
+  },
+  {
+    "id": "banners/banners-ice-array",
+    "file": "rigs/banners/banners-ice-array/rig.json",
+    "parts": 2,
+    "clips": [
+      "Search"
+    ]
+  },
+  {
+    "id": "banners/banners-ice-strip",
+    "file": "rigs/banners/banners-ice-strip/rig.json",
+    "parts": 2,
+    "clips": [
+      "Gust"
+    ]
+  },
+  {
+    "id": "banners/banners-ice-relay",
+    "file": "rigs/banners/banners-ice-relay/rig.json",
+    "parts": 2,
+    "clips": [
+      "Broadcast"
+    ]
+  },
+  {
+    "id": "banners/banners-ice-hauler",
+    "file": "rigs/banners/banners-ice-hauler/rig.json",
+    "parts": 8,
+    "clips": [
+      "Haul",
+      "Tip"
+    ]
+  },
+  {
+    "id": "banners/banners-ice-buggy",
+    "file": "rigs/banners/banners-ice-buggy/rig.json",
+    "parts": 6,
+    "clips": [
+      "Scout",
+      "Periscope"
+    ]
+  },
+  {
+    "id": "banners/banners-ice-courier",
+    "file": "rigs/banners/banners-ice-courier/rig.json",
+    "parts": 5,
+    "clips": [
+      "Rescue"
+    ]
+  },
+  {
+    "id": "banners/banners-ice-lynx",
+    "file": "rigs/banners/banners-ice-lynx/rig.json",
+    "parts": 2,
+    "clips": [
+      "Advance",
+      "Watch"
+    ]
+  },
+  {
+    "id": "banners/banners-ice-bear",
+    "file": "rigs/banners/banners-ice-bear/rig.json",
+    "parts": 2,
+    "clips": [
+      "Advance",
+      "Watch"
+    ]
+  },
+  {
+    "id": "banners/banners-ice-skate",
+    "file": "rigs/banners/banners-ice-skate/rig.json",
+    "parts": 2,
+    "clips": [
+      "Drift",
+      "Turn"
+    ]
+  },
+  {
+    "id": "banners/banners-ice-kite",
+    "file": "rigs/banners/banners-ice-kite/rig.json",
+    "parts": 3,
+    "clips": [
+      "Fly"
+    ]
+  },
+  {
+    "id": "banners/banners-meridian",
+    "file": "rigs/banners/banners-meridian/rig.json",
+    "parts": 6,
+    "clips": [
+      "Airborne"
+    ]
+  },
+  {
+    "id": "banners/banners-snowline-motor",
+    "file": "rigs/banners/banners-snowline-motor/rig.json",
+    "parts": 5,
+    "clips": [
+      "Haul"
+    ]
+  },
+  {
+    "id": "banners/banners-snowline-flat",
+    "file": "rigs/banners/banners-snowline-flat/rig.json",
+    "parts": 5,
+    "clips": [
+      "Haul"
+    ]
+  },
+  {
+    "id": "banners/banners-snowline-loader",
+    "file": "rigs/banners/banners-snowline-loader/rig.json",
+    "parts": 3,
+    "clips": [
+      "Receive"
+    ]
+  },
+  {
+    "id": "banners/banners-host-trooper",
+    "file": "rigs/banners/banners-host-trooper/rig.json",
+    "parts": 6,
+    "clips": [
+      "March",
+      "Watch",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-host-sapper",
+    "file": "rigs/banners/banners-host-sapper/rig.json",
+    "parts": 6,
+    "clips": [
+      "March",
+      "Watch",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-host-radio",
+    "file": "rigs/banners/banners-host-radio/rig.json",
+    "parts": 6,
+    "clips": [
+      "March",
+      "Watch",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-whitefall",
+    "file": "rigs/banners/banners-whitefall/rig.json",
+    "parts": 2,
+    "clips": [
+      "Descend"
+    ]
+  },
+  {
+    "id": "banners/banners-fallen-complex",
+    "file": "rigs/banners/banners-fallen-complex/rig.json",
+    "parts": 16,
+    "clips": [
+      "Smoulder"
+    ]
+  },
+  {
+    "id": "banners/banners-frozen-motor",
+    "file": "rigs/banners/banners-frozen-motor/rig.json",
+    "parts": 10,
+    "clips": [
+      "Smoulder"
+    ]
+  },
+  {
+    "id": "banners/banners-embers",
+    "file": "rigs/banners/banners-embers/rig.json",
+    "parts": 5,
+    "clips": [
+      "Blaze"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-regent",
+    "file": "rigs/banners/banners-sea-regent/rig.json",
+    "parts": 10,
+    "clips": [
+      "Watch",
+      "March",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-sovereign-coal",
+    "file": "rigs/banners/banners-sea-sovereign-coal/rig.json",
+    "parts": 8,
+    "clips": [
+      "Watch",
+      "March",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-sovereign-leaf",
+    "file": "rigs/banners/banners-sea-sovereign-leaf/rig.json",
+    "parts": 9,
+    "clips": [
+      "Watch",
+      "March",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-sovereign-iris",
+    "file": "rigs/banners/banners-sea-sovereign-iris/rig.json",
+    "parts": 8,
+    "clips": [
+      "Watch",
+      "March",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-sovereign-honey",
+    "file": "rigs/banners/banners-sea-sovereign-honey/rig.json",
+    "parts": 8,
+    "clips": [
+      "Watch",
+      "March",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-sovereign-ice",
+    "file": "rigs/banners/banners-sea-sovereign-ice/rig.json",
+    "parts": 9,
+    "clips": [
+      "Watch",
+      "March",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-host-marine",
+    "file": "rigs/banners/banners-host-marine/rig.json",
+    "parts": 7,
+    "clips": [
+      "March",
+      "Watch",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-host-runner",
+    "file": "rigs/banners/banners-host-runner/rig.json",
+    "parts": 6,
+    "clips": [
+      "March",
+      "Watch",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-host-sage",
+    "file": "rigs/banners/banners-host-sage/rig.json",
+    "parts": 7,
+    "clips": [
+      "March",
+      "Watch",
+      "Work"
+    ]
+  },
+  {
+    "id": "banners/banners-host-scout",
+    "file": "rigs/banners/banners-host-scout/rig.json",
+    "parts": 7,
+    "clips": [
+      "March",
+      "Watch",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-sentinel",
+    "file": "rigs/banners/banners-sea-sentinel/rig.json",
+    "parts": 6,
+    "clips": [
+      "Watch",
+      "March",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-drake",
+    "file": "rigs/banners/banners-sea-drake/rig.json",
+    "parts": 15,
+    "clips": [
+      "Watch",
+      "March",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-cutter",
+    "file": "rigs/banners/banners-sea-cutter/rig.json",
+    "parts": 5,
+    "clips": [
+      "Watch",
+      "March",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-skiff",
+    "file": "rigs/banners/banners-sea-skiff/rig.json",
+    "parts": 3,
+    "clips": [
+      "Watch",
+      "March",
+      "Charge"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-tern",
+    "file": "rigs/banners/banners-sea-tern/rig.json",
+    "parts": 3,
+    "clips": [
+      "Flight"
+    ]
+  },
+  {
+    "id": "banners/banners-dawn-flare",
+    "file": "rigs/banners/banners-dawn-flare/rig.json",
+    "parts": 5,
+    "clips": [
+      "Scorch"
+    ]
+  },
+  {
+    "id": "banners/banners-tide-pearl",
+    "file": "rigs/banners/banners-tide-pearl/rig.json",
+    "parts": 4,
+    "clips": [
+      "Whirl"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-banner",
+    "file": "rigs/banners/banners-sea-banner/rig.json",
+    "parts": 4,
+    "clips": [
+      "TradeWind"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-garden",
+    "file": "rigs/banners/banners-sea-garden/rig.json",
+    "parts": 3,
+    "clips": [
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-pier",
+    "file": "rigs/banners/banners-sea-pier/rig.json",
+    "parts": 3,
+    "clips": [
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-market",
+    "file": "rigs/banners/banners-sea-market/rig.json",
+    "parts": 3,
+    "clips": [
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-school",
+    "file": "rigs/banners/banners-sea-school/rig.json",
+    "parts": 4,
+    "clips": [
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-watch",
+    "file": "rigs/banners/banners-sea-watch/rig.json",
+    "parts": 5,
+    "clips": [
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-mine",
+    "file": "rigs/banners/banners-sea-mine/rig.json",
+    "parts": 4,
+    "clips": [
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-bazaar",
+    "file": "rigs/banners/banners-sea-bazaar/rig.json",
+    "parts": 4,
+    "clips": [
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-orchard",
+    "file": "rigs/banners/banners-sea-orchard/rig.json",
+    "parts": 4,
+    "clips": [
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-beacon",
+    "file": "rigs/banners/banners-sea-beacon/rig.json",
+    "parts": 6,
+    "clips": [
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-haven",
+    "file": "rigs/banners/banners-sea-haven/rig.json",
+    "parts": 5,
+    "clips": [
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-giant",
+    "file": "rigs/banners/banners-sea-giant/rig.json",
+    "parts": 6,
+    "clips": [
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-oracle",
+    "file": "rigs/banners/banners-sea-oracle/rig.json",
+    "parts": 6,
+    "clips": [
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-guild-lift",
+    "file": "rigs/banners/banners-guild-lift/rig.json",
+    "parts": 7,
+    "clips": [
+      "Craft",
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-guild-sluice",
+    "file": "rigs/banners/banners-guild-sluice/rig.json",
+    "parts": 5,
+    "clips": [
+      "Craft",
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-guild-smithy",
+    "file": "rigs/banners/banners-guild-smithy/rig.json",
+    "parts": 6,
+    "clips": [
+      "Craft",
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-guild-mill",
+    "file": "rigs/banners/banners-guild-mill/rig.json",
+    "parts": 6,
+    "clips": [
+      "Craft",
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-guild-grounds",
+    "file": "rigs/banners/banners-guild-grounds/rig.json",
+    "parts": 5,
+    "clips": [
+      "Craft",
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-guild-showplace",
+    "file": "rigs/banners/banners-guild-showplace/rig.json",
+    "parts": 5,
+    "clips": [
+      "Craft",
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-guild-tradehouse",
+    "file": "rigs/banners/banners-guild-tradehouse/rig.json",
+    "parts": 5,
+    "clips": [
+      "Craft",
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-guild-dome",
+    "file": "rigs/banners/banners-guild-dome/rig.json",
+    "parts": 6,
+    "clips": [
+      "Craft",
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-guild-guard",
+    "file": "rigs/banners/banners-guild-guard/rig.json",
+    "parts": 6,
+    "clips": [
+      "Craft",
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-seat-tidegate",
+    "file": "rigs/banners/banners-seat-tidegate/rig.json",
+    "parts": 8,
+    "clips": [
+      "Festival",
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-seat-citadel",
+    "file": "rigs/banners/banners-seat-citadel/rig.json",
+    "parts": 7,
+    "clips": [
+      "Festival",
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-seat-hearttree",
+    "file": "rigs/banners/banners-seat-hearttree/rig.json",
+    "parts": 8,
+    "clips": [
+      "Festival",
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-seat-starwell",
+    "file": "rigs/banners/banners-seat-starwell/rig.json",
+    "parts": 8,
+    "clips": [
+      "Festival",
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-seat-theatre",
+    "file": "rigs/banners/banners-seat-theatre/rig.json",
+    "parts": 8,
+    "clips": [
+      "Festival",
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-seat-roost",
+    "file": "rigs/banners/banners-seat-roost/rig.json",
+    "parts": 9,
+    "clips": [
+      "Festival",
+      "Assemble"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-lugger",
+    "file": "rigs/banners/banners-sea-lugger/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cruise"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-festival",
+    "file": "rigs/banners/banners-sea-festival/rig.json",
+    "parts": 5,
+    "clips": [
+      "Cruise"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-shrine",
+    "file": "rigs/banners/banners-sea-shrine/rig.json",
+    "parts": 2,
+    "clips": [
+      "Gleam"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-fish",
+    "file": "rigs/banners/banners-sea-fish/rig.json",
+    "parts": 2,
+    "clips": [
+      "School"
+    ]
+  },
+  {
+    "id": "banners/banners-sea-whale",
+    "file": "rigs/banners/banners-sea-whale/rig.json",
+    "parts": 5,
+    "clips": [
+      "Glide"
+    ]
+  },
+  {
+    "id": "legion/legion-bull",
+    "file": "rigs/legion/legion-bull/rig.json",
+    "parts": 15,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "rest",
+      "eat",
+      "rush"
+    ]
+  },
+  {
+    "id": "legion/legion-gnash",
+    "file": "rigs/legion/legion-gnash/rig.json",
+    "parts": 16,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "rest",
+      "eat",
+      "rush"
+    ]
+  },
+  {
+    "id": "legion/legion-hex",
+    "file": "rigs/legion/legion-hex/rig.json",
+    "parts": 19,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "rest",
+      "eat",
+      "cast",
+      "rush"
+    ]
+  },
+  {
+    "id": "legion/legion-imp",
+    "file": "rigs/legion/legion-imp/rig.json",
+    "parts": 16,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "rest",
+      "eat",
+      "rush"
+    ]
+  },
+  {
+    "id": "legion/legion-molekin",
+    "file": "rigs/legion/legion-molekin/rig.json",
+    "parts": 14,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "rest",
+      "eat",
+      "rush",
+      "haul",
+      "claw"
+    ]
+  },
+  {
+    "id": "legion/legion-knight",
+    "file": "rigs/legion/legion-knight/rig.json",
+    "parts": 15,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "rush"
+    ]
+  },
+  {
+    "id": "legion/legion-monk",
+    "file": "rigs/legion/legion-monk/rig.json",
+    "parts": 14,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "rush"
+    ]
+  },
+  {
+    "id": "legion/legion-oracle",
+    "file": "rigs/legion/legion-oracle/rig.json",
+    "parts": 18,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "cast",
+      "rush"
+    ]
+  },
+  {
+    "id": "legion/legion-saint",
+    "file": "rigs/legion/legion-saint/rig.json",
+    "parts": 17,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "cast",
+      "rush"
+    ]
+  },
+  {
+    "id": "legion/legion-toll-maw",
+    "file": "rigs/legion/legion-toll-maw/rig.json",
+    "parts": 11,
+    "clips": [
+      "idle",
+      "walk",
+      "cast",
+      "recoil"
+    ]
+  },
+  {
+    "id": "legion/legion-vesper",
+    "file": "rigs/legion/legion-vesper/rig.json",
+    "parts": 15,
+    "clips": [
+      "idle",
+      "walk",
+      "cast",
+      "recoil"
+    ]
+  },
+  {
+    "id": "legion/legion-vein-heart",
+    "file": "rigs/legion/legion-vein-heart/rig.json",
+    "parts": 6,
+    "clips": [
+      "sunder",
+      "beat"
+    ]
+  },
+  {
+    "id": "legion/legion-thorn-altar",
+    "file": "rigs/legion/legion-thorn-altar/rig.json",
+    "parts": 2,
+    "clips": [
+      "hover"
+    ]
+  },
+  {
+    "id": "legion/legion-fetter",
+    "file": "rigs/legion/legion-fetter/rig.json",
+    "parts": 2,
+    "clips": [
+      "swing"
+    ]
+  },
+  {
+    "id": "legion/legion-blood-gem",
+    "file": "rigs/legion/legion-blood-gem/rig.json",
+    "parts": 3,
+    "clips": [
+      "wake"
+    ]
+  },
+  {
+    "id": "legion/legion-sun-door",
+    "file": "rigs/legion/legion-sun-door/rig.json",
+    "parts": 3,
+    "clips": [
+      "part"
+    ]
+  },
+  {
+    "id": "legion/legion-fire-basket",
+    "file": "rigs/legion/legion-fire-basket/rig.json",
+    "parts": 4,
+    "clips": [
+      "burn"
+    ]
+  },
+  {
+    "id": "legion/legion-crown-of-command",
+    "file": "rigs/legion/legion-crown-of-command/rig.json",
+    "parts": 3,
+    "clips": [
+      "rule"
+    ]
+  },
+  {
+    "id": "legion/legion-basalt-shrine",
+    "file": "rigs/legion/legion-basalt-shrine/rig.json",
+    "parts": 2,
+    "clips": [
+      "burn"
+    ]
+  },
+  {
+    "id": "legion/legion-brine-bell",
+    "file": "rigs/legion/legion-brine-bell/rig.json",
+    "parts": 2,
+    "clips": [
+      "sway"
+    ]
+  },
+  {
+    "id": "legion/legion-riptide",
+    "file": "rigs/legion/legion-riptide/rig.json",
+    "parts": 2,
+    "clips": [
+      "turn"
+    ]
+  },
+  {
+    "id": "legion/legion-slag-drum",
+    "file": "rigs/legion/legion-slag-drum/rig.json",
+    "parts": 2,
+    "clips": [
+      "fume"
+    ]
+  },
+  {
+    "id": "legion/legion-crown-cap",
+    "file": "rigs/legion/legion-crown-cap/rig.json",
+    "parts": 9,
+    "clips": [
+      "breathe"
+    ]
+  },
+  {
+    "id": "legion/legion-hollow-star",
+    "file": "rigs/legion/legion-hollow-star/rig.json",
+    "parts": 2,
+    "clips": [
+      "eclipse"
+    ]
+  },
+  {
+    "id": "legion/legion-feast",
+    "file": "rigs/legion/legion-feast/rig.json",
+    "parts": 5,
+    "clips": [
+      "boil"
+    ]
+  },
+  {
+    "id": "legion/legion-pit",
+    "file": "rigs/legion/legion-pit/rig.json",
+    "parts": 2,
+    "clips": [
+      "spin"
+    ]
+  },
+  {
+    "id": "legion/legion-vault",
+    "file": "rigs/legion/legion-vault/rig.json",
+    "parts": 5,
+    "clips": [
+      "tithe"
+    ]
+  },
+  {
+    "id": "legion/legion-spire",
+    "file": "rigs/legion/legion-spire/rig.json",
+    "parts": 3,
+    "clips": [
+      "conjure"
+    ]
+  },
+  {
+    "id": "legion/legion-chrysalis",
+    "file": "rigs/legion/legion-chrysalis/rig.json",
+    "parts": 6,
+    "clips": [
+      "stir"
+    ]
+  },
+  {
+    "id": "legion/legion-portcullis",
+    "file": "rigs/legion/legion-portcullis/rig.json",
+    "parts": 2,
+    "clips": [
+      "open"
+    ]
+  },
+  {
+    "id": "legion/legion-maw",
+    "file": "rigs/legion/legion-maw/rig.json",
+    "parts": 3,
+    "clips": [
+      "snap"
+    ]
+  },
+  {
+    "id": "legion/legion-frost",
+    "file": "rigs/legion/legion-frost/rig.json",
+    "parts": 8,
+    "clips": [
+      "freeze"
+    ]
+  },
+  {
+    "id": "legion/legion-ore-pack",
+    "file": "rigs/legion/legion-ore-pack/rig.json",
+    "parts": 1,
+    "clips": [
+      "swing"
+    ]
+  },
+  {
+    "id": "legion/legion-rally",
+    "file": "rigs/legion/legion-rally/rig.json",
+    "parts": 2,
+    "clips": [
+      "wind"
+    ]
+  },
+  {
+    "id": "legion/legion-hellpost",
+    "file": "rigs/legion/legion-hellpost/rig.json",
+    "parts": 2,
+    "clips": [
+      "burn"
+    ]
+  },
+  {
+    "id": "legion/legion-orra",
+    "file": "rigs/legion/legion-orra/rig.json",
+    "parts": 17,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "cast",
+      "hop"
+    ]
+  },
+  {
+    "id": "legion/legion-ravelasp",
+    "file": "rigs/legion/legion-ravelasp/rig.json",
+    "parts": 11,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil"
+    ]
+  },
+  {
+    "id": "legion/legion-sun-beetle",
+    "file": "rigs/legion/legion-sun-beetle/rig.json",
+    "parts": 26,
+    "clips": [
+      "idle",
+      "walk",
+      "fly",
+      "strike",
+      "recoil"
+    ]
+  },
+  {
+    "id": "legion/legion-fractured-lintel",
+    "file": "rigs/legion/legion-fractured-lintel/rig.json",
+    "parts": 1,
+    "clips": [
+      "give"
+    ]
+  },
+  {
+    "id": "legion/legion-sun-plank",
+    "file": "rigs/legion/legion-sun-plank/rig.json",
+    "parts": 1,
+    "clips": [
+      "sway"
+    ]
+  },
+  {
+    "id": "legion/legion-altar-sink",
+    "file": "rigs/legion/legion-altar-sink/rig.json",
+    "parts": 1,
+    "clips": [
+      "sink"
+    ]
+  },
+  {
+    "id": "legion/legion-altar-vent",
+    "file": "rigs/legion/legion-altar-vent/rig.json",
+    "parts": 3,
+    "clips": [
+      "vent"
+    ]
+  },
+  {
+    "id": "legion/legion-kiln-flare",
+    "file": "rigs/legion/legion-kiln-flare/rig.json",
+    "parts": 8,
+    "clips": [
+      "blaze"
+    ]
+  },
+  {
+    "id": "legion/legion-orb-stone",
+    "file": "rigs/legion/legion-orb-stone/rig.json",
+    "parts": 1,
+    "clips": [
+      "roll"
+    ]
+  },
+  {
+    "id": "legion/legion-eater-stone",
+    "file": "rigs/legion/legion-eater-stone/rig.json",
+    "parts": 1,
+    "clips": [
+      "press"
+    ]
+  },
+  {
+    "id": "legion/legion-day-jewel",
+    "file": "rigs/legion/legion-day-jewel/rig.json",
+    "parts": 1,
+    "clips": [
+      "shine"
+    ]
+  },
+  {
+    "id": "legion/legion-serpent-vine",
+    "file": "rigs/legion/legion-serpent-vine/rig.json",
+    "parts": 2,
+    "clips": [
+      "sway"
+    ]
+  },
+  {
+    "id": "legion/legion-lantern-palm",
+    "file": "rigs/legion/legion-lantern-palm/rig.json",
+    "parts": 10,
+    "clips": [
+      "sway"
+    ]
+  },
+  {
+    "id": "legion/legion-mist-wake",
+    "file": "rigs/legion/legion-mist-wake/rig.json",
+    "parts": 4,
+    "clips": [
+      "ripple"
+    ]
+  },
+  {
+    "id": "legion/legion-lava-wake",
+    "file": "rigs/legion/legion-lava-wake/rig.json",
+    "parts": 4,
+    "clips": [
+      "boil"
+    ]
+  },
+  {
+    "id": "legion/legion-sun-arch",
+    "file": "rigs/legion/legion-sun-arch/rig.json",
+    "parts": 3,
+    "clips": [
+      "rise"
+    ]
+  },
+  {
+    "id": "legion/legion-cataract",
+    "file": "rigs/legion/legion-cataract/rig.json",
+    "parts": 8,
+    "clips": [
+      "pour"
+    ]
+  },
+  {
+    "id": "legion/legion-kiln-maw",
+    "file": "rigs/legion/legion-kiln-maw/rig.json",
+    "parts": 6,
+    "clips": [
+      "pour"
+    ]
+  },
+  {
+    "id": "legion/legion-sky-orrery",
+    "file": "rigs/legion/legion-sky-orrery/rig.json",
+    "parts": 4,
+    "clips": [
+      "orbit"
+    ]
+  },
+  {
+    "id": "legion/legion-lion-mouth",
+    "file": "rigs/legion/legion-lion-mouth/rig.json",
+    "parts": 2,
+    "clips": [
+      "wake"
+    ]
+  },
+  {
+    "id": "legion/legion-sun-vice",
+    "file": "rigs/legion/legion-sun-vice/rig.json",
+    "parts": 11,
+    "clips": [
+      "close"
+    ]
+  },
+  {
+    "id": "legion/legion-secret-step",
+    "file": "rigs/legion/legion-secret-step/rig.json",
+    "parts": 3,
+    "clips": [
+      "unlock"
+    ]
+  },
+  {
+    "id": "legion/legion-offering-quill",
+    "file": "rigs/legion/legion-offering-quill/rig.json",
+    "parts": 1,
+    "clips": [
+      "gleam"
+    ]
+  },
+  {
+    "id": "legion/legion-offering-bloom",
+    "file": "rigs/legion/legion-offering-bloom/rig.json",
+    "parts": 8,
+    "clips": [
+      "open"
+    ]
+  },
+  {
+    "id": "legion/legion-offering-coil",
+    "file": "rigs/legion/legion-offering-coil/rig.json",
+    "parts": 2,
+    "clips": [
+      "watch"
+    ]
+  },
+  {
+    "id": "legion/legion-offering-chalice",
+    "file": "rigs/legion/legion-offering-chalice/rig.json",
+    "parts": 2,
+    "clips": [
+      "flicker"
+    ]
+  },
+  {
+    "id": "legion/legion-offering-mirror",
+    "file": "rigs/legion/legion-offering-mirror/rig.json",
+    "parts": 1,
+    "clips": [
+      "gleam"
+    ]
+  },
+  {
+    "id": "legion/legion-offering-scarab",
+    "file": "rigs/legion/legion-offering-scarab/rig.json",
+    "parts": 3,
+    "clips": [
+      "flutter"
+    ]
+  },
+  {
+    "id": "legion/legion-offering-pearl",
+    "file": "rigs/legion/legion-offering-pearl/rig.json",
+    "parts": 2,
+    "clips": [
+      "drift"
+    ]
+  },
+  {
+    "id": "legion/legion-offering-orrery",
+    "file": "rigs/legion/legion-offering-orrery/rig.json",
+    "parts": 2,
+    "clips": [
+      "seek"
+    ]
+  },
+  {
+    "id": "legion/legion-offering-crown",
+    "file": "rigs/legion/legion-offering-crown/rig.json",
+    "parts": 1,
+    "clips": [
+      "gleam"
+    ]
+  },
+  {
+    "id": "legion/legion-rhuna",
+    "file": "rigs/legion/legion-rhuna/rig.json",
+    "parts": 16,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "cast",
+      "rush"
+    ]
+  },
+  {
+    "id": "legion/legion-vaun",
+    "file": "rigs/legion/legion-vaun/rig.json",
+    "parts": 16,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "cast",
+      "rush"
+    ]
+  },
+  {
+    "id": "legion/legion-ylsa",
+    "file": "rigs/legion/legion-ylsa/rig.json",
+    "parts": 17,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "cast",
+      "rush"
+    ]
+  },
+  {
+    "id": "legion/legion-shrine-hart",
+    "file": "rigs/legion/legion-shrine-hart/rig.json",
+    "parts": 18,
+    "clips": [
+      "idle",
+      "run",
+      "ward"
+    ]
+  },
+  {
+    "id": "legion/legion-shrine-raven",
+    "file": "rigs/legion/legion-shrine-raven/rig.json",
+    "parts": 20,
+    "clips": [
+      "idle",
+      "fly",
+      "dive"
+    ]
+  },
+  {
+    "id": "legion/legion-tatter",
+    "file": "rigs/legion/legion-tatter/rig.json",
+    "parts": 7,
+    "clips": [
+      "idle",
+      "walk",
+      "recoil",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-wretch",
+    "file": "rigs/legion/legion-wretch/rig.json",
+    "parts": 15,
+    "clips": [
+      "idle",
+      "walk",
+      "recoil",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-choir-fire",
+    "file": "rigs/legion/legion-choir-fire/rig.json",
+    "parts": 6,
+    "clips": [
+      "burn"
+    ]
+  },
+  {
+    "id": "legion/legion-worn-votives",
+    "file": "rigs/legion/legion-worn-votives/rig.json",
+    "parts": 5,
+    "clips": [
+      "flicker"
+    ]
+  },
+  {
+    "id": "legion/legion-wake-bell",
+    "file": "rigs/legion/legion-wake-bell/rig.json",
+    "parts": 3,
+    "clips": [
+      "swing"
+    ]
+  },
+  {
+    "id": "legion/legion-echo-light",
+    "file": "rigs/legion/legion-echo-light/rig.json",
+    "parts": 1,
+    "clips": [
+      "turn"
+    ]
+  },
+  {
+    "id": "legion/legion-sun-lune",
+    "file": "rigs/legion/legion-sun-lune/rig.json",
+    "parts": 1,
+    "clips": [
+      "glide"
+    ]
+  },
+  {
+    "id": "legion/legion-silver-star",
+    "file": "rigs/legion/legion-silver-star/rig.json",
+    "parts": 1,
+    "clips": [
+      "spiral"
+    ]
+  },
+  {
+    "id": "legion/legion-red-comet",
+    "file": "rigs/legion/legion-red-comet/rig.json",
+    "parts": 6,
+    "clips": [
+      "blaze"
+    ]
+  },
+  {
+    "id": "legion/legion-thorn-rose",
+    "file": "rigs/legion/legion-thorn-rose/rig.json",
+    "parts": 4,
+    "clips": [
+      "bloom"
+    ]
+  },
+  {
+    "id": "legion/legion-rime-fan",
+    "file": "rigs/legion/legion-rime-fan/rig.json",
+    "parts": 4,
+    "clips": [
+      "split"
+    ]
+  },
+  {
+    "id": "legion/legion-scarlet-heart",
+    "file": "rigs/legion/legion-scarlet-heart/rig.json",
+    "parts": 1,
+    "clips": [
+      "beat"
+    ]
+  },
+  {
+    "id": "legion/legion-gather-star",
+    "file": "rigs/legion/legion-gather-star/rig.json",
+    "parts": 3,
+    "clips": [
+      "gather"
+    ]
+  },
+  {
+    "id": "legion/legion-vow-shrine",
+    "file": "rigs/legion/legion-vow-shrine/rig.json",
+    "parts": 3,
+    "clips": [
+      "hail"
+    ]
+  },
+  {
+    "id": "legion/legion-tide-spire",
+    "file": "rigs/legion/legion-tide-spire/rig.json",
+    "parts": 6,
+    "clips": [
+      "watch"
+    ]
+  },
+  {
+    "id": "legion/legion-wrath-crown",
+    "file": "rigs/legion/legion-wrath-crown/rig.json",
+    "parts": 11,
+    "clips": [
+      "burn",
+      "hell"
+    ]
+  },
+  {
+    "id": "legion/legion-oriel-bone",
+    "file": "rigs/legion/legion-oriel-bone/rig.json",
+    "parts": 3,
+    "clips": [
+      "sway"
+    ]
+  },
+  {
+    "id": "legion/legion-salt-font",
+    "file": "rigs/legion/legion-salt-font/rig.json",
+    "parts": 2,
+    "clips": [
+      "float"
+    ]
+  },
+  {
+    "id": "legion/legion-eclipse-sun",
+    "file": "rigs/legion/legion-eclipse-sun/rig.json",
+    "parts": 1,
+    "clips": [
+      "turn"
+    ]
+  },
+  {
+    "id": "legion/legion-veil-corona",
+    "file": "rigs/legion/legion-veil-corona/rig.json",
+    "parts": 6,
+    "clips": [
+      "watch",
+      "open"
+    ]
+  },
+  {
+    "id": "legion/legion-bront",
+    "file": "rigs/legion/legion-bront/rig.json",
+    "parts": 16,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "cast",
+      "rush"
+    ]
+  },
+  {
+    "id": "legion/legion-lumi",
+    "file": "rigs/legion/legion-lumi/rig.json",
+    "parts": 19,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "cast"
+    ]
+  },
+  {
+    "id": "legion/legion-nimra",
+    "file": "rigs/legion/legion-nimra/rig.json",
+    "parts": 19,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "cast",
+      "rush"
+    ]
+  },
+  {
+    "id": "legion/legion-seed-guard",
+    "file": "rigs/legion/legion-seed-guard/rig.json",
+    "parts": 14,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "rush"
+    ]
+  },
+  {
+    "id": "legion/legion-chestnut",
+    "file": "rigs/legion/legion-chestnut/rig.json",
+    "parts": 14,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil"
+    ]
+  },
+  {
+    "id": "legion/legion-burrow-runner",
+    "file": "rigs/legion/legion-burrow-runner/rig.json",
+    "parts": 20,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "cast"
+    ]
+  },
+  {
+    "id": "legion/legion-gilded-snail",
+    "file": "rigs/legion/legion-gilded-snail/rig.json",
+    "parts": 9,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil"
+    ]
+  },
+  {
+    "id": "legion/legion-spore-cap",
+    "file": "rigs/legion/legion-spore-cap/rig.json",
+    "parts": 14,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil"
+    ]
+  },
+  {
+    "id": "legion/legion-root-tusk",
+    "file": "rigs/legion/legion-root-tusk/rig.json",
+    "parts": 20,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "cast"
+    ]
+  },
+  {
+    "id": "legion/legion-damselfly",
+    "file": "rigs/legion/legion-damselfly/rig.json",
+    "parts": 10,
+    "clips": [
+      "idle",
+      "walk",
+      "cast",
+      "strike",
+      "recoil"
+    ]
+  },
+  {
+    "id": "legion/legion-throne-moth",
+    "file": "rigs/legion/legion-throne-moth/rig.json",
+    "parts": 14,
+    "clips": [
+      "idle",
+      "walk",
+      "cast",
+      "strike",
+      "recoil"
+    ]
+  },
+  {
+    "id": "legion/legion-plum-wyrm",
+    "file": "rigs/legion/legion-plum-wyrm/rig.json",
+    "parts": 19,
+    "clips": [
+      "idle",
+      "walk",
+      "cast",
+      "strike",
+      "recoil"
+    ]
+  },
+  {
+    "id": "legion/legion-mirrortail",
+    "file": "rigs/legion/legion-mirrortail/rig.json",
+    "parts": 19,
+    "clips": [
+      "idle",
+      "walk",
+      "strike",
+      "recoil",
+      "cast"
+    ]
+  },
+  {
+    "id": "legion/legion-tower-bud",
+    "file": "rigs/legion/legion-tower-bud/rig.json",
+    "parts": 6,
+    "clips": [
+      "idle",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-tower-seed-oak",
+    "file": "rigs/legion/legion-tower-seed-oak/rig.json",
+    "parts": 6,
+    "clips": [
+      "idle",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-tower-fan",
+    "file": "rigs/legion/legion-tower-fan/rig.json",
+    "parts": 6,
+    "clips": [
+      "idle",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-tower-quartz",
+    "file": "rigs/legion/legion-tower-quartz/rig.json",
+    "parts": 6,
+    "clips": [
+      "idle",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-tower-moon",
+    "file": "rigs/legion/legion-tower-moon/rig.json",
+    "parts": 3,
+    "clips": [
+      "idle",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-tower-cradle",
+    "file": "rigs/legion/legion-tower-cradle/rig.json",
+    "parts": 3,
+    "clips": [
+      "idle",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-tower-snow",
+    "file": "rigs/legion/legion-tower-snow/rig.json",
+    "parts": 3,
+    "clips": [
+      "idle",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-tower-spark",
+    "file": "rigs/legion/legion-tower-spark/rig.json",
+    "parts": 3,
+    "clips": [
+      "idle",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-tower-hive",
+    "file": "rigs/legion/legion-tower-hive/rig.json",
+    "parts": 3,
+    "clips": [
+      "idle",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-tower-roost",
+    "file": "rigs/legion/legion-tower-roost/rig.json",
+    "parts": 3,
+    "clips": [
+      "idle",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-tower-syrup",
+    "file": "rigs/legion/legion-tower-syrup/rig.json",
+    "parts": 3,
+    "clips": [
+      "idle",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-tower-queen",
+    "file": "rigs/legion/legion-tower-queen/rig.json",
+    "parts": 3,
+    "clips": [
+      "idle",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-tower-lodge",
+    "file": "rigs/legion/legion-tower-lodge/rig.json",
+    "parts": 3,
+    "clips": [
+      "idle",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-tower-rally",
+    "file": "rigs/legion/legion-tower-rally/rig.json",
+    "parts": 3,
+    "clips": [
+      "idle",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-tower-keep",
+    "file": "rigs/legion/legion-tower-keep/rig.json",
+    "parts": 3,
+    "clips": [
+      "idle",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-tower-runners",
+    "file": "rigs/legion/legion-tower-runners/rig.json",
+    "parts": 3,
+    "clips": [
+      "idle",
+      "strike"
+    ]
+  },
+  {
+    "id": "legion/legion-plum-bower",
+    "file": "rigs/legion/legion-plum-bower/rig.json",
+    "parts": 4,
+    "clips": [
+      "idle"
+    ]
+  },
+  {
+    "id": "legion/legion-lemon-tree",
+    "file": "rigs/legion/legion-lemon-tree/rig.json",
+    "parts": 2,
+    "clips": [
+      "idle"
+    ]
+  },
+  {
+    "id": "legion/legion-plum-gate",
+    "file": "rigs/legion/legion-plum-gate/rig.json",
+    "parts": 3,
+    "clips": [
+      "idle"
+    ]
+  },
+  {
+    "id": "legion/legion-plum-mill",
+    "file": "rigs/legion/legion-plum-mill/rig.json",
+    "parts": 2,
+    "clips": [
+      "idle"
+    ]
+  },
+  {
+    "id": "legion/legion-water-wheel",
+    "file": "rigs/legion/legion-water-wheel/rig.json",
+    "parts": 2,
+    "clips": [
+      "idle"
+    ]
+  },
+  {
+    "id": "legion/legion-kettle-hut",
+    "file": "rigs/legion/legion-kettle-hut/rig.json",
+    "parts": 2,
+    "clips": [
+      "idle"
+    ]
+  },
+  {
+    "id": "legion/legion-thorn-wreath",
+    "file": "rigs/legion/legion-thorn-wreath/rig.json",
+    "parts": 5,
+    "clips": [
+      "bind"
+    ]
+  },
+  {
+    "id": "legion/legion-tide-breaker",
+    "file": "rigs/legion/legion-tide-breaker/rig.json",
+    "parts": 2,
+    "clips": [
+      "break"
+    ]
+  },
+  {
+    "id": "legion/legion-summer-star",
+    "file": "rigs/legion/legion-summer-star/rig.json",
+    "parts": 6,
+    "clips": [
+      "bloom"
+    ]
+  },
+  {
+    "id": "legion/legion-gust-leaf",
+    "file": "rigs/legion/legion-gust-leaf/rig.json",
+    "parts": 3,
+    "clips": [
+      "whirl"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-tide-otter",
+    "file": "rigs/menagerie/menagerie-tide-otter/rig.json",
+    "parts": 19,
+    "clips": [
+      "Idle",
+      "Gather",
+      "Leap",
+      "Wave",
+      "Paddle"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-reef-crab",
+    "file": "rigs/menagerie/menagerie-reef-crab/rig.json",
+    "parts": 29,
+    "clips": [
+      "Idle",
+      "Gather",
+      "Leap",
+      "Wave",
+      "Paddle",
+      "Scuttle"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-mail-coupe",
+    "file": "rigs/menagerie/menagerie-mail-coupe/rig.json",
+    "parts": 5,
+    "clips": [
+      "Drive"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-ice-van",
+    "file": "rigs/menagerie/menagerie-ice-van/rig.json",
+    "parts": 5,
+    "clips": [
+      "Drive"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-quay-lorry",
+    "file": "rigs/menagerie/menagerie-quay-lorry/rig.json",
+    "parts": 7,
+    "clips": [
+      "Drive"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-reef-express",
+    "file": "rigs/menagerie/menagerie-reef-express/rig.json",
+    "parts": 5,
+    "clips": [
+      "Drive"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-sun-punt",
+    "file": "rigs/menagerie/menagerie-sun-punt/rig.json",
+    "parts": 1,
+    "clips": [
+      "Swell"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-salt-barge",
+    "file": "rigs/menagerie/menagerie-salt-barge/rig.json",
+    "parts": 1,
+    "clips": [
+      "Swell"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-tidemark",
+    "file": "rigs/menagerie/menagerie-tidemark/rig.json",
+    "parts": 2,
+    "clips": [
+      "Beacon"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-crosslight",
+    "file": "rigs/menagerie/menagerie-crosslight/rig.json",
+    "parts": 1,
+    "clips": [
+      "Signal"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-race-float",
+    "file": "rigs/menagerie/menagerie-race-float/rig.json",
+    "parts": 1,
+    "clips": [
+      "Buoy"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-sun-shell",
+    "file": "rigs/menagerie/menagerie-sun-shell/rig.json",
+    "parts": 1,
+    "clips": [
+      "Glint"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-chilli-trike",
+    "file": "rigs/menagerie/menagerie-chilli-trike/rig.json",
+    "parts": 4,
+    "clips": [
+      "Drive"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-violet-shuttle",
+    "file": "rigs/menagerie/menagerie-violet-shuttle/rig.json",
+    "parts": 3,
+    "clips": [
+      "Reel"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-salt-floe",
+    "file": "rigs/menagerie/menagerie-salt-floe/rig.json",
+    "parts": 1,
+    "clips": [
+      "Drift"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-tern",
+    "file": "rigs/menagerie/menagerie-tern/rig.json",
+    "parts": 5,
+    "clips": [
+      "Fly"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-cork-collar",
+    "file": "rigs/menagerie/menagerie-cork-collar/rig.json",
+    "parts": 1,
+    "clips": [
+      "Float"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-tide-cup",
+    "file": "rigs/menagerie/menagerie-tide-cup/rig.json",
+    "parts": 1,
+    "clips": [
+      "Award"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-medusa-lamp",
+    "file": "rigs/menagerie/menagerie-medusa-lamp/rig.json",
+    "parts": 1,
+    "clips": [
+      "Thermal"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-moon-wheel",
+    "file": "rigs/menagerie/menagerie-moon-wheel/rig.json",
+    "parts": 10,
+    "clips": [
+      "Ride"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-ridge-saddle",
+    "file": "rigs/menagerie/menagerie-ridge-saddle/rig.json",
+    "parts": 3,
+    "clips": [
+      "Grasp",
+      "Release"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-ridge-banner",
+    "file": "rigs/menagerie/menagerie-ridge-banner/rig.json",
+    "parts": 4,
+    "clips": [
+      "Flutter"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-salt-pump",
+    "file": "rigs/menagerie/menagerie-salt-pump/rig.json",
+    "parts": 2,
+    "clips": [
+      "Pump"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-firekite",
+    "file": "rigs/menagerie/menagerie-firekite/rig.json",
+    "parts": 19,
+    "clips": [
+      "Soar",
+      "Circle",
+      "Flap"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-sun-bell",
+    "file": "rigs/menagerie/menagerie-sun-bell/rig.json",
+    "parts": 5,
+    "clips": [
+      "Breeze",
+      "Ring"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-feather-span",
+    "file": "rigs/menagerie/menagerie-feather-span/rig.json",
+    "parts": 23,
+    "clips": [
+      "Crosswind"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-dryosaurus",
+    "file": "rigs/menagerie/menagerie-dryosaurus/rig.json",
+    "parts": 31,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Call",
+      "Graze",
+      "Ram"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-styracosaurus",
+    "file": "rigs/menagerie/menagerie-styracosaurus/rig.json",
+    "parts": 31,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Call",
+      "Graze",
+      "Ram"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-parasaurolophus",
+    "file": "rigs/menagerie/menagerie-parasaurolophus/rig.json",
+    "parts": 31,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Call",
+      "Graze",
+      "Ram"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-stegosaurus",
+    "file": "rigs/menagerie/menagerie-stegosaurus/rig.json",
+    "parts": 31,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Call",
+      "Graze",
+      "Ram"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-deinonychus",
+    "file": "rigs/menagerie/menagerie-deinonychus/rig.json",
+    "parts": 31,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Call",
+      "Feed",
+      "Ram"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-ankylosaurus",
+    "file": "rigs/menagerie/menagerie-ankylosaurus/rig.json",
+    "parts": 31,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Call",
+      "Graze",
+      "Ram"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-brachiosaurus",
+    "file": "rigs/menagerie/menagerie-brachiosaurus/rig.json",
+    "parts": 31,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Call",
+      "Graze",
+      "Ram"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-spinosaurus",
+    "file": "rigs/menagerie/menagerie-spinosaurus/rig.json",
+    "parts": 31,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Call",
+      "Feed",
+      "Ram"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-tyrannosaurus",
+    "file": "rigs/menagerie/menagerie-tyrannosaurus/rig.json",
+    "parts": 31,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Call",
+      "Feed",
+      "Ram"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-hatch-sluice",
+    "file": "rigs/menagerie/menagerie-hatch-sluice/rig.json",
+    "parts": 7,
+    "clips": [
+      "Release"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-amber-cradle",
+    "file": "rigs/menagerie/menagerie-amber-cradle/rig.json",
+    "parts": 5,
+    "clips": [
+      "Hatch"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-rift-lifter",
+    "file": "rigs/menagerie/menagerie-rift-lifter/rig.json",
+    "parts": 6,
+    "clips": [
+      "Hoist"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-condenser",
+    "file": "rigs/menagerie/menagerie-condenser/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cool"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-ridge-scope",
+    "file": "rigs/menagerie/menagerie-ridge-scope/rig.json",
+    "parts": 3,
+    "clips": [
+      "Survey"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-storm-beacon",
+    "file": "rigs/menagerie/menagerie-storm-beacon/rig.json",
+    "parts": 2,
+    "clips": [
+      "Alarm"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-caldera-twin",
+    "file": "rigs/menagerie/menagerie-caldera-twin/rig.json",
+    "parts": 9,
+    "clips": [
+      "Cruise",
+      "Berth"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-lotus",
+    "file": "rigs/menagerie/menagerie-lotus/rig.json",
+    "parts": 1,
+    "clips": [
+      "Ripples"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-storm-rider",
+    "file": "rigs/menagerie/menagerie-storm-rider/rig.json",
+    "parts": 15,
+    "clips": [
+      "Ride",
+      "Launch",
+      "Land",
+      "Rest"
+    ]
+  },
+  {
+    "id": "menagerie/menagerie-racing-silk",
+    "file": "rigs/menagerie/menagerie-racing-silk/rig.json",
+    "parts": 6,
+    "clips": [
+      "Canter",
+      "Wind"
+    ]
   }
 ]

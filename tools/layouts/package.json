@@ -1,0 +1,21 @@
+{
+  "name": "stack-worlds-layouts",
+  "version": "2.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "check": "node --check build.mjs && node --check audit.mjs && node --check model-set.mjs && node --check preview.mjs"
+  },
+  "dependencies": {
+    "gltf-validator": "2.0.0-dev.3.10",
+    "pngjs": "7.0.0"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "three": "0.181.2"
+  }
+}

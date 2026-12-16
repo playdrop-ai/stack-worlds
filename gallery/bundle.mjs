@@ -31,6 +31,7 @@ for (const face of ['outfit', 'dm-sans']) {
 }
 await copy('../ART-LICENSE.md', 'art.txt')
 await copy('../docs/img/worlds.jpg', 'worlds.jpg')
+await copy('../docs/img/arcade.png', 'arcade.png')
 await writeFile(join(outdir, 'licenses.txt'), licenses.join('\n\n'))
 await writeFile(join(outdir, '.nojekyll'), '')
 console.log('Gallery UI ready in build/site')

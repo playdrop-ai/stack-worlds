@@ -1,22 +1,32 @@
 # Stack Worlds
 
-[![Stack Worlds. Moru carries a castle through the clouds.](docs/img/worlds.jpg)](https://playdrop-ai.github.io/stack-worlds/)
+[![Stack Worlds. A dragon flies over a castle, a Spinosaurus and an otter.](docs/img/arcade.png)](https://playdrop-ai.github.io/stack-worlds/)
 
-**[Explore the models in 3D](https://playdrop-ai.github.io/stack-worlds/)** · [Get the complete collection](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/stack-worlds-all.zip) · [Pick a smaller pack](docs/packs.md) · [View on PlayDrop](https://www.playdrop.ai/asset-packs/olivier/stack-worlds)
+**[Explore the models in 3D](https://playdrop-ai.github.io/stack-worlds/)** · [Get the complete collection](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-all.zip) · [Pick a smaller pack](docs/packs.md) · [View on PlayDrop](https://www.playdrop.ai/asset-packs/olivier/stack-worlds)
 
-Build a city on a giant's back, follow a bus through a seaside town or teach a peacock to show off. Stack Worlds is an editable library of **5,615 designs** from 16 games. Grab a single model, use a whole neighborhood or make something new on the same grid.
+Hatch a dinosaur, send a knight into a dungeon or build a city on a giant’s back. Stack Worlds is an editable library of **6,304 designs** from 26 games. Grab a single model, use a whole neighborhood or make something new on the same grid.
 
 | What you need | What you get |
 | --- | --- |
-| A skyline | 2,001 buildings and structures, from a market stall to the Eiffel Tower |
-| Life in the streets | 1,389 animals, characters and vehicles |
-| The little details | 1,677 props, plants and pieces of scenery |
-| A game interface | [548 transparent pixel icons](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/stack-worlds-icons.zip) |
-| Movement | [150 articulated models, 509 named clips and four towns for Moru](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/stack-worlds-motion.zip) |
+| A skyline | 2,163 buildings and structures, from a market stall to the Eiffel Tower |
+| Life in the streets | 1,493 animals, characters and vehicles |
+| The little details | 1,897 props, plants and pieces of scenery |
+| A game interface | [751 transparent pixel icons](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-icons.zip) |
+| Movement | [428 animated models, 1,095 named clips and four towns for Moru](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-motion.zip) |
 
-The moving models are alternate versions. The [1,016 variants, parts and earlier studies](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/stack-worlds-extras.zip) and [190 ground tiles](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/stack-worlds-tiles.zip) are separate from the 5,615 designs.
+The moving models are alternate versions. The [1,016 variants, parts and earlier studies](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-extras.zip) and [190 ground tiles](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-tiles.zip) are separate from the 6,304 designs.
 
-[Watch the trailer](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/stack-worlds-landscape.mp4) · [Watch the one-minute making of](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/making-stack-worlds-landscape.mp4) · [Read the illustrated guide](docs/making.md)
+[Watch the new trailer](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-arcade-landscape.mp4) · [Vertical cut](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-arcade-portrait.mp4) · [Watch the one-minute making of](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/making-stack-worlds-landscape.mp4) · [Read the illustrated guide](docs/making.md) · [Original trailer](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/stack-worlds-landscape.mp4)
+
+## New in 2.1
+
+[Download the Arcade sets](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-arcade-sets.zip) to try all 689 new designs in 38 glTF scenes and four transparent icon grids. Open `underworld-actor.glb`, choose **In motion** and watch eleven dungeon creatures move together. [Take a character out of the scene](tools/layouts/) to use it at the original scale. You can get these same 689 designs as individual files in the eleven new collections.
+
+Of the 428 animated models, 403 have separate parts. You can pose a wing, a jaw or a wheel without moving the rest of the model. Two boats and 23 props move as one piece, so you can play their clips by applying the transform to the root.
+
+Pick a creature and see how it plays. The trailer cuts from a moving model to the moment it appears in each of the ten new games. In the gallery, choose **Download GLB** to keep the model or follow its game link to play.
+
+Explore [Dinosaur Reserve](https://playdrop-ai.github.io/stack-worlds/#collection=dinosaur-reserve), [Crucible Dungeons](https://playdrop-ai.github.io/stack-worlds/#collection=crucible-dungeons) and [nine other collections](docs/packs.md). Compare the [Spinosaurus walk](https://playdrop-ai.github.io/stack-worlds/#model=menagerie%2Fmenagerie-spinosaurus&clip=Walk) with its [feeding motion](https://playdrop-ai.github.io/stack-worlds/#model=menagerie%2Fmenagerie-spinosaurus&clip=Feed). Both clips use the same body and pivots. The [joint files](rigs/menagerie/menagerie-spinosaurus) let you change the tail or give it a new gait.
 
 ## Start with one model
 
@@ -78,6 +88,16 @@ These games use art from Stack Worlds or the original collections it grew from. 
 
 | Play | Look for |
 | --- | --- |
+| [Malvein – Dungeon Dominion](https://www.playdrop.ai/@olivier/malvein-dungeon-dominion) | An iron heart, gold seams, a moth augur and the basalt warden |
+| [Basalt Nine](https://www.playdrop.ai/@olivier/basalt-nine) | Nine dinosaurs, a hatchery and a storm-battered research park |
+| [Orra’s Sunvault](https://www.playdrop.ai/@olivier/orras-sunvault) | A human treasure hunter, vanishing steps and a gate that rises with the sun |
+| [Hopwharf](https://www.playdrop.ai/@olivier/hopwharf) | An otter threading a festival of boats, trams and trucks |
+| [Knellwake – Horde Survival](https://www.playdrop.ai/@olivier/knellwake-horde-survival) | A glass hart bursting from a ruined choir |
+| [Herdvault](https://www.playdrop.ai/@olivier/herdvault) | A rider, a woven saddle and a kite over a mountain pass |
+| [Plumspire Tower Defense](https://www.playdrop.ai/@olivier/plumspire-tower-defense) | Three orchard heroes, a hive palace and the cloudstep wyrm |
+| [Siege of Rookfen](https://www.playdrop.ai/@olivier/siege-of-rookfen) | A working grain mill and gatehouses that give way under siege |
+| [Iron Signal 87](https://www.playdrop.ai/@olivier/iron-signal-87) | A polar convoy, power stations and a freight train |
+| [Crownshore](https://www.playdrop.ai/@olivier/crownshore) | Coastal capitals, rival courts and a drake patrolling the islands |
 | [Puddlewild Zoo](https://www.playdrop.ai/@olivier/puddlewild-zoo) | Animal families, viewing decks and little tricks |
 | [Antlerkeep](https://www.playdrop.ai/@olivier/antlerkeep) | A walking citadel with a whole town on its back |
 | [Puffwick Hospital](https://www.playdrop.ai/@olivier/puffwick-hospital) | A hospital for runaway weather |

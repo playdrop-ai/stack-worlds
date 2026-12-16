@@ -47,13 +47,22 @@ def render(a, side=384, yaw=35, pitch=29, light=None, shading=1, aa=2):
     return im if aa == 1 else im.resize((side, side), Image.Resampling.LANCZOS)
 
 
+def icon_preview(image, side):
+    """Use integer magnification and centre wide or tall designs."""
+    w, h = image.size
+    factor = side // max(w, h) or side / max(w, h)
+    item = image.resize(
+        (max(1, int(w * factor)), max(1, int(h * factor))), Image.Resampling.NEAREST
+    )
+    out = Image.new("RGBA", (side, side))
+    out.paste(item, ((side - item.width) // 2, (side - item.height) // 2))
+    return out
+
+
 def model(row, side=384, yaw=None, pitch=None, aa=2):
     if row["kind"] == "icon":
-        return (
-            Image.open(ROOT / row["file"])
-            .convert("RGBA")
-            .resize((side, side), Image.Resampling.NEAREST)
-        )
+        with Image.open(ROOT / row["file"]) as source:
+            return icon_preview(source.convert("RGBA"), side)
     h = row["size"][2]
     if yaw is None:
         yaw = row.get(
