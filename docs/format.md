@@ -35,7 +35,7 @@ A ZIP contains exports for its selection. In a source checkout generated folders
 | `games` | Optional list of game keys for this design. Look up names in [the theme index](../collections.json). A shared design appears on one shelf and can serve several games. |
 | `recipe`, `closeUp` | An optional construction script and a separate high-density source |
 
-The downloadable catalog can also include `glb`, `preview`, `animated`, `rig` and `towns` relative paths. The full collection contains both primary and extra entries. Filter on `tier == "design"` to count the 6,304 designs.
+The downloadable catalog can also include `glb`, `preview`, `animated`, `rig` and `towns` relative paths. The full collection contains both primary and extra entries. Filter on `tier == "design"` to count the 7,609 designs.
 
 ## Coordinates and scale
 
@@ -112,7 +112,7 @@ With no destination, the tool prints the most common colors and their frequencie
 
 ![A peacock spreads its fan beside an elephant and a red panda](img/animals.jpg)
 
-Use the [animated GLBs](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-motion.zip) for ordinary runtime playback. Each clip has a name. Select one, play it on a loop and advance with elapsed seconds. For ground movement translate a parent in your game. The delivered static VOX is a single pose. The joint files let you swap parts without depending on how an editor interprets scene animation.
+Use the [animated GLBs](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-motion.zip) for ordinary runtime playback. Each clip has a name. Select one, play it on a loop and advance with elapsed seconds. For ground movement translate a parent in your game. The delivered static VOX is a single pose. The joint files let you swap parts without depending on how an editor interprets scene animation.
 
 [`rig.json` for Moru](../rigs/footfall/heroes-moru/rig.json) is a small example. For an animal with a long chain of moving parts, see the [Spinosaurus](../rigs/menagerie/menagerie-spinosaurus/rig.json). Version 1 describes rigid nodes.
 
@@ -130,6 +130,44 @@ python tools/town.py city
 ```
 
 To add a building, edit a list in [`PLANS`](../tools/town.py). Each entry specifies a model, a horizontal lot center and the longest edge. One layout unit is 25 cm. The exporter attaches the arrangement to the `Deck` node. Change the deck tilt and play `Walk` to check the attachment.
+
+## Seat a driver in a kart
+
+[![Six drivers lean into a turn in their own team colors](img/grid.png)](https://playdrop-ai.github.io/stack-worlds/#collection=coastal-circuits)
+
+The [Coastal Circuits](https://playdrop-ai.github.io/stack-worlds/#collection=coastal-circuits) set has eight drivers and six chassis. Start with the individual animated GLBs for [Rina](https://playdrop-ai.github.io/stack-worlds/#model=kart%2Fkart-rina&clip=Lean) and [Zipline](https://playdrop-ai.github.io/stack-worlds/#model=kart%2Fkart-zipline&clip=Countersteer). Keep both at unit scale. The two rigs use 24 cells per meter.
+
+1. Before moving either scene, find the world positions of `Frame` in the kart and `Seat` in the driver.
+2. Set the seat target 0.285 m above the frame pivot and 0.053 m behind it in the original glTF coordinates. Translate the driver by the difference between that target and the current seat position.
+3. Parent both to one group. Move that group around the track. Play the two animations with independent mixers so the front wheels can steer while the driver leans.
+
+The [assembly helper](../tools/layouts/ride.mjs) works with Three.js. The optional [team paint helper](../tools/layouts/team.mjs) creates new textures in the browser, leaving the source GLBs available to other racers. Save the two files next to this module. Pass in a Three.js scene and the URLs of the two downloaded GLBs.
+
+```js
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js"
+import { makeRide } from "./ride.mjs"
+import { teamPaint, teams } from "./team.mjs"
+
+export async function joinRace(scene, kartURL, driverURL) {
+  const loader = new GLTFLoader()
+  const [kart, driver] = await Promise.all(
+    [kartURL, driverURL].map(url => loader.loadAsync(url))
+  )
+  const pair = makeRide(kart, driver, "Countersteer", "Lean")
+  const restore = teamPaint(pair.group.children[0], teams.rina)
+  scene.add(pair.group)
+  return {
+    root: pair.group,
+    tick: seconds => pair.update(seconds),
+    leave() {
+      restore()
+      pair.dispose()
+    }
+  }
+}
+```
+
+Call `tick` once per frame with elapsed seconds since the last call. Use `Drive` and `Grid` for straight running. Swap `teams.rina` for four 24-bit colors in body, highlight, trim and shadow order. When the racer leaves, call `leave()` to release the painted materials and detach both clones. Dispose of the original geometries and textures once the last racer using them has left.
 
 ## Rendering and performance
 

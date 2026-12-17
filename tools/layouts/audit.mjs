@@ -5,6 +5,7 @@ import path from "node:path";
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 import { readGLB, sha } from "./model-set.mjs";
+import { packGrid, validateGrid, extension } from "./grid.mjs";
 const load = createRequire(import.meta.url);
 const { PNG } = load("pngjs");
 const validator = load("gltf-validator");
@@ -84,6 +85,12 @@ function compare(bundle, ref, idx, nodeBase, dst) {
       u.children,
       n.children?.map((k) => k + nodeBase),
     );
+    assert.deepEqual(u.scale, n.scale);
+    assert.deepEqual(u.rotation, n.rotation);
+    if (n.mesh === undefined) {
+      assert.equal(u.mesh, undefined);
+      continue;
+    }
     const m = g.meshes[u.mesh],
       o = original.meshes[n.mesh];
     assert.deepEqual(m.extras, o.extras);
@@ -109,7 +116,8 @@ function compare(bundle, ref, idx, nodeBase, dst) {
     }
     counts.parts++;
   }
-  if (original.animations) counts.joints += original.nodes.length;
+  if (original.animations)
+    counts.joints += original.nodes.filter((n) => !n.scale).length;
   const local = (g.animations || []).filter(
     (a) => a.extras.id === dst.extras.id,
   );
@@ -170,7 +178,12 @@ async function checkScene(k, file) {
         : exportsFolder + "glb/" + id + ".glb",
     );
     assert.equal(rack.extras.sourceDigest, sha(data));
-    const ref = readGLB(data);
+    const original = readGLB(data);
+    const ref = k.grid ? packGrid(original, item.voxelsPerMeter) : original;
+    if (k.grid) {
+      assert.deepEqual(g.extensionsRequired, [extension]);
+      validateGrid(original, ref, item.voxelsPerMeter);
+    }
     // JSON serialization canonicalizes negative zero. Binary data is compared separately.
     ref.g = JSON.parse(JSON.stringify(ref.g));
     assert.equal(rack.children[0], idx + 1);
@@ -185,9 +198,23 @@ for (const k of kits) {
   if (k.kind === "icon") icons(k, file);
   else await checkScene(k, file);
 }
-assert.equal(seen.size, 689);
-assert.equal(counts.clips, 586);
-assert.equal(counts.actor, 104);
-assert.equal(counts.joints, 1952);
-assert.equal(counts.icon, 203);
+const grid = kits.some((k) => k.grid);
+if (grid) {
+  const layout = JSON.parse(
+    fs.readFileSync(new URL("./frontier.json", import.meta.url)),
+  );
+  const ids = [...designs.values()]
+    .filter((r) => Object.hasOwn(layout.families, r.set) && r.tier === "design")
+    .map((r) => r.id);
+  assert.deepEqual([...seen].sort(), ids.sort());
+  assert.equal(seen.size, layout.designs);
+  for (const key of ["clips", "actor", "joints", "icon"])
+    assert.equal(counts[key], layout[key], key);
+} else {
+  assert.equal(seen.size, 689);
+  assert.equal(counts.clips, 586);
+  assert.equal(counts.actor, 104);
+  assert.equal(counts.joints, 1952);
+  assert.equal(counts.icon, 203);
+}
 console.log("Verified", kits.length, "displays", counts);

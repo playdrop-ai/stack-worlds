@@ -14,8 +14,10 @@ def make(layouts: Path, previews: Path, archive: Path):
     files = {n: repo / n for n in ('ART-LICENSE.md', 'LICENSE')}
     files['README.md'] = tools / 'README.md'
     files['index.json'] = layouts / 'index.json'
-    assert len(stills) == 38 and len(entries) == 42
-    assert len({s for r in entries for s in r['ids']}) == 689
+    grid = any(r.get('grid') for r in entries)
+    count = json.loads((tools / 'frontier.json').read_text())['designs'] if grid else 689
+    assert len(stills) == sum(r['kind'] != 'icon' for r in entries)
+    assert len({s for r in entries for s in r['ids']}) == sum(len(r['ids']) for r in entries) == count
     for entry in entries:
         key = entry['key']
         assert key.replace('-', '').isalnum()
@@ -31,7 +33,7 @@ def make(layouts: Path, previews: Path, archive: Path):
             assert receipt['model'] == entry['sha']
             assert receipt['source'] == entry['clips']
             files['previews/' + key + '.png'] = shot
-    assert len(files) == 84
+    assert len(files) == 4 + len(entries) + len(stills)
     manifest = []
     with ZipFile(archive, 'x') as z:
         def write(name, data):

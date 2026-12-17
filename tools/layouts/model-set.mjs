@@ -1,6 +1,7 @@
 // A display scene for a library of rigid voxel rigs. Each removable display node
-// has one child in the original metre space. All source vertex, index, palette
-// and animation buffers are copied byte for byte.
+// has one child in the original metre space. In grid mode add an unanimated
+// leaf to each joint. All original rotations, offsets and clips survive intact.
+import { extension, packGrid } from "./grid.mjs";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 
@@ -72,7 +73,7 @@ function bounds(g) {
 }
 const move = (x, by) =>
   Object.fromEntries(Object.entries(x).map(([k, v]) => [k, v + by]));
-export function assemble(title, items) {
+export function assemble(title, items, grid = false) {
   const stage = { name: title, nodes: [] };
   const g = {
     asset: {
@@ -92,12 +93,13 @@ export function assemble(title, items) {
     images: [],
     animations: [],
   };
+  if (grid) g.extensionsUsed = g.extensionsRequired = [extension];
   let offset = 0;
   const binary = [],
     group = [],
     timelines = new Map(),
     size = items.length;
-  assert(size > 1 && size <= 30);
+  assert(size >= 1 && size <= 30);
   const columns = Math.ceil(Math.sqrt(size)),
     rows = Math.ceil(size / columns);
   const perRow = Math.floor(size / rows),
@@ -106,8 +108,8 @@ export function assemble(title, items) {
     column = 0;
   for (const { id, name, data, density } of items) {
     const src = readGLB(data);
-    const { g: part, b } = src;
-    const pos = bounds(part);
+    const pos = bounds(src.g);
+    const { g: part, b } = grid ? packGrid(src, density) : src;
     const across = perRow + Number(row < wider);
     // The shallow stair keeps the back row visible at a low camera angle.
     const x = (column - (across - 1) / 2) * 2.65;
@@ -209,7 +211,7 @@ export function assemble(title, items) {
       const next = {
         ...n,
         name: prefix + "_" + j + "_" + n.name,
-        mesh: n.mesh + base.meshes,
+        ...(n.mesh === undefined ? {} : { mesh: n.mesh + base.meshes }),
       };
       if (n.children) next.children = n.children.map((k) => k + base.nodes);
       g.nodes.push(next);

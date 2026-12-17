@@ -133,6 +133,14 @@ def main():
     order = list(
         dict.fromkeys(
             [
+                "warlords/warlords-maera",
+                "invasion/invasion-gorer",
+                "tamer/tamer-vaeli",
+                "frost/frost-boiler-3",
+                "relic/relic-iria",
+                "scrap/scrap-riff",
+                "warlords/warlords-dragon",
+                "brawl/brawl-zia",
                 "menagerie/menagerie-spinosaurus",
                 "legion/legion-bull",
                 "banners/banners-rook-keep",

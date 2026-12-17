@@ -6,13 +6,22 @@ import fs from "node:fs";
 import assert from "node:assert/strict";
 import { assemble, sha, readGLB } from "./model-set.mjs";
 const { PNG } = createRequire(import.meta.url)("pngjs");
-const [src, dir] = process.argv.slice(2).map((s) => path.resolve(s));
+const [src, dir] = process.argv.slice(2, 4).map((s) => path.resolve(s));
 assert(src && dir && src !== dir && !dir.startsWith(src + "/"));
 const source = (f) => fs.readFileSync(path.join(src, f));
 const exportsFolder = fs.existsSync(path.join(src, "animated")) ? "" : "build/";
 const lib = JSON.parse(source("library.json"));
 const index = JSON.parse(source("collections.json"));
-assert.equal(index.version, "2.1.0");
+const edition =
+  process.argv[4] || (index.version === "2.1.0" ? "arcade" : "frontier");
+assert(["arcade", "frontier"].includes(edition));
+const grid = edition === "frontier";
+assert(
+  grid ? index.version === "2.2.0" : ["2.1.0", "2.2.0"].includes(index.version),
+);
+const layout = JSON.parse(
+  fs.readFileSync(new URL("./frontier.json", import.meta.url)),
+);
 const byId = new Map(lib.map((v) => [v.id, v]));
 const kits = [];
 const pieces = new Map();
@@ -24,18 +33,20 @@ const byKind = {
   prop: ["Scenery", "prop"],
   building: ["Buildings", "environment"],
 };
-const species = {
-  "crucible-dungeons": "Underworld",
-  "dinosaur-reserve": "Dinosaur",
-  "sunvault-ruins": "Temple",
-  "festival-piers": "Harbour",
-  "twilight-bells": "Spirit",
-  "highland-trails": "Highland",
-  "orchard-defenders": "Orchard",
-  "raven-court": "Castle",
-  "snowline-convoy": "Snowline",
-  "island-sovereigns": "Island",
-};
+const species = grid
+  ? layout.themes
+  : {
+      "crucible-dungeons": "Underworld",
+      "dinosaur-reserve": "Dinosaur",
+      "sunvault-ruins": "Temple",
+      "festival-piers": "Harbour",
+      "twilight-bells": "Spirit",
+      "highland-trails": "Highland",
+      "orchard-defenders": "Orchard",
+      "raven-court": "Castle",
+      "snowline-convoy": "Snowline",
+      "island-sovereigns": "Island",
+    };
 function remember(entries) {
   for (const r of entries) {
     assert.equal(r.tier, "design");
@@ -102,8 +113,8 @@ function makeStage(t, kind) {
     const sub =
       species[id].toLowerCase() + "-" + kind + (suffix ? "-" + (j + 1) : "");
     const filename = sub + ".glb";
-    assert(list.length > 1, name);
-    const file = assemble(name, list);
+    assert(list.length > 1 || grid, name);
+    const file = assemble(name, list, grid);
     const clips = list.reduce((n, r) => n + r.clips, 0);
     const doc = readGLB(file).g;
     const demo = !!doc.animations?.[0].extras.preview;
@@ -119,6 +130,7 @@ function makeStage(t, kind) {
       kind,
       clips,
       demo,
+      ...(grid ? { grid: true } : {}),
       filename,
       bytes: file.length,
       sha: sha(file),
@@ -131,20 +143,34 @@ function makeStage(t, kind) {
 function icons(t) {
   const items = t.designs.map((id) => byId.get(id));
   remember(items);
-  for (const [set, token, size, name] of [
-    ["legion", "verse", 216, "Magic windows"],
-    ["legion", "fight", 48, "Spells and supplies"],
-    ["menagerie", "ride", 80, "Expedition badges"],
-    ["banners", "crown", 24, "Orders and resources"],
-  ]) {
+  const groups = grid
+    ? [...new Set(items.map((r) => r.set))].map((set) => [
+        set,
+        layout.families[set].key,
+        null,
+        layout.families[set].title,
+      ])
+    : [
+        ["legion", "verse", 216, "Magic windows"],
+        ["legion", "fight", 48, "Spells and supplies"],
+        ["menagerie", "ride", 80, "Expedition badges"],
+        ["banners", "crown", 24, "Orders and resources"],
+      ];
+  for (const [set, token, size, name] of groups) {
     const list = items.filter(
       (r) =>
         r.set === set &&
         (set !== "legion" || r.size[0] > 48 === (token === "verse")),
     );
     assert(list.length > 0);
-    const w = size,
-      h = token === "verse" ? 128 : set === "menagerie" ? 64 : size;
+    const w = grid ? Math.max(...list.map((r) => r.size[0])) : size,
+      h = grid
+        ? Math.max(...list.map((r) => r.size[1]))
+        : token === "verse"
+          ? 128
+          : set === "menagerie"
+            ? 64
+            : size;
     const columns = Math.ceil(Math.sqrt(list.length));
     const rows = Math.ceil(list.length / columns);
     const png = new PNG({ width: w * columns, height: h * rows });
@@ -196,18 +222,22 @@ function icons(t) {
 for (const t of index.themes) {
   if (Object.hasOwn(species, t.id))
     for (const kind of Object.keys(byKind)) makeStage(t, kind);
-  if (t.id === "arcade-icons") icons(t);
+  if (t.id === (grid ? "frontier-icons" : "arcade-icons")) icons(t);
 }
 const members = lib.filter(
   (r) =>
-    ["legion", "menagerie", "banners"].includes(r.set) && r.tier === "design",
+    (grid
+      ? Object.hasOwn(layout.families, r.set)
+      : ["legion", "menagerie", "banners"].includes(r.set)) &&
+    r.tier === "design",
 );
 assert.deepEqual([...pieces.keys()].sort(), members.map((r) => r.id).sort());
 assert.equal(
   kits.reduce((n, r) => n + r.clips, 0),
-  586,
+  grid ? layout.clips : 586,
 );
-assert.equal(pieces.size, 689);
+assert.equal(pieces.size, grid ? layout.designs : 689);
+assert.equal(kits.length, new Set(kits.map((k) => k.key)).size);
 write("index.json", JSON.stringify(kits, null, 2) + "\n");
 for (const k of kits) console.log(k.key, k.ids.length, k.clips, k.bytes);
 console.log(

@@ -1,32 +1,32 @@
 # Stack Worlds
 
-[![Stack Worlds. A dragon flies over a castle, a Spinosaurus and an otter.](docs/img/arcade.png)](https://playdrop-ai.github.io/stack-worlds/)
+[![Stack Worlds. A dragon flies above a mounted knight, an alien and a racing car.](docs/img/frontier.png)](https://playdrop-ai.github.io/stack-worlds/)
 
-**[Explore the models in 3D](https://playdrop-ai.github.io/stack-worlds/)** · [Get the complete collection](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-all.zip) · [Pick a smaller pack](docs/packs.md) · [View on PlayDrop](https://www.playdrop.ai/asset-packs/olivier/stack-worlds)
+**[Explore the models in 3D](https://playdrop-ai.github.io/stack-worlds/)** · [Get the complete collection](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-all.zip) · [Pick a smaller pack](docs/packs.md) · [View on PlayDrop](https://www.playdrop.ai/asset-packs/olivier/stack-worlds)
 
-Hatch a dinosaur, send a knight into a dungeon or build a city on a giant’s back. Stack Worlds is an editable library of **6,304 designs** from 26 games. Grab a single model, use a whole neighborhood or make something new on the same grid.
+Seat a driver in a kart, animate an alien charge or build a city on a giant’s back. Stack Worlds is an editable library of **7,609 designs** from 36 games. Try one model in your browser, paint it in your team colors and take it into your own game.
 
 | What you need | What you get |
 | --- | --- |
-| A skyline | 2,163 buildings and structures, from a market stall to the Eiffel Tower |
-| Life in the streets | 1,493 animals, characters and vehicles |
-| The little details | 1,897 props, plants and pieces of scenery |
-| A game interface | [751 transparent pixel icons](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-icons.zip) |
-| Movement | [428 animated models, 1,095 named clips and four towns for Moru](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-motion.zip) |
+| A skyline | 2,439 buildings and structures, from a market stall to the Eiffel Tower |
+| Life in the streets | 1,756 animals, characters and vehicles |
+| The little details | 2,350 props, plants and pieces of scenery |
+| A game interface | [1,064 transparent pixel icons](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-icons.zip) |
+| Movement | [816 animated models, 2,376 named clips and four towns for Moru](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-motion.zip) |
 
-The moving models are alternate versions. The [1,016 variants, parts and earlier studies](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-extras.zip) and [190 ground tiles](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-tiles.zip) are separate from the 6,304 designs.
+The moving models are alternate versions. The [1,016 variants, parts and earlier studies](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-extras.zip) and [190 ground tiles](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-tiles.zip) are separate from the 7,609 designs.
 
-[Watch the new trailer](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-arcade-landscape.mp4) · [Vertical cut](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-arcade-portrait.mp4) · [Watch the one-minute making of](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/making-stack-worlds-landscape.mp4) · [Read the illustrated guide](docs/making.md) · [Original trailer](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/stack-worlds-landscape.mp4)
+[Watch the Frontier trailer](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-frontier-landscape.mp4) · [Vertical cut](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-frontier-portrait.mp4) · [Watch the one-minute making of](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/making-stack-worlds-landscape.mp4) · [Read the illustrated guide](docs/making.md)
 
-## New in 2.1
+## New in 2.2
 
-[Download the Arcade sets](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-arcade-sets.zip) to try all 689 new designs in 38 glTF scenes and four transparent icon grids. Open `underworld-actor.glb`, choose **In motion** and watch eleven dungeon creatures move together. [Take a character out of the scene](tools/layouts/) to use it at the original scale. You can get these same 689 designs as individual files in the eleven new collections.
+[Download the Frontier sets](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-frontier-sets.zip) to explore 1,305 designs from ten new games in 77 glTF scenes and 6 transparent icon grids. Find [Maera on horseback](https://playdrop-ai.github.io/stack-worlds/#model=warlords%2Fwarlords-maera&clip=March), watch a [Gorer charge](https://playdrop-ai.github.io/stack-worlds/#model=invasion%2Finvasion-gorer&clip=Trample) or try a [car mid-drift](https://playdrop-ai.github.io/stack-worlds/#model=scrap%2Fscrap-riff&clip=Drift). The 388 new moving models have 1,281 named clips. Open a scene and choose **In motion** to see its cast move together. [Take one model out](tools/layouts/) to use it at the original scale.
 
-Of the 428 animated models, 403 have separate parts. You can pose a wing, a jaw or a wheel without moving the rest of the model. Two boats and 23 props move as one piece, so you can play their clips by applying the transform to the root.
+[![Drivers in six different chassis with matching team paint](docs/img/grid.png)](docs/format.md#seat-a-driver-in-a-kart)
 
-Pick a creature and see how it plays. The trailer cuts from a moving model to the moment it appears in each of the ten new games. In the gallery, choose **Download GLB** to keep the model or follow its game link to play.
+[Build a racing team](docs/format.md#seat-a-driver-in-a-kart) with eight drivers, six karts and a four-color paint job. The sample keeps the driver seated as the kart steers and the driver leans. Pick another driver or swap in your own colors without changing the files.
 
-Explore [Dinosaur Reserve](https://playdrop-ai.github.io/stack-worlds/#collection=dinosaur-reserve), [Crucible Dungeons](https://playdrop-ai.github.io/stack-worlds/#collection=crucible-dungeons) and [nine other collections](docs/packs.md). Compare the [Spinosaurus walk](https://playdrop-ai.github.io/stack-worlds/#model=menagerie%2Fmenagerie-spinosaurus&clip=Walk) with its [feeding motion](https://playdrop-ai.github.io/stack-worlds/#model=menagerie%2Fmenagerie-spinosaurus&clip=Feed). Both clips use the same body and pivots. The [joint files](rigs/menagerie/menagerie-spinosaurus) let you change the tail or give it a new gait.
+[Arcade sets](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-arcade-sets.zip) · [Arcade trailer](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-arcade-landscape.mp4) · [Original trailer](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/stack-worlds-landscape.mp4)
 
 ## Start with one model
 
@@ -88,6 +88,16 @@ These games use art from Stack Worlds or the original collections it grew from. 
 
 | Play | Look for |
 | --- | --- |
+| [Talus Red – Alien Invasion RTS](https://www.playdrop.ai/@olivier/talus-red-alien-invasion-rts) | A human landing force, a tracked ore hauler and a charging Gorer |
+| [Lords of Whitecrag](https://www.playdrop.ai/@olivier/lords-of-whitecrag) | Maera on horseback, a dragon in flight and the stronghold of Whitecrag |
+| [Fangtrail – Monster Tamer](https://www.playdrop.ai/@olivier/fangtrail-monster-tamer) | Sena, the creatures of Sunbank and the team icons |
+| [Iria and the Black Star](https://www.playdrop.ai/@olivier/iria-and-the-black-star) | Iria, her shield and the enemies of Glass Valley |
+| [Nitro Coast Kart Racing](https://www.playdrop.ai/@olivier/nitro-coast-kart-racing) | Eight drivers, six karts and moving trackside scenery |
+| [Gardens of Briar Hall](https://www.playdrop.ai/@olivier/gardens-of-briar-hall) | Nell, a fountain, a skiff and the grounds of Briar Hall |
+| [Wreckvolt – Car Arena](https://www.playdrop.ai/@olivier/wreckvolt-car-arena) | Riff, Swerve and the Hauler racing for the crown |
+| [Rimehaul – Frozen City Survival](https://www.playdrop.ai/@olivier/rimehaul-frozen-city-survival) | Vera and the three stages of the town boiler |
+| [Bridge of Kings – Tower Duel](https://www.playdrop.ai/@olivier/bridge-of-kings-tower-duel) | A flying drake, a captain and the troops guarding the bridge |
+| [Rumble District – 3v3 Arena](https://www.playdrop.ai/@olivier/rumble-district-3v3-arena) | Zia, Bax and Miri in the rooftop arena |
 | [Malvein – Dungeon Dominion](https://www.playdrop.ai/@olivier/malvein-dungeon-dominion) | An iron heart, gold seams, a moth augur and the basalt warden |
 | [Basalt Nine](https://www.playdrop.ai/@olivier/basalt-nine) | Nine dinosaurs, a hatchery and a storm-battered research park |
 | [Orra’s Sunvault](https://www.playdrop.ai/@olivier/orras-sunvault) | A human treasure hunter, vanishing steps and a gate that rises with the sun |

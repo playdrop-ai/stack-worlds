@@ -11,6 +11,19 @@ PACK = "https://www.playdrop.ai/asset-packs/olivier/stack-worlds"
 
 def main():
     catalog = json.loads((ROOT / "collections.json").read_text("utf-8"))
+    def read(name):
+        return json.loads((ROOT / name).read_text("utf-8"))
+
+    art = read("library.json")
+    rigs = read("rigs/index.json")
+    clips = sum(len(r["clips"]) for r in rigs)
+    tiles = len(read("tiles/index.json"))
+    main_ids = [r["id"] for r in art if r["tier"] == "design"]
+    listed = [item for theme in catalog["themes"] for item in theme["designs"]]
+    if len(set(listed)) != len(listed) or sorted(listed) != sorted(main_ids):
+        raise ValueError("Assign each primary design to exactly one theme")
+    icons = sum(r["kind"] == "icon" and r["tier"] == "design" for r in art)
+    extras = len(art) - len(main_ids)
     release = (
         "https://github.com/playdrop-ai/stack-worlds/releases/download/v"
         + catalog["version"]
@@ -32,16 +45,21 @@ def main():
         "## One download",
         "",
         f"- **{link('all', 'Everything')}** includes all designs, variants, tiles, previews, rigs and ready-to-use GLBs.",
-        f"- **{link('motion', 'Motion')}** includes 428 animated designs, 1,095 animation clips, editable joints and four towns. On PlayDrop, see [Animated Wildlife]({PACK}-animated-wildlife) and the moving town examples in the [main pack]({PACK}).",
-        f"- **{link('icons', 'Icons')}** includes 751 transparent PNGs.",
-        f"- **{link('tiles', 'Ground')}** includes 190 street, terrain and pavement tiles.",
-        f"- **{link('extras', 'Extras')}** includes 1,016 variants, components and earlier studies.",
+        f"- **{link('motion', 'Motion')}** includes {len(rigs):,} animated designs, {clips:,} animation clips, editable joints and four towns. On PlayDrop, see [Animated Wildlife]({PACK}-animated-wildlife) and the moving town examples in the [main pack]({PACK}).",
+        f"- **{link('icons', 'Icons')}** includes {icons:,} transparent PNGs.",
+        f"- **{link('tiles', 'Ground')}** includes {tiles:,} street, terrain and pavement tiles.",
+        f"- **{link('extras', 'Extras')}** includes {extras:,} variants, components and earlier studies.",
+        "",
+        "## Models arranged in scenes",
+        "",
+        f"Open a [Frontier scene]({release}/stack-worlds-frontier-sets.zip) to see a whole group move together. The [Arcade scenes](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-arcade-sets.zip) cover the earlier collection. Both downloads reuse the models in the table below. See [how to take out one model](../tools/layouts/README.md).",
         "",
         "## By theme",
         "",
-        "Choose a title for the interactive gallery, a ZIP for the editable sources and exports, or a PlayDrop page for individual assets. All 6,304 designs appear once in the table. Sizes are compressed decimal units.",
+        f"Choose a title for the interactive gallery, a ZIP for the editable sources and exports, or a PlayDrop page for individual assets. All {len(main_ids):,} designs appear once in the table. Sizes are compressed decimal units.",
     ]
     sections = {
+        "orbital-front": "Alien worlds, lost kingdoms and racing circuits",
         "crucible-dungeons": "Dungeons, dinosaurs and frontier adventures",
         "raven-court": "Sieges, convoys and island kingdoms",
         "zoo-habitats": "Wildlife, rivers and castles",

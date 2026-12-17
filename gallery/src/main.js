@@ -25,6 +25,20 @@ const category = {
   icon: 'Pixel icon',
 }
 const stories = {
+  'warlords/warlords-maera':
+    'Choose March to watch the horse change its stride. Switch to Strike to see how the rider moves in the saddle.',
+  'invasion/invasion-gorer':
+    'Six legs and two heavy horns. Pause Trample and turn the model to see which feet touch the ground.',
+  'scrap/scrap-riff':
+    'Compare Drift with Launch. Watch the body and wheels move independently.',
+  'tamer/tamer-vaeli':
+    'Try Cheer, then pause on a favorite pose and turn the creature around.',
+  'relic/relic-iria':
+    'Try Run, Guard and Cast. The same moving parts give the river guardian three distinct poses.',
+  'frost/frost-vera':
+    'Switch from Shiver to Warm to see Vera find shelter by the boiler.',
+  'brawl/brawl-zia':
+    'Watch the skyway courier sprint and then try Victory.',
   'menagerie/menagerie-spinosaurus':
     'Choose Feed to see the jaw open and the tail balance the head.',
   'menagerie/menagerie-tide-otter':

@@ -21,8 +21,15 @@ await build({
   chunkNames: 'parts/[name]-[hash]',
   legalComments: 'eof',
 })
-for (const file of ['style.css', 'index.html', 'mark.svg', 'sky0.webp', 'sky1.webp', 'sky2.webp'])
+for (const file of ['style.css', 'mark.svg', 'sky0.webp', 'sky1.webp', 'sky2.webp'])
   await copy('src/' + file, file)
+const catalog = JSON.parse(await read('../collections.json'))
+const count = catalog.themes.reduce((n, t) => n + t.designs.length, 0)
+const template = await read('src/index.html')
+const html = template
+  .replaceAll('{{designs}}', count.toLocaleString('en-US'))
+  .replaceAll('{{games}}', String(Object.keys(catalog.games).length))
+await writeFile(join(outdir, 'index.html'), html)
 const licenses = [await read('../LICENSE'), await read('node_modules/three/LICENSE')]
 for (const face of ['outfit', 'dm-sans']) {
   const source = 'node_modules/@fontsource-variable/' + face
@@ -32,6 +39,7 @@ for (const face of ['outfit', 'dm-sans']) {
 await copy('../ART-LICENSE.md', 'art.txt')
 await copy('../docs/img/worlds.jpg', 'worlds.jpg')
 await copy('../docs/img/arcade.png', 'arcade.png')
+await copy('../docs/img/frontier.png', 'frontier.png')
 await writeFile(join(outdir, 'licenses.txt'), licenses.join('\n\n'))
 await writeFile(join(outdir, '.nojekyll'), '')
 console.log('Gallery UI ready in build/site')

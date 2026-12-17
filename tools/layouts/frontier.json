@@ -1,0 +1,61 @@
+{
+  "themes": {
+    "orbital-front": "orbital",
+    "whitecrag": "whitecrag",
+    "sunbank": "sunbank",
+    "glass-valley": "glass",
+    "coastal-circuits": "kart",
+    "briar-hall": "briar",
+    "dockyard-derby": "derby",
+    "snowline-railway": "railway",
+    "bridge-guard": "bridge",
+    "rooftop-rivals": "arena"
+  },
+  "families": {
+    "invasion": {
+      "key": "orbital",
+      "title": "Orbital Front"
+    },
+    "warlords": {
+      "key": "whitecrag",
+      "title": "Whitecrag"
+    },
+    "tamer": {
+      "key": "sunbank",
+      "title": "Sunbank"
+    },
+    "relic": {
+      "key": "glass",
+      "title": "Glass Valley"
+    },
+    "kart": {
+      "key": "kart",
+      "title": "Coastal Circuits"
+    },
+    "estate": {
+      "key": "briar",
+      "title": "Briar Hall"
+    },
+    "scrap": {
+      "key": "derby",
+      "title": "Dockyard Derby"
+    },
+    "frost": {
+      "key": "railway",
+      "title": "Snowline Railway"
+    },
+    "citadel": {
+      "key": "bridge",
+      "title": "Bridge Guard"
+    },
+    "brawl": {
+      "key": "arena",
+      "title": "Rooftop Rivals"
+    }
+  },
+  "designs": 1305,
+  "clips": 1281,
+  "joints": 3472,
+  "actor": 263,
+  "icon": 313
+}

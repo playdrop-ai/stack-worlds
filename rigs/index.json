@@ -4089,5 +4089,4002 @@
       "Canter",
       "Wind"
     ]
+  },
+  {
+    "id": "invasion/invasion-relay",
+    "file": "rigs/invasion/invasion-relay/rig.json",
+    "parts": 2,
+    "clips": [
+      "Sweep"
+    ]
+  },
+  {
+    "id": "invasion/invasion-keel",
+    "file": "rigs/invasion/invasion-keel/rig.json",
+    "parts": 4,
+    "clips": [
+      "Reentry"
+    ]
+  },
+  {
+    "id": "invasion/invasion-berth",
+    "file": "rigs/invasion/invasion-berth/rig.json",
+    "parts": 2,
+    "clips": [
+      "Distress"
+    ]
+  },
+  {
+    "id": "invasion/invasion-marine",
+    "file": "rigs/invasion/invasion-marine/rig.json",
+    "parts": 10,
+    "clips": [
+      "March",
+      "Fire",
+      "Watch"
+    ]
+  },
+  {
+    "id": "invasion/invasion-crawler",
+    "file": "rigs/invasion/invasion-crawler/rig.json",
+    "parts": 9,
+    "clips": [
+      "Haul",
+      "Load",
+      "Tip"
+    ]
+  },
+  {
+    "id": "invasion/invasion-bastion",
+    "file": "rigs/invasion/invasion-bastion/rig.json",
+    "parts": 5,
+    "clips": [
+      "Traverse",
+      "Discharge",
+      "Scan"
+    ]
+  },
+  {
+    "id": "invasion/invasion-vanguard",
+    "file": "rigs/invasion/invasion-vanguard/rig.json",
+    "parts": 10,
+    "clips": [
+      "March",
+      "Fire",
+      "Watch"
+    ]
+  },
+  {
+    "id": "invasion/invasion-medic",
+    "file": "rigs/invasion/invasion-medic/rig.json",
+    "parts": 10,
+    "clips": [
+      "March",
+      "Fire",
+      "Watch"
+    ]
+  },
+  {
+    "id": "invasion/invasion-lancer",
+    "file": "rigs/invasion/invasion-lancer/rig.json",
+    "parts": 5,
+    "clips": [
+      "Bank",
+      "Dive"
+    ]
+  },
+  {
+    "id": "invasion/invasion-anvil",
+    "file": "rigs/invasion/invasion-anvil/rig.json",
+    "parts": 7,
+    "clips": [
+      "Lift",
+      "Barrage"
+    ]
+  },
+  {
+    "id": "invasion/invasion-lander",
+    "file": "rigs/invasion/invasion-lander/rig.json",
+    "parts": 2,
+    "clips": [
+      "Track"
+    ]
+  },
+  {
+    "id": "invasion/invasion-barracks",
+    "file": "rigs/invasion/invasion-barracks/rig.json",
+    "parts": 2,
+    "clips": [
+      "Open"
+    ]
+  },
+  {
+    "id": "invasion/invasion-foundry",
+    "file": "rigs/invasion/invasion-foundry/rig.json",
+    "parts": 2,
+    "clips": [
+      "Assemble"
+    ]
+  },
+  {
+    "id": "invasion/invasion-watch",
+    "file": "rigs/invasion/invasion-watch/rig.json",
+    "parts": 2,
+    "clips": [
+      "Patrol"
+    ]
+  },
+  {
+    "id": "invasion/invasion-array",
+    "file": "rigs/invasion/invasion-array/rig.json",
+    "parts": 2,
+    "clips": [
+      "Sweep"
+    ]
+  },
+  {
+    "id": "invasion/invasion-prison",
+    "file": "rigs/invasion/invasion-prison/rig.json",
+    "parts": 3,
+    "clips": [
+      "Custody"
+    ]
+  },
+  {
+    "id": "invasion/invasion-spine",
+    "file": "rigs/invasion/invasion-spine/rig.json",
+    "parts": 17,
+    "clips": [
+      "Run",
+      "Rend",
+      "Breathe"
+    ]
+  },
+  {
+    "id": "invasion/invasion-gorer",
+    "file": "rigs/invasion/invasion-gorer/rig.json",
+    "parts": 16,
+    "clips": [
+      "Trample",
+      "Gore"
+    ]
+  },
+  {
+    "id": "invasion/invasion-drudge",
+    "file": "rigs/invasion/invasion-drudge/rig.json",
+    "parts": 14,
+    "clips": [
+      "Crawl",
+      "Feed"
+    ]
+  },
+  {
+    "id": "invasion/invasion-acid",
+    "file": "rigs/invasion/invasion-acid/rig.json",
+    "parts": 14,
+    "clips": [
+      "Stride",
+      "Spit"
+    ]
+  },
+  {
+    "id": "invasion/invasion-suture",
+    "file": "rigs/invasion/invasion-suture/rig.json",
+    "parts": 5,
+    "clips": [
+      "Scuttle",
+      "Infuse"
+    ]
+  },
+  {
+    "id": "invasion/invasion-moth",
+    "file": "rigs/invasion/invasion-moth/rig.json",
+    "parts": 5,
+    "clips": [
+      "Flight",
+      "Stoop"
+    ]
+  },
+  {
+    "id": "invasion/invasion-sire",
+    "file": "rigs/invasion/invasion-sire/rig.json",
+    "parts": 9,
+    "clips": [
+      "Drift",
+      "Spew"
+    ]
+  },
+  {
+    "id": "invasion/invasion-maw",
+    "file": "rigs/invasion/invasion-maw/rig.json",
+    "parts": 2,
+    "clips": [
+      "Pulse"
+    ]
+  },
+  {
+    "id": "invasion/invasion-lung",
+    "file": "rigs/invasion/invasion-lung/rig.json",
+    "parts": 4,
+    "clips": [
+      "Respire"
+    ]
+  },
+  {
+    "id": "invasion/invasion-thorn",
+    "file": "rigs/invasion/invasion-thorn/rig.json",
+    "parts": 2,
+    "clips": [
+      "Search"
+    ]
+  },
+  {
+    "id": "invasion/invasion-cortex",
+    "file": "rigs/invasion/invasion-cortex/rig.json",
+    "parts": 2,
+    "clips": [
+      "Recall"
+    ]
+  },
+  {
+    "id": "invasion/invasion-shuttle",
+    "file": "rigs/invasion/invasion-shuttle/rig.json",
+    "parts": 3,
+    "clips": [
+      "Glide",
+      "Siphon"
+    ]
+  },
+  {
+    "id": "invasion/invasion-wisp",
+    "file": "rigs/invasion/invasion-wisp/rig.json",
+    "parts": 5,
+    "clips": [
+      "Skim",
+      "Flash"
+    ]
+  },
+  {
+    "id": "invasion/invasion-mantis",
+    "file": "rigs/invasion/invasion-mantis/rig.json",
+    "parts": 7,
+    "clips": [
+      "Bound",
+      "Cross"
+    ]
+  },
+  {
+    "id": "invasion/invasion-anchor",
+    "file": "rigs/invasion/invasion-anchor/rig.json",
+    "parts": 5,
+    "clips": [
+      "Drift",
+      "Mend"
+    ]
+  },
+  {
+    "id": "invasion/invasion-warden",
+    "file": "rigs/invasion/invasion-warden/rig.json",
+    "parts": 10,
+    "clips": [
+      "Stride",
+      "Pulse"
+    ]
+  },
+  {
+    "id": "invasion/invasion-sickle",
+    "file": "rigs/invasion/invasion-sickle/rig.json",
+    "parts": 5,
+    "clips": [
+      "Bank",
+      "Slice"
+    ]
+  },
+  {
+    "id": "invasion/invasion-monolith",
+    "file": "rigs/invasion/invasion-monolith/rig.json",
+    "parts": 8,
+    "clips": [
+      "Sail",
+      "Judgment"
+    ]
+  },
+  {
+    "id": "invasion/invasion-witness",
+    "file": "rigs/invasion/invasion-witness/rig.json",
+    "parts": 8,
+    "clips": [
+      "Carry",
+      "Transmit",
+      "Hover"
+    ]
+  },
+  {
+    "id": "invasion/invasion-tug",
+    "file": "rigs/invasion/invasion-tug/rig.json",
+    "parts": 8,
+    "clips": [
+      "Tow",
+      "Pulse",
+      "Sever"
+    ]
+  },
+  {
+    "id": "invasion/invasion-archive",
+    "file": "rigs/invasion/invasion-archive/rig.json",
+    "parts": 3,
+    "clips": [
+      "Remember"
+    ]
+  },
+  {
+    "id": "invasion/invasion-gate",
+    "file": "rigs/invasion/invasion-gate/rig.json",
+    "parts": 2,
+    "clips": [
+      "Raise"
+    ]
+  },
+  {
+    "id": "invasion/invasion-coil",
+    "file": "rigs/invasion/invasion-coil/rig.json",
+    "parts": 2,
+    "clips": [
+      "Induct"
+    ]
+  },
+  {
+    "id": "invasion/invasion-forge",
+    "file": "rigs/invasion/invasion-forge/rig.json",
+    "parts": 2,
+    "clips": [
+      "Recast"
+    ]
+  },
+  {
+    "id": "invasion/invasion-prism",
+    "file": "rigs/invasion/invasion-prism/rig.json",
+    "parts": 2,
+    "clips": [
+      "Watch"
+    ]
+  },
+  {
+    "id": "invasion/invasion-dial",
+    "file": "rigs/invasion/invasion-dial/rig.json",
+    "parts": 3,
+    "clips": [
+      "Count"
+    ]
+  },
+  {
+    "id": "invasion/invasion-cradle",
+    "file": "rigs/invasion/invasion-cradle/rig.json",
+    "parts": 2,
+    "clips": [
+      "Lift"
+    ]
+  },
+  {
+    "id": "invasion/invasion-uplink",
+    "file": "rigs/invasion/invasion-uplink/rig.json",
+    "parts": 8,
+    "clips": [
+      "Listen"
+    ]
+  },
+  {
+    "id": "invasion/invasion-cairn",
+    "file": "rigs/invasion/invasion-cairn/rig.json",
+    "parts": 4,
+    "clips": [
+      "Transit"
+    ]
+  },
+  {
+    "id": "invasion/invasion-regent",
+    "file": "rigs/invasion/invasion-regent/rig.json",
+    "parts": 14,
+    "clips": [
+      "Undulate"
+    ]
+  },
+  {
+    "id": "invasion/invasion-parallax",
+    "file": "rigs/invasion/invasion-parallax/rig.json",
+    "parts": 12,
+    "clips": [
+      "Precession"
+    ]
+  },
+  {
+    "id": "warlords/warlords-maera",
+    "file": "rigs/warlords/warlords-maera/rig.json",
+    "parts": 32,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-vesren",
+    "file": "rigs/warlords/warlords-vesren/rig.json",
+    "parts": 32,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-khoras",
+    "file": "rigs/warlords/warlords-khoras/rig.json",
+    "parts": 36,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-haldren",
+    "file": "rigs/warlords/warlords-haldren/rig.json",
+    "parts": 26,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-ysor",
+    "file": "rigs/warlords/warlords-ysor/rig.json",
+    "parts": 26,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-mordis",
+    "file": "rigs/warlords/warlords-mordis/rig.json",
+    "parts": 26,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-oraeth",
+    "file": "rigs/warlords/warlords-oraeth/rig.json",
+    "parts": 26,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-ilyra",
+    "file": "rigs/warlords/warlords-ilyra/rig.json",
+    "parts": 26,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-rhask",
+    "file": "rigs/warlords/warlords-rhask/rig.json",
+    "parts": 26,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-rider",
+    "file": "rigs/warlords/warlords-rider/rig.json",
+    "parts": 28,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-reaper",
+    "file": "rigs/warlords/warlords-reaper/rig.json",
+    "parts": 29,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-guard",
+    "file": "rigs/warlords/warlords-guard/rig.json",
+    "parts": 20,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-bow",
+    "file": "rigs/warlords/warlords-bow/rig.json",
+    "parts": 22,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-vicar",
+    "file": "rigs/warlords/warlords-vicar/rig.json",
+    "parts": 22,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-bone",
+    "file": "rigs/warlords/warlords-bone/rig.json",
+    "parts": 19,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-shade",
+    "file": "rigs/warlords/warlords-shade/rig.json",
+    "parts": 22,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-wraith",
+    "file": "rigs/warlords/warlords-wraith/rig.json",
+    "parts": 27,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-seer",
+    "file": "rigs/warlords/warlords-seer/rig.json",
+    "parts": 25,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-scale",
+    "file": "rigs/warlords/warlords-scale/rig.json",
+    "parts": 23,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-spitter",
+    "file": "rigs/warlords/warlords-spitter/rig.json",
+    "parts": 24,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-rogue",
+    "file": "rigs/warlords/warlords-rogue/rig.json",
+    "parts": 21,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-brigand",
+    "file": "rigs/warlords/warlords-brigand/rig.json",
+    "parts": 22,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-ogre",
+    "file": "rigs/warlords/warlords-ogre/rig.json",
+    "parts": 20,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-dragon",
+    "file": "rigs/warlords/warlords-dragon/rig.json",
+    "parts": 18,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-wing",
+    "file": "rigs/warlords/warlords-wing/rig.json",
+    "parts": 25,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-wyrm",
+    "file": "rigs/warlords/warlords-wyrm/rig.json",
+    "parts": 24,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-gryphon",
+    "file": "rigs/warlords/warlords-gryphon/rig.json",
+    "parts": 33,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-salamander",
+    "file": "rigs/warlords/warlords-salamander/rig.json",
+    "parts": 34,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-basilisk",
+    "file": "rigs/warlords/warlords-basilisk/rig.json",
+    "parts": 15,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-vanguard",
+    "file": "rigs/warlords/warlords-vanguard/rig.json",
+    "parts": 19,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-kingsbow",
+    "file": "rigs/warlords/warlords-kingsbow/rig.json",
+    "parts": 20,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-sun-knight",
+    "file": "rigs/warlords/warlords-sun-knight/rig.json",
+    "parts": 28,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-prelate",
+    "file": "rigs/warlords/warlords-prelate/rig.json",
+    "parts": 21,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-royal-gryphon",
+    "file": "rigs/warlords/warlords-royal-gryphon/rig.json",
+    "parts": 22,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-bone-guard",
+    "file": "rigs/warlords/warlords-bone-guard/rig.json",
+    "parts": 19,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-frost-bow",
+    "file": "rigs/warlords/warlords-frost-bow/rig.json",
+    "parts": 20,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-revenant",
+    "file": "rigs/warlords/warlords-revenant/rig.json",
+    "parts": 20,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-doomseer",
+    "file": "rigs/warlords/warlords-doomseer/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-pale-rider",
+    "file": "rigs/warlords/warlords-pale-rider/rig.json",
+    "parts": 27,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-thornscale",
+    "file": "rigs/warlords/warlords-thornscale/rig.json",
+    "parts": 23,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-venom-spitter",
+    "file": "rigs/warlords/warlords-venom-spitter/rig.json",
+    "parts": 26,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-storm-drake",
+    "file": "rigs/warlords/warlords-storm-drake/rig.json",
+    "parts": 19,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-firelord",
+    "file": "rigs/warlords/warlords-firelord/rig.json",
+    "parts": 26,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "warlords/warlords-infernal-dragon",
+    "file": "rigs/warlords/warlords-infernal-dragon/rig.json",
+    "parts": 29,
+    "clips": [
+      "Idle",
+      "March",
+      "Strike",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "tamer/tamer-sena",
+    "file": "rigs/tamer/tamer-sena/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Fly",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-ivo",
+    "file": "rigs/tamer/tamer-ivo/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Fly",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-kessik",
+    "file": "rigs/tamer/tamer-kessik/rig.json",
+    "parts": 14,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-skeldin",
+    "file": "rigs/tamer/tamer-skeldin/rig.json",
+    "parts": 10,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-knarl",
+    "file": "rigs/tamer/tamer-knarl/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-vaeli",
+    "file": "rigs/tamer/tamer-vaeli/rig.json",
+    "parts": 7,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-snarewing",
+    "file": "rigs/tamer/tamer-snarewing/rig.json",
+    "parts": 3,
+    "clips": [
+      "Glide",
+      "Cast"
+    ]
+  },
+  {
+    "id": "tamer/tamer-chirra",
+    "file": "rigs/tamer/tamer-chirra/rig.json",
+    "parts": 5,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-voltairel",
+    "file": "rigs/tamer/tamer-voltairel/rig.json",
+    "parts": 7,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-nokko",
+    "file": "rigs/tamer/tamer-nokko/rig.json",
+    "parts": 6,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-onkoro",
+    "file": "rigs/tamer/tamer-onkoro/rig.json",
+    "parts": 6,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-fenvil",
+    "file": "rigs/tamer/tamer-fenvil/rig.json",
+    "parts": 6,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-briaval",
+    "file": "rigs/tamer/tamer-briaval/rig.json",
+    "parts": 8,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-miraval",
+    "file": "rigs/tamer/tamer-miraval/rig.json",
+    "parts": 7,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-forjask",
+    "file": "rigs/tamer/tamer-forjask/rig.json",
+    "parts": 14,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-oraskel",
+    "file": "rigs/tamer/tamer-oraskel/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-thornmure",
+    "file": "rigs/tamer/tamer-thornmure/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-mara",
+    "file": "rigs/tamer/tamer-mara/rig.json",
+    "parts": 10,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Fly",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-pell",
+    "file": "rigs/tamer/tamer-pell/rig.json",
+    "parts": 10,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Fly",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-rehu",
+    "file": "rigs/tamer/tamer-rehu/rig.json",
+    "parts": 10,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Fly",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-anri",
+    "file": "rigs/tamer/tamer-anri/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Fly",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-tova",
+    "file": "rigs/tamer/tamer-tova/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Fly",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-yara",
+    "file": "rigs/tamer/tamer-yara/rig.json",
+    "parts": 13,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Fly",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-kesh",
+    "file": "rigs/tamer/tamer-kesh/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Fly",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-nevi",
+    "file": "rigs/tamer/tamer-nevi/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Fly",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-solenne",
+    "file": "rigs/tamer/tamer-solenne/rig.json",
+    "parts": 13,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Fly",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-luridi",
+    "file": "rigs/tamer/tamer-luridi/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-ossalume",
+    "file": "rigs/tamer/tamer-ossalume/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-gritch",
+    "file": "rigs/tamer/tamer-gritch/rig.json",
+    "parts": 14,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-torgran",
+    "file": "rigs/tamer/tamer-torgran/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-sifla",
+    "file": "rigs/tamer/tamer-sifla/rig.json",
+    "parts": 8,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-cadrieve",
+    "file": "rigs/tamer/tamer-cadrieve/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-pesk",
+    "file": "rigs/tamer/tamer-pesk/rig.json",
+    "parts": 7,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-marakair",
+    "file": "rigs/tamer/tamer-marakair/rig.json",
+    "parts": 8,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-inkos",
+    "file": "rigs/tamer/tamer-inkos/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-priaspir",
+    "file": "rigs/tamer/tamer-priaspir/rig.json",
+    "parts": 13,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-raska",
+    "file": "rigs/tamer/tamer-raska/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-corsaros",
+    "file": "rigs/tamer/tamer-corsaros/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-pumsol",
+    "file": "rigs/tamer/tamer-pumsol/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-caldrath",
+    "file": "rigs/tamer/tamer-caldrath/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-obbik",
+    "file": "rigs/tamer/tamer-obbik/rig.json",
+    "parts": 7,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-irondrel",
+    "file": "rigs/tamer/tamer-irondrel/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-orytel",
+    "file": "rigs/tamer/tamer-orytel/rig.json",
+    "parts": 8,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-heliora",
+    "file": "rigs/tamer/tamer-heliora/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-ventik",
+    "file": "rigs/tamer/tamer-ventik/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-kelvane",
+    "file": "rigs/tamer/tamer-kelvane/rig.json",
+    "parts": 13,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-vellix",
+    "file": "rigs/tamer/tamer-vellix/rig.json",
+    "parts": 10,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-vaystrix",
+    "file": "rigs/tamer/tamer-vaystrix/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-murra",
+    "file": "rigs/tamer/tamer-murra/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-taldrin",
+    "file": "rigs/tamer/tamer-taldrin/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-ygvara",
+    "file": "rigs/tamer/tamer-ygvara/rig.json",
+    "parts": 15,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-deluune",
+    "file": "rigs/tamer/tamer-deluune/rig.json",
+    "parts": 13,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-vuldren",
+    "file": "rigs/tamer/tamer-vuldren/rig.json",
+    "parts": 15,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-skaelor",
+    "file": "rigs/tamer/tamer-skaelor/rig.json",
+    "parts": 15,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-nyralon",
+    "file": "rigs/tamer/tamer-nyralon/rig.json",
+    "parts": 14,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-orovane",
+    "file": "rigs/tamer/tamer-orovane/rig.json",
+    "parts": 15,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-felvara",
+    "file": "rigs/tamer/tamer-felvara/rig.json",
+    "parts": 16,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-syravel",
+    "file": "rigs/tamer/tamer-syravel/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-skarosa",
+    "file": "rigs/tamer/tamer-skarosa/rig.json",
+    "parts": 19,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-lumirel",
+    "file": "rigs/tamer/tamer-lumirel/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-sivrin",
+    "file": "rigs/tamer/tamer-sivrin/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-catamyr",
+    "file": "rigs/tamer/tamer-catamyr/rig.json",
+    "parts": 13,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-jaspin",
+    "file": "rigs/tamer/tamer-jaspin/rig.json",
+    "parts": 3,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-berythrox",
+    "file": "rigs/tamer/tamer-berythrox/rig.json",
+    "parts": 6,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-uzhra",
+    "file": "rigs/tamer/tamer-uzhra/rig.json",
+    "parts": 10,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-smolaryn",
+    "file": "rigs/tamer/tamer-smolaryn/rig.json",
+    "parts": 19,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-vindrae",
+    "file": "rigs/tamer/tamer-vindrae/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-alpicar",
+    "file": "rigs/tamer/tamer-alpicar/rig.json",
+    "parts": 15,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Recoil",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-pennant",
+    "file": "rigs/tamer/tamer-pennant/rig.json",
+    "parts": 4,
+    "clips": [
+      "Flutter"
+    ]
+  },
+  {
+    "id": "tamer/tamer-millwheel",
+    "file": "rigs/tamer/tamer-millwheel/rig.json",
+    "parts": 2,
+    "clips": [
+      "Turn"
+    ]
+  },
+  {
+    "id": "tamer/tamer-millrace",
+    "file": "rigs/tamer/tamer-millrace/rig.json",
+    "parts": 5,
+    "clips": [
+      "Spill"
+    ]
+  },
+  {
+    "id": "tamer/tamer-windtower",
+    "file": "rigs/tamer/tamer-windtower/rig.json",
+    "parts": 2,
+    "clips": [
+      "Turn"
+    ]
+  },
+  {
+    "id": "tamer/tamer-swiftsail",
+    "file": "rigs/tamer/tamer-swiftsail/rig.json",
+    "parts": 5,
+    "clips": [
+      "Glide",
+      "Cast"
+    ]
+  },
+  {
+    "id": "tamer/tamer-leafwheel",
+    "file": "rigs/tamer/tamer-leafwheel/rig.json",
+    "parts": 2,
+    "clips": [
+      "Glide",
+      "Cast"
+    ]
+  },
+  {
+    "id": "tamer/tamer-tideweft",
+    "file": "rigs/tamer/tamer-tideweft/rig.json",
+    "parts": 5,
+    "clips": [
+      "Glide",
+      "Cast"
+    ]
+  },
+  {
+    "id": "tamer/tamer-cinderjaw",
+    "file": "rigs/tamer/tamer-cinderjaw/rig.json",
+    "parts": 3,
+    "clips": [
+      "Glide",
+      "Cast"
+    ]
+  },
+  {
+    "id": "tamer/tamer-starfan",
+    "file": "rigs/tamer/tamer-starfan/rig.json",
+    "parts": 5,
+    "clips": [
+      "Glide",
+      "Cast"
+    ]
+  },
+  {
+    "id": "tamer/tamer-ozyra",
+    "file": "rigs/tamer/tamer-ozyra/rig.json",
+    "parts": 10,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Fly",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-bren",
+    "file": "rigs/tamer/tamer-bren/rig.json",
+    "parts": 10,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Fly",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-ilhara",
+    "file": "rigs/tamer/tamer-ilhara/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Fly",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-daro",
+    "file": "rigs/tamer/tamer-daro/rig.json",
+    "parts": 10,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Fly",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-hesta",
+    "file": "rigs/tamer/tamer-hesta/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Fly",
+      "Cheer"
+    ]
+  },
+  {
+    "id": "tamer/tamer-windloom",
+    "file": "rigs/tamer/tamer-windloom/rig.json",
+    "parts": 2,
+    "clips": [
+      "Turn"
+    ]
+  },
+  {
+    "id": "tamer/tamer-milldrive",
+    "file": "rigs/tamer/tamer-milldrive/rig.json",
+    "parts": 3,
+    "clips": [
+      "Turn"
+    ]
+  },
+  {
+    "id": "tamer/tamer-prismstand",
+    "file": "rigs/tamer/tamer-prismstand/rig.json",
+    "parts": 2,
+    "clips": [
+      "Turn"
+    ]
+  },
+  {
+    "id": "tamer/tamer-glasskiln",
+    "file": "rigs/tamer/tamer-glasskiln/rig.json",
+    "parts": 6,
+    "clips": [
+      "Turn"
+    ]
+  },
+  {
+    "id": "tamer/tamer-orrery",
+    "file": "rigs/tamer/tamer-orrery/rig.json",
+    "parts": 2,
+    "clips": [
+      "Turn"
+    ]
+  },
+  {
+    "id": "tamer/tamer-windgate",
+    "file": "rigs/tamer/tamer-windgate/rig.json",
+    "parts": 3,
+    "clips": [
+      "Flutter"
+    ]
+  },
+  {
+    "id": "tamer/tamer-windstone",
+    "file": "rigs/tamer/tamer-windstone/rig.json",
+    "parts": 4,
+    "clips": [
+      "Idle",
+      "Light"
+    ]
+  },
+  {
+    "id": "tamer/tamer-windbridge",
+    "file": "rigs/tamer/tamer-windbridge/rig.json",
+    "parts": 10,
+    "clips": [
+      "Lift"
+    ]
+  },
+  {
+    "id": "tamer/tamer-thermalspire",
+    "file": "rigs/tamer/tamer-thermalspire/rig.json",
+    "parts": 2,
+    "clips": [
+      "Turn"
+    ]
+  },
+  {
+    "id": "tamer/tamer-vane",
+    "file": "rigs/tamer/tamer-vane/rig.json",
+    "parts": 7,
+    "clips": [
+      "Idle",
+      "Spin"
+    ]
+  },
+  {
+    "id": "relic/relic-iria",
+    "file": "rigs/relic/relic-iria/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Listen",
+      "Deck",
+      "Run",
+      "Cleave",
+      "Return",
+      "Wake",
+      "Riposte",
+      "Guard",
+      "Cast",
+      "Stagger",
+      "Fall"
+    ]
+  },
+  {
+    "id": "relic/relic-shardback",
+    "file": "rigs/relic/relic-shardback/rig.json",
+    "parts": 8,
+    "clips": [
+      "Prowl",
+      "Hunt",
+      "Lunge",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "relic/relic-petrel",
+    "file": "rigs/relic/relic-petrel/rig.json",
+    "parts": 6,
+    "clips": [
+      "Moored",
+      "Row",
+      "Run before wind"
+    ]
+  },
+  {
+    "id": "relic/relic-tern",
+    "file": "rigs/relic/relic-tern/rig.json",
+    "parts": 5,
+    "clips": [
+      "Glide",
+      "Flap"
+    ]
+  },
+  {
+    "id": "relic/relic-beacon-fire",
+    "file": "rigs/relic/relic-beacon-fire/rig.json",
+    "parts": 3,
+    "clips": [
+      "Burn"
+    ]
+  },
+  {
+    "id": "relic/relic-suncage",
+    "file": "rigs/relic/relic-suncage/rig.json",
+    "parts": 5,
+    "clips": [
+      "Breathe",
+      "Unfold"
+    ]
+  },
+  {
+    "id": "relic/relic-vaust",
+    "file": "rigs/relic/relic-vaust/rig.json",
+    "parts": 15,
+    "clips": [
+      "Sail",
+      "Bank",
+      "Gather",
+      "Thunder",
+      "Beached"
+    ]
+  },
+  {
+    "id": "relic/relic-enna",
+    "file": "rigs/relic/relic-enna/rig.json",
+    "parts": 9,
+    "clips": [
+      "Watch",
+      "Letter",
+      "Welcome"
+    ]
+  },
+  {
+    "id": "relic/relic-oryn",
+    "file": "rigs/relic/relic-oryn/rig.json",
+    "parts": 9,
+    "clips": [
+      "Breathe",
+      "Listen",
+      "Welcome"
+    ]
+  },
+  {
+    "id": "relic/relic-locket",
+    "file": "rigs/relic/relic-locket/rig.json",
+    "parts": 3,
+    "clips": [
+      "Unseal",
+      "Gleam"
+    ]
+  },
+  {
+    "id": "relic/relic-undertow",
+    "file": "rigs/relic/relic-undertow/rig.json",
+    "parts": 15,
+    "clips": [
+      "Scuttle",
+      "Surge",
+      "Clap",
+      "Breach"
+    ]
+  },
+  {
+    "id": "relic/relic-gazer",
+    "file": "rigs/relic/relic-gazer/rig.json",
+    "parts": 3,
+    "clips": [
+      "Float",
+      "Charge",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "relic/relic-ferrite",
+    "file": "rigs/relic/relic-ferrite/rig.json",
+    "parts": 4,
+    "clips": [
+      "Prowl",
+      "Hunt",
+      "Lunge",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "relic/relic-kilnhorn",
+    "file": "rigs/relic/relic-kilnhorn/rig.json",
+    "parts": 10,
+    "clips": [
+      "Tread",
+      "Bellow",
+      "Charge",
+      "Temper",
+      "Unhelmed"
+    ]
+  },
+  {
+    "id": "relic/relic-sootwing",
+    "file": "rigs/relic/relic-sootwing/rig.json",
+    "parts": 3,
+    "clips": [
+      "Flutter",
+      "Gather",
+      "Dive",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "relic/relic-seraph",
+    "file": "rigs/relic/relic-seraph/rig.json",
+    "parts": 10,
+    "clips": [
+      "Hover",
+      "Scream",
+      "Swoop",
+      "Divide",
+      "Kneel"
+    ]
+  },
+  {
+    "id": "relic/relic-orrery",
+    "file": "rigs/relic/relic-orrery/rig.json",
+    "parts": 4,
+    "clips": [
+      "Day",
+      "Night"
+    ]
+  },
+  {
+    "id": "relic/relic-warden",
+    "file": "rigs/relic/relic-warden/rig.json",
+    "parts": 9,
+    "clips": [
+      "Prowl",
+      "Hunt",
+      "Lunge",
+      "Reprise",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "relic/relic-blackstar",
+    "file": "rigs/relic/relic-blackstar/rig.json",
+    "parts": 9,
+    "clips": [
+      "Revolve",
+      "Eclipse",
+      "Flare",
+      "Crack",
+      "Recoil"
+    ]
+  },
+  {
+    "id": "relic/relic-moray",
+    "file": "rigs/relic/relic-moray/rig.json",
+    "parts": 7,
+    "clips": [
+      "Prowl",
+      "Hunt",
+      "Lunge",
+      "Stagger"
+    ]
+  },
+  {
+    "id": "relic/relic-sentry",
+    "file": "rigs/relic/relic-sentry/rig.json",
+    "parts": 4,
+    "clips": [
+      "Float",
+      "Charge"
+    ]
+  },
+  {
+    "id": "relic/relic-sun-mirror",
+    "file": "rigs/relic/relic-sun-mirror/rig.json",
+    "parts": 2,
+    "clips": [
+      "Reflect"
+    ]
+  },
+  {
+    "id": "relic/relic-first",
+    "file": "rigs/relic/relic-first/rig.json",
+    "parts": 10,
+    "clips": [
+      "Sentinel",
+      "Approach",
+      "Draw",
+      "Sever",
+      "Call",
+      "Yield"
+    ]
+  },
+  {
+    "id": "relic/relic-mill-drive",
+    "file": "rigs/relic/relic-mill-drive/rig.json",
+    "parts": 3,
+    "clips": [
+      "Turn"
+    ]
+  },
+  {
+    "id": "relic/relic-quern",
+    "file": "rigs/relic/relic-quern/rig.json",
+    "parts": 2,
+    "clips": [
+      "Turn"
+    ]
+  },
+  {
+    "id": "relic/relic-sun-loom",
+    "file": "rigs/relic/relic-sun-loom/rig.json",
+    "parts": 3,
+    "clips": [
+      "Weave"
+    ]
+  },
+  {
+    "id": "relic/relic-bank-forge",
+    "file": "rigs/relic/relic-bank-forge/rig.json",
+    "parts": 2,
+    "clips": [
+      "Pump"
+    ]
+  },
+  {
+    "id": "relic/relic-ferry-wheel",
+    "file": "rigs/relic/relic-ferry-wheel/rig.json",
+    "parts": 2,
+    "clips": [
+      "Turn"
+    ]
+  },
+  {
+    "id": "relic/relic-sen",
+    "file": "rigs/relic/relic-sen/rig.json",
+    "parts": 4,
+    "clips": [
+      "Breathe",
+      "Speak"
+    ]
+  },
+  {
+    "id": "relic/relic-eda",
+    "file": "rigs/relic/relic-eda/rig.json",
+    "parts": 4,
+    "clips": [
+      "Breathe",
+      "Speak"
+    ]
+  },
+  {
+    "id": "relic/relic-nemi",
+    "file": "rigs/relic/relic-nemi/rig.json",
+    "parts": 4,
+    "clips": [
+      "Breathe",
+      "Speak"
+    ]
+  },
+  {
+    "id": "relic/relic-hadra",
+    "file": "rigs/relic/relic-hadra/rig.json",
+    "parts": 4,
+    "clips": [
+      "Breathe",
+      "Speak"
+    ]
+  },
+  {
+    "id": "relic/relic-suli",
+    "file": "rigs/relic/relic-suli/rig.json",
+    "parts": 4,
+    "clips": [
+      "Breathe",
+      "Speak"
+    ]
+  },
+  {
+    "id": "kart/kart-rina",
+    "file": "rigs/kart/kart-rina/rig.json",
+    "parts": 9,
+    "clips": [
+      "Grid",
+      "Lean",
+      "Podium",
+      "Rival"
+    ]
+  },
+  {
+    "id": "kart/kart-jae",
+    "file": "rigs/kart/kart-jae/rig.json",
+    "parts": 8,
+    "clips": [
+      "Grid",
+      "Lean",
+      "Podium",
+      "Rival"
+    ]
+  },
+  {
+    "id": "kart/kart-asha",
+    "file": "rigs/kart/kart-asha/rig.json",
+    "parts": 8,
+    "clips": [
+      "Grid",
+      "Lean",
+      "Podium",
+      "Rival"
+    ]
+  },
+  {
+    "id": "kart/kart-teo",
+    "file": "rigs/kart/kart-teo/rig.json",
+    "parts": 8,
+    "clips": [
+      "Grid",
+      "Lean",
+      "Podium",
+      "Rival"
+    ]
+  },
+  {
+    "id": "kart/kart-yuki",
+    "file": "rigs/kart/kart-yuki/rig.json",
+    "parts": 8,
+    "clips": [
+      "Grid",
+      "Lean",
+      "Podium",
+      "Rival"
+    ]
+  },
+  {
+    "id": "kart/kart-idris",
+    "file": "rigs/kart/kart-idris/rig.json",
+    "parts": 8,
+    "clips": [
+      "Grid",
+      "Lean",
+      "Podium",
+      "Rival"
+    ]
+  },
+  {
+    "id": "kart/kart-sol",
+    "file": "rigs/kart/kart-sol/rig.json",
+    "parts": 10,
+    "clips": [
+      "Grid",
+      "Lean",
+      "Podium",
+      "Rival"
+    ]
+  },
+  {
+    "id": "kart/kart-max",
+    "file": "rigs/kart/kart-max/rig.json",
+    "parts": 8,
+    "clips": [
+      "Grid",
+      "Lean",
+      "Podium",
+      "Rival"
+    ]
+  },
+  {
+    "id": "kart/kart-zipline",
+    "file": "rigs/kart/kart-zipline/rig.json",
+    "parts": 6,
+    "clips": [
+      "Drive",
+      "Countersteer"
+    ]
+  },
+  {
+    "id": "kart/kart-piranha",
+    "file": "rigs/kart/kart-piranha/rig.json",
+    "parts": 6,
+    "clips": [
+      "Drive",
+      "Countersteer"
+    ]
+  },
+  {
+    "id": "kart/kart-bandit",
+    "file": "rigs/kart/kart-bandit/rig.json",
+    "parts": 6,
+    "clips": [
+      "Drive",
+      "Countersteer"
+    ]
+  },
+  {
+    "id": "kart/kart-slipjet",
+    "file": "rigs/kart/kart-slipjet/rig.json",
+    "parts": 6,
+    "clips": [
+      "Drive",
+      "Countersteer"
+    ]
+  },
+  {
+    "id": "kart/kart-high-tide",
+    "file": "rigs/kart/kart-high-tide/rig.json",
+    "parts": 6,
+    "clips": [
+      "Drive",
+      "Countersteer"
+    ]
+  },
+  {
+    "id": "kart/kart-vortex",
+    "file": "rigs/kart/kart-vortex/rig.json",
+    "parts": 6,
+    "clips": [
+      "Drive",
+      "Countersteer"
+    ]
+  },
+  {
+    "id": "kart/kart-light",
+    "file": "rigs/kart/kart-light/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-grandstand",
+    "file": "rigs/kart/kart-grandstand/rig.json",
+    "parts": 8,
+    "clips": [
+      "Cheer"
+    ]
+  },
+  {
+    "id": "kart/kart-flag",
+    "file": "rigs/kart/kart-flag/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-spring",
+    "file": "rigs/kart/kart-spring/rig.json",
+    "parts": 5,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-tow",
+    "file": "rigs/kart/kart-tow/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-grit",
+    "file": "rigs/kart/kart-grit/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-tidewheel",
+    "file": "rigs/kart/kart-tidewheel/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-derrick",
+    "file": "rigs/kart/kart-derrick/rig.json",
+    "parts": 3,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-mill",
+    "file": "rigs/kart/kart-mill/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-kite",
+    "file": "rigs/kart/kart-kite/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-shuttle",
+    "file": "rigs/kart/kart-shuttle/rig.json",
+    "parts": 3,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-observatory",
+    "file": "rigs/kart/kart-observatory/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-lantern",
+    "file": "rigs/kart/kart-lantern/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-banner",
+    "file": "rigs/kart/kart-banner/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-cabin",
+    "file": "rigs/kart/kart-cabin/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-crane",
+    "file": "rigs/kart/kart-crane/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-dish",
+    "file": "rigs/kart/kart-dish/rig.json",
+    "parts": 3,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-orbiter",
+    "file": "rigs/kart/kart-orbiter/rig.json",
+    "parts": 3,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-rostrum",
+    "file": "rigs/kart/kart-rostrum/rig.json",
+    "parts": 4,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-camera-tower",
+    "file": "rigs/kart/kart-camera-tower/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-bay-flyer",
+    "file": "rigs/kart/kart-bay-flyer/rig.json",
+    "parts": 2,
+    "clips": [
+      "Flyover"
+    ]
+  },
+  {
+    "id": "kart/kart-flare-stack",
+    "file": "rigs/kart/kart-flare-stack/rig.json",
+    "parts": 5,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-lift-fan",
+    "file": "rigs/kart/kart-lift-fan/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-drift-relay",
+    "file": "rigs/kart/kart-drift-relay/rig.json",
+    "parts": 3,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-range-post",
+    "file": "rigs/kart/kart-range-post/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-tide-staff",
+    "file": "rigs/kart/kart-tide-staff/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-lane-judge",
+    "file": "rigs/kart/kart-lane-judge/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-port-clock",
+    "file": "rigs/kart/kart-port-clock/rig.json",
+    "parts": 3,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-starballoon",
+    "file": "rigs/kart/kart-starballoon/rig.json",
+    "parts": 2,
+    "clips": [
+      "Float"
+    ]
+  },
+  {
+    "id": "kart/kart-sunskiff",
+    "file": "rigs/kart/kart-sunskiff/rig.json",
+    "parts": 4,
+    "clips": [
+      "Cruise"
+    ]
+  },
+  {
+    "id": "kart/kart-windsock",
+    "file": "rigs/kart/kart-windsock/rig.json",
+    "parts": 4,
+    "clips": [
+      "Flutter"
+    ]
+  },
+  {
+    "id": "kart/kart-sky-dock",
+    "file": "rigs/kart/kart-sky-dock/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-ocean-ray",
+    "file": "rigs/kart/kart-ocean-ray/rig.json",
+    "parts": 9,
+    "clips": [
+      "Swim"
+    ]
+  },
+  {
+    "id": "kart/kart-school-dart",
+    "file": "rigs/kart/kart-school-dart/rig.json",
+    "parts": 2,
+    "clips": [
+      "Swim"
+    ]
+  },
+  {
+    "id": "kart/kart-veil",
+    "file": "rigs/kart/kart-veil/rig.json",
+    "parts": 5,
+    "clips": [
+      "Pulse"
+    ]
+  },
+  {
+    "id": "kart/kart-ribbon-kelp",
+    "file": "rigs/kart/kart-ribbon-kelp/rig.json",
+    "parts": 4,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "kart/kart-pier-wheel",
+    "file": "rigs/kart/kart-pier-wheel/rig.json",
+    "parts": 14,
+    "clips": [
+      "Revolution"
+    ]
+  },
+  {
+    "id": "estate/estate-skiff",
+    "file": "rigs/estate/estate-skiff/rig.json",
+    "parts": 3,
+    "clips": [
+      "Moored",
+      "Row"
+    ]
+  },
+  {
+    "id": "estate/estate-punter",
+    "file": "rigs/estate/estate-punter/rig.json",
+    "parts": 3,
+    "clips": [
+      "Moored",
+      "Glide"
+    ]
+  },
+  {
+    "id": "estate/estate-sailboat",
+    "file": "rigs/estate/estate-sailboat/rig.json",
+    "parts": 3,
+    "clips": [
+      "Moored",
+      "Sail"
+    ]
+  },
+  {
+    "id": "estate/estate-nell",
+    "file": "rigs/estate/estate-nell/rig.json",
+    "parts": 17,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Wave",
+      "Cheer",
+      "Tend",
+      "Sit"
+    ]
+  },
+  {
+    "id": "estate/estate-heir",
+    "file": "rigs/estate/estate-heir/rig.json",
+    "parts": 15,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Wave",
+      "Cheer",
+      "Tend",
+      "Sit",
+      "Row",
+      "Jog"
+    ]
+  },
+  {
+    "id": "scrap/scrap-riff",
+    "file": "rigs/scrap/scrap-riff/rig.json",
+    "parts": 8,
+    "clips": [
+      "Drift",
+      "Launch",
+      "Impact"
+    ]
+  },
+  {
+    "id": "scrap/scrap-swerve",
+    "file": "rigs/scrap/scrap-swerve/rig.json",
+    "parts": 7,
+    "clips": [
+      "Drift",
+      "Launch",
+      "Impact"
+    ]
+  },
+  {
+    "id": "scrap/scrap-hauler",
+    "file": "rigs/scrap/scrap-hauler/rig.json",
+    "parts": 7,
+    "clips": [
+      "Drift",
+      "Launch",
+      "Impact"
+    ]
+  },
+  {
+    "id": "scrap/scrap-prism",
+    "file": "rigs/scrap/scrap-prism/rig.json",
+    "parts": 8,
+    "clips": [
+      "Drift",
+      "Launch",
+      "Impact"
+    ]
+  },
+  {
+    "id": "scrap/scrap-mako",
+    "file": "rigs/scrap/scrap-mako/rig.json",
+    "parts": 8,
+    "clips": [
+      "Drift",
+      "Launch",
+      "Impact"
+    ]
+  },
+  {
+    "id": "scrap/scrap-relay",
+    "file": "rigs/scrap/scrap-relay/rig.json",
+    "parts": 8,
+    "clips": [
+      "Drift",
+      "Launch",
+      "Impact"
+    ]
+  },
+  {
+    "id": "scrap/scrap-tremor",
+    "file": "rigs/scrap/scrap-tremor/rig.json",
+    "parts": 8,
+    "clips": [
+      "Drift",
+      "Launch",
+      "Impact"
+    ]
+  },
+  {
+    "id": "scrap/scrap-tumbler",
+    "file": "rigs/scrap/scrap-tumbler/rig.json",
+    "parts": 8,
+    "clips": [
+      "Drift",
+      "Launch",
+      "Impact"
+    ]
+  },
+  {
+    "id": "scrap/scrap-saber",
+    "file": "rigs/scrap/scrap-saber/rig.json",
+    "parts": 9,
+    "clips": [
+      "Drift",
+      "Launch",
+      "Impact"
+    ]
+  },
+  {
+    "id": "scrap/scrap-ember",
+    "file": "rigs/scrap/scrap-ember/rig.json",
+    "parts": 8,
+    "clips": [
+      "Drift",
+      "Launch",
+      "Impact"
+    ]
+  },
+  {
+    "id": "scrap/scrap-lockjaw",
+    "file": "rigs/scrap/scrap-lockjaw/rig.json",
+    "parts": 6,
+    "clips": [
+      "Drift",
+      "Launch",
+      "Impact"
+    ]
+  },
+  {
+    "id": "scrap/scrap-uplink",
+    "file": "rigs/scrap/scrap-uplink/rig.json",
+    "parts": 9,
+    "clips": [
+      "Drift",
+      "Launch",
+      "Impact"
+    ]
+  },
+  {
+    "id": "scrap/scrap-mistral",
+    "file": "rigs/scrap/scrap-mistral/rig.json",
+    "parts": 9,
+    "clips": [
+      "Drift",
+      "Launch",
+      "Impact"
+    ]
+  },
+  {
+    "id": "scrap/scrap-velvet",
+    "file": "rigs/scrap/scrap-velvet/rig.json",
+    "parts": 8,
+    "clips": [
+      "Drift",
+      "Launch",
+      "Impact"
+    ]
+  },
+  {
+    "id": "scrap/scrap-crusher",
+    "file": "rigs/scrap/scrap-crusher/rig.json",
+    "parts": 10,
+    "clips": [
+      "Drift",
+      "Launch",
+      "Impact"
+    ]
+  },
+  {
+    "id": "scrap/scrap-quasar",
+    "file": "rigs/scrap/scrap-quasar/rig.json",
+    "parts": 11,
+    "clips": [
+      "Drift",
+      "Launch",
+      "Impact"
+    ]
+  },
+  {
+    "id": "scrap/scrap-pumper",
+    "file": "rigs/scrap/scrap-pumper/rig.json",
+    "parts": 3,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "scrap/scrap-chiller",
+    "file": "rigs/scrap/scrap-chiller/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "scrap/scrap-sweeper",
+    "file": "rigs/scrap/scrap-sweeper/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "scrap/scrap-watch",
+    "file": "rigs/scrap/scrap-watch/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "scrap/scrap-dock-crane",
+    "file": "rigs/scrap/scrap-dock-crane/rig.json",
+    "parts": 4,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "scrap/scrap-gallery",
+    "file": "rigs/scrap/scrap-gallery/rig.json",
+    "parts": 5,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "scrap/scrap-caster",
+    "file": "rigs/scrap/scrap-caster/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "scrap/scrap-hammer",
+    "file": "rigs/scrap/scrap-hammer/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "scrap/scrap-ladle",
+    "file": "rigs/scrap/scrap-ladle/rig.json",
+    "parts": 2,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "scrap/scrap-laurel",
+    "file": "rigs/scrap/scrap-laurel/rig.json",
+    "parts": 4,
+    "clips": [
+      "Cycle"
+    ]
+  },
+  {
+    "id": "frost/frost-boiler-1",
+    "file": "rigs/frost/frost-boiler-1/rig.json",
+    "parts": 4,
+    "clips": [
+      "Stoke"
+    ]
+  },
+  {
+    "id": "frost/frost-boiler-2",
+    "file": "rigs/frost/frost-boiler-2/rig.json",
+    "parts": 4,
+    "clips": [
+      "Stoke"
+    ]
+  },
+  {
+    "id": "frost/frost-boiler-3",
+    "file": "rigs/frost/frost-boiler-3/rig.json",
+    "parts": 4,
+    "clips": [
+      "Stoke"
+    ]
+  },
+  {
+    "id": "frost/frost-boiler-4",
+    "file": "rigs/frost/frost-boiler-4/rig.json",
+    "parts": 4,
+    "clips": [
+      "Stoke"
+    ]
+  },
+  {
+    "id": "frost/frost-vera",
+    "file": "rigs/frost/frost-vera/rig.json",
+    "parts": 13,
+    "clips": [
+      "Walk",
+      "Shiver",
+      "Warm",
+      "Work",
+      "Signal",
+      "Kneel",
+      "Brace",
+      "Ride"
+    ]
+  },
+  {
+    "id": "frost/frost-orin",
+    "file": "rigs/frost/frost-orin/rig.json",
+    "parts": 13,
+    "clips": [
+      "Walk",
+      "Shiver",
+      "Warm",
+      "Work",
+      "Signal",
+      "Kneel",
+      "Brace",
+      "Ride"
+    ]
+  },
+  {
+    "id": "frost/frost-seda",
+    "file": "rigs/frost/frost-seda/rig.json",
+    "parts": 13,
+    "clips": [
+      "Walk",
+      "Shiver",
+      "Warm",
+      "Work",
+      "Signal",
+      "Kneel",
+      "Brace",
+      "Ride"
+    ]
+  },
+  {
+    "id": "frost/frost-porter",
+    "file": "rigs/frost/frost-porter/rig.json",
+    "parts": 13,
+    "clips": [
+      "Walk",
+      "Shiver",
+      "Warm",
+      "Work",
+      "Signal",
+      "Kneel",
+      "Brace",
+      "Haul",
+      "Carry"
+    ]
+  },
+  {
+    "id": "frost/frost-keeper",
+    "file": "rigs/frost/frost-keeper/rig.json",
+    "parts": 12,
+    "clips": [
+      "Walk",
+      "Shiver",
+      "Warm",
+      "Work",
+      "Signal",
+      "Kneel",
+      "Brace",
+      "Carry",
+      "Tend"
+    ]
+  },
+  {
+    "id": "frost/frost-miner",
+    "file": "rigs/frost/frost-miner/rig.json",
+    "parts": 12,
+    "clips": [
+      "Walk",
+      "Shiver",
+      "Warm",
+      "Work",
+      "Signal",
+      "Kneel",
+      "Brace",
+      "Push"
+    ]
+  },
+  {
+    "id": "frost/frost-venn",
+    "file": "rigs/frost/frost-venn/rig.json",
+    "parts": 12,
+    "clips": [
+      "Walk",
+      "Shiver",
+      "Warm",
+      "Work",
+      "Signal",
+      "Kneel",
+      "Brace"
+    ]
+  },
+  {
+    "id": "frost/frost-cook",
+    "file": "rigs/frost/frost-cook/rig.json",
+    "parts": 12,
+    "clips": [
+      "Walk",
+      "Shiver",
+      "Warm",
+      "Work",
+      "Signal",
+      "Kneel",
+      "Brace",
+      "Imprint",
+      "Address",
+      "Ladle"
+    ]
+  },
+  {
+    "id": "frost/frost-smith",
+    "file": "rigs/frost/frost-smith/rig.json",
+    "parts": 13,
+    "clips": [
+      "Walk",
+      "Shiver",
+      "Warm",
+      "Work",
+      "Signal",
+      "Kneel",
+      "Brace",
+      "Imprint",
+      "Address",
+      "Planish"
+    ]
+  },
+  {
+    "id": "frost/frost-orderly",
+    "file": "rigs/frost/frost-orderly/rig.json",
+    "parts": 13,
+    "clips": [
+      "Walk",
+      "Shiver",
+      "Warm",
+      "Work",
+      "Signal",
+      "Kneel",
+      "Brace",
+      "Imprint",
+      "Address",
+      "Carry",
+      "Tend"
+    ]
+  },
+  {
+    "id": "frost/frost-weaver",
+    "file": "rigs/frost/frost-weaver/rig.json",
+    "parts": 11,
+    "clips": [
+      "Walk",
+      "Shiver",
+      "Signal"
+    ]
+  },
+  {
+    "id": "frost/frost-conductor",
+    "file": "rigs/frost/frost-conductor/rig.json",
+    "parts": 12,
+    "clips": [
+      "Walk",
+      "Shiver",
+      "Signal"
+    ]
+  },
+  {
+    "id": "frost/frost-gantry",
+    "file": "rigs/frost/frost-gantry/rig.json",
+    "parts": 2,
+    "clips": [
+      "Sway"
+    ]
+  },
+  {
+    "id": "frost/frost-northbound",
+    "file": "rigs/frost/frost-northbound/rig.json",
+    "parts": 9,
+    "clips": [
+      "Traction"
+    ]
+  },
+  {
+    "id": "frost/frost-refuge",
+    "file": "rigs/frost/frost-refuge/rig.json",
+    "parts": 6,
+    "clips": [
+      "Roll",
+      "Disembark"
+    ]
+  },
+  {
+    "id": "frost/frost-winter-runner",
+    "file": "rigs/frost/frost-winter-runner/rig.json",
+    "parts": 6,
+    "clips": [
+      "Traverse"
+    ]
+  },
+  {
+    "id": "frost/frost-supply-wagon",
+    "file": "rigs/frost/frost-supply-wagon/rig.json",
+    "parts": 5,
+    "clips": [
+      "Roll"
+    ]
+  },
+  {
+    "id": "frost/frost-home-1",
+    "file": "rigs/frost/frost-home-1/rig.json",
+    "parts": 4,
+    "clips": [
+      "Raise"
+    ]
+  },
+  {
+    "id": "frost/frost-coal-1",
+    "file": "rigs/frost/frost-coal-1/rig.json",
+    "parts": 3,
+    "clips": [
+      "Lift"
+    ]
+  },
+  {
+    "id": "frost/frost-mill-1",
+    "file": "rigs/frost/frost-mill-1/rig.json",
+    "parts": 3,
+    "clips": [
+      "Saw"
+    ]
+  },
+  {
+    "id": "frost/frost-galley-1",
+    "file": "rigs/frost/frost-galley-1/rig.json",
+    "parts": 2,
+    "clips": [
+      "Stir"
+    ]
+  },
+  {
+    "id": "frost/frost-home-2",
+    "file": "rigs/frost/frost-home-2/rig.json",
+    "parts": 4,
+    "clips": [
+      "Raise"
+    ]
+  },
+  {
+    "id": "frost/frost-coal-2",
+    "file": "rigs/frost/frost-coal-2/rig.json",
+    "parts": 3,
+    "clips": [
+      "Lift"
+    ]
+  },
+  {
+    "id": "frost/frost-mill-2",
+    "file": "rigs/frost/frost-mill-2/rig.json",
+    "parts": 3,
+    "clips": [
+      "Saw"
+    ]
+  },
+  {
+    "id": "frost/frost-galley-2",
+    "file": "rigs/frost/frost-galley-2/rig.json",
+    "parts": 2,
+    "clips": [
+      "Stir"
+    ]
+  },
+  {
+    "id": "frost/frost-home-3",
+    "file": "rigs/frost/frost-home-3/rig.json",
+    "parts": 5,
+    "clips": [
+      "Raise"
+    ]
+  },
+  {
+    "id": "frost/frost-coal-3",
+    "file": "rigs/frost/frost-coal-3/rig.json",
+    "parts": 3,
+    "clips": [
+      "Lift"
+    ]
+  },
+  {
+    "id": "frost/frost-mill-3",
+    "file": "rigs/frost/frost-mill-3/rig.json",
+    "parts": 3,
+    "clips": [
+      "Saw"
+    ]
+  },
+  {
+    "id": "frost/frost-galley-3",
+    "file": "rigs/frost/frost-galley-3/rig.json",
+    "parts": 2,
+    "clips": [
+      "Stir"
+    ]
+  },
+  {
+    "id": "frost/frost-hall-1",
+    "file": "rigs/frost/frost-hall-1/rig.json",
+    "parts": 2,
+    "clips": [
+      "Watch"
+    ]
+  },
+  {
+    "id": "frost/frost-turbine-1",
+    "file": "rigs/frost/frost-turbine-1/rig.json",
+    "parts": 2,
+    "clips": [
+      "Pump"
+    ]
+  },
+  {
+    "id": "frost/frost-hoist-1",
+    "file": "rigs/frost/frost-hoist-1/rig.json",
+    "parts": 3,
+    "clips": [
+      "Haul"
+    ]
+  },
+  {
+    "id": "frost/frost-headframe",
+    "file": "rigs/frost/frost-headframe/rig.json",
+    "parts": 3,
+    "clips": [
+      "Turn"
+    ]
+  },
+  {
+    "id": "frost/frost-gondola",
+    "file": "rigs/frost/frost-gondola/rig.json",
+    "parts": 6,
+    "clips": [
+      "Traverse",
+      "Alight"
+    ]
+  },
+  {
+    "id": "frost/frost-helix",
+    "file": "rigs/frost/frost-helix/rig.json",
+    "parts": 5,
+    "clips": [
+      "Under way",
+      "Standby"
+    ]
+  },
+  {
+    "id": "frost/frost-lighter",
+    "file": "rigs/frost/frost-lighter/rig.json",
+    "parts": 4,
+    "clips": [
+      "Tow",
+      "Afloat"
+    ]
+  },
+  {
+    "id": "frost/frost-ore-tub",
+    "file": "rigs/frost/frost-ore-tub/rig.json",
+    "parts": 3,
+    "clips": [
+      "Shunt"
+    ]
+  },
+  {
+    "id": "frost/frost-field-set",
+    "file": "rigs/frost/frost-field-set/rig.json",
+    "parts": 3,
+    "clips": [
+      "Listen"
+    ]
+  },
+  {
+    "id": "frost/frost-switchback",
+    "file": "rigs/frost/frost-switchback/rig.json",
+    "parts": 12,
+    "clips": [
+      "Steam",
+      "Cross"
+    ]
+  },
+  {
+    "id": "frost/frost-ward-runner",
+    "file": "rigs/frost/frost-ward-runner/rig.json",
+    "parts": 5,
+    "clips": [
+      "Tow",
+      "Lower"
+    ]
+  },
+  {
+    "id": "frost/frost-oath-table",
+    "file": "rigs/frost/frost-oath-table/rig.json",
+    "parts": 3,
+    "clips": [
+      "Imprint",
+      "Draught"
+    ]
+  },
+  {
+    "id": "frost/frost-hall-flue",
+    "file": "rigs/frost/frost-hall-flue/rig.json",
+    "parts": 2,
+    "clips": [
+      "Draw"
+    ]
+  },
+  {
+    "id": "citadel/citadel-wardens",
+    "file": "rigs/citadel/citadel-wardens/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Falter"
+    ]
+  },
+  {
+    "id": "citadel/citadel-captain",
+    "file": "rigs/citadel/citadel-captain/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Falter",
+      "Rally"
+    ]
+  },
+  {
+    "id": "citadel/citadel-seekers",
+    "file": "rigs/citadel/citadel-seekers/rig.json",
+    "parts": 7,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Falter"
+    ]
+  },
+  {
+    "id": "citadel/citadel-comet",
+    "file": "rigs/citadel/citadel-comet/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Falter"
+    ]
+  },
+  {
+    "id": "citadel/citadel-abbot",
+    "file": "rigs/citadel/citadel-abbot/rig.json",
+    "parts": 8,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Bless",
+      "Falter"
+    ]
+  },
+  {
+    "id": "citadel/citadel-oracle",
+    "file": "rigs/citadel/citadel-oracle/rig.json",
+    "parts": 7,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Cast",
+      "Falter"
+    ]
+  },
+  {
+    "id": "citadel/citadel-colossus",
+    "file": "rigs/citadel/citadel-colossus/rig.json",
+    "parts": 6,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Falter"
+    ]
+  },
+  {
+    "id": "citadel/citadel-firedrake",
+    "file": "rigs/citadel/citadel-firedrake/rig.json",
+    "parts": 8,
+    "clips": [
+      "Idle",
+      "Flight",
+      "Cast",
+      "Falter"
+    ]
+  },
+  {
+    "id": "citadel/citadel-shrikes",
+    "file": "rigs/citadel/citadel-shrikes/rig.json",
+    "parts": 4,
+    "clips": [
+      "Idle",
+      "Flight",
+      "Strike",
+      "Falter"
+    ]
+  },
+  {
+    "id": "citadel/citadel-roc",
+    "file": "rigs/citadel/citadel-roc/rig.json",
+    "parts": 4,
+    "clips": [
+      "Idle",
+      "Flight",
+      "Strike",
+      "Falter"
+    ]
+  },
+  {
+    "id": "citadel/citadel-riders",
+    "file": "rigs/citadel/citadel-riders/rig.json",
+    "parts": 10,
+    "clips": [
+      "Idle",
+      "Gallop",
+      "Strike",
+      "Falter"
+    ]
+  },
+  {
+    "id": "citadel/citadel-hounds",
+    "file": "rigs/citadel/citadel-hounds/rig.json",
+    "parts": 7,
+    "clips": [
+      "Idle",
+      "Gallop",
+      "Strike",
+      "Falter"
+    ]
+  },
+  {
+    "id": "citadel/citadel-maw",
+    "file": "rigs/citadel/citadel-maw/rig.json",
+    "parts": 7,
+    "clips": [
+      "Idle",
+      "Roll",
+      "Siege",
+      "Falter"
+    ]
+  },
+  {
+    "id": "citadel/citadel-sunspool",
+    "file": "rigs/citadel/citadel-sunspool/rig.json",
+    "parts": 6,
+    "clips": [
+      "Idle",
+      "Roll",
+      "Siege",
+      "Falter"
+    ]
+  },
+  {
+    "id": "citadel/citadel-ward",
+    "file": "rigs/citadel/citadel-ward/rig.json",
+    "parts": 2,
+    "clips": [
+      "Channel"
+    ]
+  },
+  {
+    "id": "citadel/citadel-keep",
+    "file": "rigs/citadel/citadel-keep/rig.json",
+    "parts": 3,
+    "clips": [
+      "Wind"
+    ]
+  },
+  {
+    "id": "citadel/citadel-banner",
+    "file": "rigs/citadel/citadel-banner/rig.json",
+    "parts": 6,
+    "clips": [
+      "Wind"
+    ]
+  },
+  {
+    "id": "citadel/citadel-guardian",
+    "file": "rigs/citadel/citadel-guardian/rig.json",
+    "parts": 2,
+    "clips": [
+      "Judgement"
+    ]
+  },
+  {
+    "id": "citadel/citadel-edda",
+    "file": "rigs/citadel/citadel-edda/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Falter",
+      "Rally"
+    ]
+  },
+  {
+    "id": "citadel/citadel-malric",
+    "file": "rigs/citadel/citadel-malric/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Falter",
+      "Rally"
+    ]
+  },
+  {
+    "id": "citadel/citadel-vesper",
+    "file": "rigs/citadel/citadel-vesper/rig.json",
+    "parts": 10,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Falter",
+      "Rally"
+    ]
+  },
+  {
+    "id": "citadel/citadel-rival",
+    "file": "rigs/citadel/citadel-rival/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Falter",
+      "Rally"
+    ]
+  },
+  {
+    "id": "citadel/citadel-arden",
+    "file": "rigs/citadel/citadel-arden/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Falter",
+      "Rally"
+    ]
+  },
+  {
+    "id": "citadel/citadel-sevrin",
+    "file": "rigs/citadel/citadel-sevrin/rig.json",
+    "parts": 10,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Falter",
+      "Rally"
+    ]
+  },
+  {
+    "id": "citadel/citadel-alva",
+    "file": "rigs/citadel/citadel-alva/rig.json",
+    "parts": 10,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Falter",
+      "Rally"
+    ]
+  },
+  {
+    "id": "citadel/citadel-rhodan",
+    "file": "rigs/citadel/citadel-rhodan/rig.json",
+    "parts": 10,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Falter",
+      "Rally"
+    ]
+  },
+  {
+    "id": "citadel/citadel-yselle",
+    "file": "rigs/citadel/citadel-yselle/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Falter",
+      "Rally"
+    ]
+  },
+  {
+    "id": "citadel/citadel-odran",
+    "file": "rigs/citadel/citadel-odran/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Falter",
+      "Rally"
+    ]
+  },
+  {
+    "id": "citadel/citadel-astra",
+    "file": "rigs/citadel/citadel-astra/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Falter",
+      "Rally"
+    ]
+  },
+  {
+    "id": "citadel/citadel-cael",
+    "file": "rigs/citadel/citadel-cael/rig.json",
+    "parts": 9,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Falter",
+      "Rally"
+    ]
+  },
+  {
+    "id": "citadel/citadel-merewin",
+    "file": "rigs/citadel/citadel-merewin/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Walk",
+      "Strike",
+      "Falter",
+      "Rally"
+    ]
+  },
+  {
+    "id": "citadel/citadel-sunmill",
+    "file": "rigs/citadel/citadel-sunmill/rig.json",
+    "parts": 2,
+    "clips": [
+      "Flow"
+    ]
+  },
+  {
+    "id": "citadel/citadel-moonshrine",
+    "file": "rigs/citadel/citadel-moonshrine/rig.json",
+    "parts": 2,
+    "clips": [
+      "Orbit"
+    ]
+  },
+  {
+    "id": "citadel/citadel-thunder",
+    "file": "rigs/citadel/citadel-thunder/rig.json",
+    "parts": 3,
+    "clips": [
+      "Invoke"
+    ]
+  },
+  {
+    "id": "citadel/citadel-hoarfrost",
+    "file": "rigs/citadel/citadel-hoarfrost/rig.json",
+    "parts": 2,
+    "clips": [
+      "Invoke"
+    ]
+  },
+  {
+    "id": "citadel/citadel-tide",
+    "file": "rigs/citadel/citadel-tide/rig.json",
+    "parts": 2,
+    "clips": [
+      "Invoke"
+    ]
+  },
+  {
+    "id": "brawl/brawl-zia",
+    "file": "rigs/brawl/brawl-zia/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Run",
+      "Backpedal",
+      "StrafeLeft",
+      "StrafeRight",
+      "Fire",
+      "Overdrive",
+      "Pass",
+      "Catch",
+      "Call",
+      "Hit",
+      "Victory",
+      "Champion",
+      "Defeat"
+    ]
+  },
+  {
+    "id": "brawl/brawl-bax",
+    "file": "rigs/brawl/brawl-bax/rig.json",
+    "parts": 10,
+    "clips": [
+      "Idle",
+      "Run",
+      "Backpedal",
+      "StrafeLeft",
+      "StrafeRight",
+      "Fire",
+      "Overdrive",
+      "Pass",
+      "Catch",
+      "Call",
+      "Hit",
+      "Victory",
+      "Champion",
+      "Defeat"
+    ]
+  },
+  {
+    "id": "brawl/brawl-miri",
+    "file": "rigs/brawl/brawl-miri/rig.json",
+    "parts": 14,
+    "clips": [
+      "Idle",
+      "Run",
+      "Backpedal",
+      "StrafeLeft",
+      "StrafeRight",
+      "Fire",
+      "Overdrive",
+      "Pass",
+      "Catch",
+      "Call",
+      "Hit",
+      "Victory",
+      "Champion",
+      "Defeat"
+    ]
+  },
+  {
+    "id": "brawl/brawl-kiln",
+    "file": "rigs/brawl/brawl-kiln/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Run",
+      "Backpedal",
+      "StrafeLeft",
+      "StrafeRight",
+      "Fire",
+      "Overdrive",
+      "Pass",
+      "Catch",
+      "Call",
+      "Hit",
+      "Victory",
+      "Champion",
+      "Defeat"
+    ]
+  },
+  {
+    "id": "brawl/brawl-nyx",
+    "file": "rigs/brawl/brawl-nyx/rig.json",
+    "parts": 11,
+    "clips": [
+      "Idle",
+      "Run",
+      "Backpedal",
+      "StrafeLeft",
+      "StrafeRight",
+      "Fire",
+      "Overdrive",
+      "Pass",
+      "Catch",
+      "Call",
+      "Hit",
+      "Victory",
+      "Champion",
+      "Defeat"
+    ]
+  },
+  {
+    "id": "brawl/brawl-optic",
+    "file": "rigs/brawl/brawl-optic/rig.json",
+    "parts": 12,
+    "clips": [
+      "Idle",
+      "Run",
+      "Backpedal",
+      "StrafeLeft",
+      "StrafeRight",
+      "Fire",
+      "Overdrive",
+      "Pass",
+      "Catch",
+      "Call",
+      "Hit",
+      "Victory",
+      "Champion",
+      "Defeat"
+    ]
+  },
+  {
+    "id": "brawl/brawl-grit",
+    "file": "rigs/brawl/brawl-grit/rig.json",
+    "parts": 13,
+    "clips": [
+      "Idle",
+      "Run",
+      "Backpedal",
+      "StrafeLeft",
+      "StrafeRight",
+      "Fire",
+      "Overdrive",
+      "Pass",
+      "Catch",
+      "Call",
+      "Hit",
+      "Victory",
+      "Champion",
+      "Defeat"
+    ]
+  },
+  {
+    "id": "brawl/brawl-iona",
+    "file": "rigs/brawl/brawl-iona/rig.json",
+    "parts": 15,
+    "clips": [
+      "Idle",
+      "Run",
+      "Backpedal",
+      "StrafeLeft",
+      "StrafeRight",
+      "Fire",
+      "Overdrive",
+      "Pass",
+      "Catch",
+      "Call",
+      "Hit",
+      "Victory",
+      "Champion",
+      "Defeat"
+    ]
   }
 ]

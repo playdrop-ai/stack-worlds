@@ -14,6 +14,14 @@ export function gameLinks(row, theme) {
 export function motionFor(row, clip) {
   if (row.clips.includes(clip)) return clip
   const preview = {
+    'warlords/warlords-maera': 'March',
+    'warlords/warlords-dragon': 'Strike',
+    'invasion/invasion-gorer': 'Trample',
+    'scrap/scrap-riff': 'Drift',
+    'tamer/tamer-vaeli': 'Cheer',
+    'relic/relic-iria': 'Run',
+    'frost/frost-vera': 'Shiver',
+    'brawl/brawl-zia': 'Run',
     'footfall/heroes-moru': 'Walk',
     'wildlife/zoo-peafowl': 'Unfurl',
     'menagerie/menagerie-spinosaurus': 'Walk',

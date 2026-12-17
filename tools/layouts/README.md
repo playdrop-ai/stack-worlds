@@ -1,4 +1,12 @@
-# Arcade model sets
+# Stack Worlds model sets
+
+Open the [Frontier sets](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-frontier-sets.zip) in a glTF viewer. Find the Whitecrag cast in `index.json`, open the corresponding GLB and select **In motion**. Look for a rider on a white horse. Search for `warlords/warlords-maera` in the index to find her source. Models in these displays keep their own pivot points and named animation clips.
+
+## Frontier
+
+The new display files use [KHR_mesh_quantization](https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_mesh_quantization). Each mesh sits on a child of its original joint. Vertex positions count whole cells from a corner of the part. The child restores the corner offset and cell size in meters. Keep these children when copying a rig. The individual GLBs in each [theme](../../docs/packs.md) still use floating point positions and work in viewers without this extension.
+
+## Arcade
 
 Want to see every monster walk together? Open `underworld-actor.glb` from the [Arcade sets](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-arcade-sets.zip) in a glTF viewer and choose **In motion**. Choose a named clip to move one character. The three dinosaur casts work the same way.
 
@@ -8,15 +16,15 @@ These are alternate layouts for the 689 designs in the first eleven collections 
 
 1. In the scene tree, expand a node named `Display_…`. That node spaces the models for the preview and adjusts their visible size.
 2. Copy its first child with the complete hierarchy. Keep the child's **local** transform when placing it in your scene. It uses the original meter scale. Pick the creature's own named clips for gameplay. The synchronized preview changes timing only for the group presentation.
-3. Match `extras.id` to the design in [the gallery](https://playdrop-ai.github.io/stack-worlds/). Its original file, editable voxels and any rig are also in the [complete collection](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-all.zip).
+3. Match `extras.id` to the design in [the gallery](https://playdrop-ai.github.io/stack-worlds/). Its original file, editable voxels and any rig are also in the [complete collection](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-all.zip).
 
-The 586 original clips retain their timing and tracks. The 34 ensemble previews are extra clips. Mesh coordinates, normals, triangle indices, palette textures and animation keys keep their original binary data.
+In the Arcade sets, the 586 original clips retain their timing and tracks. The 34 ensemble previews are extra clips. Mesh coordinates, normals, triangle indices, palette textures and animation keys keep their original binary data.
 
 ## Read the icons
 
-The four PNGs use equal cells within each file. Find the cell width and height in `tile`, and the number of cells per row in `columns`. Entries start at the top left and proceed in reading order. Read the original artwork at integer scale with nearest filtering.
+The PNG grids use equal cells within each file. Find the cell width and height in `tile`, and the number of cells per row in `columns`. Entries start at the top left and proceed in reading order. Read the original artwork at integer scale with nearest filtering.
 
-For exact cutouts, use the PNG text entry named `StackWorlds`. Its JSON `cells` array contains rows of `[design ID, x, y, width, height]` in pixels. The original icons also ship separately in the [Arcade Icons collection](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-arcade-icons.zip).
+For exact cutouts, use the PNG text entry named `StackWorlds`. Its JSON `cells` array contains rows of `[design ID, x, y, width, height]` in pixels. Download [all individual icons](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-icons.zip) to skip cutting them out.
 
 ## Rebuild and test
 
@@ -25,17 +33,26 @@ Use Node 24. Run these commands inside `tools/layouts` in the repository. Replac
 ```sh
 npm ci
 npm run check
-node build.mjs /path/to/all /tmp/arcade-sets
-node audit.mjs /path/to/all /tmp/arcade-sets
+node build.mjs /path/to/all /tmp/frontier-sets frontier
+node audit.mjs /path/to/all /tmp/frontier-sets
 ```
 
-The audit validates the GLBs, compares the original rig hierarchies, looks up mesh and animation data by accessor and checks each icon by reading its pixels back. To render the models locally and play every clip, use an installed Chrome browser or install WebKit for Playwright.
+For the earlier layouts, pass `arcade` as the final argument to `build.mjs` and choose fresh output folders. The audit validates the GLBs, compares the original rig hierarchies, looks up mesh and animation data by accessor and checks each icon by reading its pixels back. To render the models locally and play every clip, use an installed Chrome browser or install WebKit for Playwright.
 
 ```sh
-node preview.mjs /tmp/arcade-sets /tmp/arcade-chrome chrome
+node preview.mjs /tmp/frontier-sets /tmp/frontier-chrome chrome
 npx playwright install webkit
-node preview.mjs /tmp/arcade-sets /tmp/arcade-webkit webkit
-python3 archive.py /tmp/arcade-sets /tmp/arcade-chrome /tmp/arcade-sets.zip
+node preview.mjs /tmp/frontier-sets /tmp/frontier-webkit webkit
+python3 archive.py /tmp/frontier-sets /tmp/frontier-chrome /tmp/frontier-sets.zip
 ```
 
-These layouts use the [same art license and attribution](https://github.com/playdrop-ai/stack-worlds/blob/v2.1.0/ART-LICENSE.md) as the individual files. [Source and tools](https://github.com/playdrop-ai/stack-worlds/tree/v2.1.0/tools/layouts) are available under MIT.
+These layouts use the [same art license and attribution](https://github.com/playdrop-ai/stack-worlds/blob/v2.2.0/ART-LICENSE.md) as the individual files. [Source and tools](https://github.com/playdrop-ai/stack-worlds/tree/v2.2.0/tools/layouts) are available under MIT.
+
+### Mesh data in grouped displays
+
+Individual downloads keep their original GLBs. In the grouped scenes, repeated
+read-only ranges can share one copy of their bytes. On padded, nearest-filtered
+atlases up to 1024 pixels per side we use normalized 16-bit UVs for integer
+texel edges. The audit checks the reconstructed pixel edge on both axes, with
+at most 0.008 texel of rounding. Different UV layouts stay in floating point.
+Joint transforms, key times, animation values and palette images are unchanged.
