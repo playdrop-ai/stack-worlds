@@ -1,6 +1,8 @@
 # Stack Worlds
 
-[![Stack Worlds. A red-sailed brig passes the lighthouse under a golden bird.](docs/img/atlas.png)](https://playdrop-ai.github.io/stack-worlds/)
+[![Stack Worlds. Watch the 2:34 film on YouTube. A brig passes the lighthouse under a golden bird.](docs/img/atlas.png)](https://www.youtube.com/watch?v=dgInKrOmYBg)
+
+[Watch the 2:34 film on YouTube](https://www.youtube.com/watch?v=dgInKrOmYBg) · [Find a scene, play its game and open a model](docs/tour.md)
 
 **[Explore the models in 3D](https://playdrop-ai.github.io/stack-worlds/)** · [Get the complete collection](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-all.zip) · [Pick a smaller pack](docs/packs.md) · [View on PlayDrop](https://www.playdrop.ai/asset-packs/olivier/stack-worlds)
 
@@ -32,7 +34,7 @@ Open a GLB display and select **In motion** to animate the cast together. [Take 
 
 ## Explore by collection
 
-[Find any of these 280 assets](docs/samples.md) by its place in a picture. Every model and icon links to its own gallery entry.
+[Download the clickable picture guide](https://raw.githubusercontent.com/playdrop-ai/stack-worlds/main/docs/stack-worlds-guide.pdf) (PDF, 6.9 MB). Select any of the 280 assets in the eight grids to open it in the gallery. You can also [browse the eight collections by name](docs/samples.md).
 
 | Buildings & landmarks | Vehicles |
 | --- | --- |
@@ -120,54 +122,56 @@ Have a new model, a better animation or a game that uses Stack Worlds? [Send a p
 
 These games use art from Stack Worlds or the original collections it grew from. Some games draw layered sprites, some build meshes from the volumes, and others animate pieces with their own game logic.
 
+Choose a game on the left to play it. The links on the right open individual models in the 3D gallery. You can turn them, change their colors or download them.
+
 | Play | Look for |
 | --- | --- |
-| [Saltgale – Pirate Ship Adventure](https://www.playdrop.ai/@olivier/saltgale-pirate-ship-adventure) | Rook’s brig, cannon batteries, sails and a lighthouse |
-| [Oathwheel – Slot Army Roguelite](https://www.playdrop.ai/@olivier/oathwheel-slot-army-roguelite) | The Lion Gate sentinel, the Sapphire drake and battle emblems |
-| [Brasswater – Modern Combat RTS](https://www.playdrop.ai/@olivier/brasswater-modern-combat-rts) | A rescue specialist, an armored carrier and a pumping station |
-| [Raincrown – Island God Simulator](https://www.playdrop.ai/@olivier/raincrown-island-god-simulator) | An articulated hand, a mill, a caravan and people at work |
-| [Cairnmarch – Fantasy RTS](https://www.playdrop.ai/@olivier/cairnmarch-fantasy-rts) | Tavia, a wyvern, a sun bird and a mountain citadel |
-| [Goldcart – Game Studio Tycoon](https://www.playdrop.ai/@olivier/goldcart-game-studio-tycoon) | Lumi and the team, a CRT monitor, a console and game prototypes |
-| [Mercer Street – Life Simulator](https://www.playdrop.ai/@olivier/mercer-street-life-simulator) | The people of Mercer Street and furniture for a lived-in home |
-| [Nell’s Diner Rush](https://www.playdrop.ai/@olivier/nells-diner-rush) | Nell, a jukebox, vinyl booths and a stack of pancakes |
-| [Sunstripe Lawn Mowing](https://www.playdrop.ai/@olivier/sunstripe-lawn-mowing) | A riding mower, garden plants and a dozen small details underfoot |
-| [Goldrow Farm Simulator](https://www.playdrop.ai/@olivier/goldrow-farm-simulator) | A combine, tractors, a tipper and a railway siding |
-| [Talus Red – Alien Invasion RTS](https://www.playdrop.ai/@olivier/talus-red-alien-invasion-rts) | A human landing force, a tracked ore hauler and a charging Gorer |
-| [Lords of Whitecrag](https://www.playdrop.ai/@olivier/lords-of-whitecrag) | Maera on horseback, a dragon in flight and the stronghold of Whitecrag |
-| [Fangtrail – Monster Tamer](https://www.playdrop.ai/@olivier/fangtrail-monster-tamer) | Sena, the creatures of Sunbank and the team icons |
-| [Iria and the Black Star](https://www.playdrop.ai/@olivier/iria-and-the-black-star) | Iria, her shield and the enemies of Glass Valley |
-| [Nitro Coast Kart Racing](https://www.playdrop.ai/@olivier/nitro-coast-kart-racing) | Eight drivers, six karts and moving trackside scenery |
-| [Gardens of Briar Hall](https://www.playdrop.ai/@olivier/gardens-of-briar-hall) | Nell, a fountain, a skiff and the grounds of Briar Hall |
-| [Wreckvolt – Car Arena](https://www.playdrop.ai/@olivier/wreckvolt-car-arena) | Riff, Swerve and the Hauler racing for the crown |
-| [Rimehaul – Frozen City Survival](https://www.playdrop.ai/@olivier/rimehaul-frozen-city-survival) | Vera and the three stages of the town boiler |
-| [Bridge of Kings – Tower Duel](https://www.playdrop.ai/@olivier/bridge-of-kings-tower-duel) | A flying drake, a captain and the troops guarding the bridge |
-| [Rumble District – 3v3 Arena](https://www.playdrop.ai/@olivier/rumble-district-3v3-arena) | Zia, Bax and Miri in the rooftop arena |
-| [Malvein – Dungeon Dominion](https://www.playdrop.ai/@olivier/malvein-dungeon-dominion) | An iron heart, gold seams, a moth augur and the basalt warden |
-| [Basalt Nine](https://www.playdrop.ai/@olivier/basalt-nine) | Nine dinosaurs, a hatchery and a storm-battered research park |
-| [Orra’s Sunvault](https://www.playdrop.ai/@olivier/orras-sunvault) | A human treasure hunter, vanishing steps and a gate that rises with the sun |
-| [Hopwharf](https://www.playdrop.ai/@olivier/hopwharf) | An otter threading a festival of boats, trams and trucks |
-| [Knellwake – Horde Survival](https://www.playdrop.ai/@olivier/knellwake-horde-survival) | A glass hart bursting from a ruined choir |
-| [Herdvault](https://www.playdrop.ai/@olivier/herdvault) | A rider, a woven saddle and a kite over a mountain pass |
-| [Plumspire Tower Defense](https://www.playdrop.ai/@olivier/plumspire-tower-defense) | Three orchard heroes, a hive palace and the cloudstep wyrm |
-| [Siege of Rookfen](https://www.playdrop.ai/@olivier/siege-of-rookfen) | A working grain mill and gatehouses that give way under siege |
-| [Iron Signal 87](https://www.playdrop.ai/@olivier/iron-signal-87) | A polar convoy, power stations and a freight train |
-| [Crownshore](https://www.playdrop.ai/@olivier/crownshore) | Coastal capitals, rival courts and a drake patrolling the islands |
-| [Puddlewild Zoo](https://www.playdrop.ai/@olivier/puddlewild-zoo) | Animal families, viewing decks and little tricks |
-| [Antlerkeep](https://www.playdrop.ai/@olivier/antlerkeep) | A walking citadel with a whole town on its back |
-| [Puffwick Hospital](https://www.playdrop.ai/@olivier/puffwick-hospital) | A hospital for runaway weather |
-| [Crown of Reeds](https://www.playdrop.ai/@olivier/crown-of-reeds) | River trade, caravans and bronze-age towns |
-| [Barleytrail Valley](https://www.playdrop.ai/@olivier/barleytrail-valley) | A mountain village built around bread and delivery routes |
-| [Tidechime Isles](https://www.playdrop.ai/@olivier/tidechime-isles) | Islands that change with the tide |
-| [Stagspire Castle Builder](https://www.playdrop.ai/@olivier/stagspire-castle-builder) | Medieval walls, gatehouses and the farms outside |
-| [Rift Orchard](https://www.playdrop.ai/@olivier/rift-orchard) | Orbital gardens and strange colonies |
-| [Nilewake](https://www.playdrop.ai/@olivier/nilewake) | River cities shaped by the flood season |
-| [Bellburrow — Dungeon Supper Club](https://www.playdrop.ai/@olivier/bellburrow-dungeon-builder) | A subterranean kitchen full of unusual creatures |
-| [Empires of Many Dawns](https://www.playdrop.ai/@olivier/empires-of-many-dawns) | Changing skylines across the ages |
-| [Dynamo Strait](https://www.playdrop.ai/@olivier/dynamo-strait) | Ships, power lines and an island grid |
-| [Via Luma](https://www.playdrop.ai/@olivier/via-luma) | A Roman hillside fed by an aqueduct |
-| [Stackout](https://www.playdrop.ai/@olivier/stackout) | Cars, waterfront streets and city landmarks |
-| [Brightport City Builder](https://www.playdrop.ai/@olivier/brightport-city-builder) | Modular districts and towers |
-| [Coaster Cove Tycoon](https://www.playdrop.ai/@olivier/coaster-cove-tycoon) | Fairground rides and fantasy architecture |
+| [Saltgale – Pirate Ship Adventure](https://www.playdrop.ai/@olivier/saltgale-pirate-ship-adventure) | [Rook’s brig](https://playdrop-ai.github.io/stack-worlds/#model=corsair%2Fcorsair-brig&clip=Broadside), cannon batteries, sails and a lighthouse |
+| [Oathwheel – Slot Army Roguelite](https://www.playdrop.ai/@olivier/oathwheel-slot-army-roguelite) | The [Lion Gate sentinel](https://playdrop-ai.github.io/stack-worlds/#model=reelguard%2Freelguard-guard&clip=Strike), the Sapphire drake and battle emblems |
+| [Brasswater – Modern Combat RTS](https://www.playdrop.ai/@olivier/brasswater-modern-combat-rts) | A rescue specialist, a [Bastion crawler](https://playdrop-ai.github.io/stack-worlds/#model=frontline%2Ffrontline-bastion&clip=Traverse) and a pumping station |
+| [Raincrown – Island God Simulator](https://www.playdrop.ai/@olivier/raincrown-island-god-simulator) | An [articulated hand](https://playdrop-ai.github.io/stack-worlds/#model=divinity%2Fdivinity-hand&clip=grip), a mill, a caravan and people at work |
+| [Cairnmarch – Fantasy RTS](https://www.playdrop.ai/@olivier/cairnmarch-fantasy-rts) | Tavia, a [wyvern](https://playdrop-ai.github.io/stack-worlds/#model=dominion%2Fdominion-wyvern&clip=Soar), a sun bird and a mountain citadel |
+| [Goldcart – Game Studio Tycoon](https://www.playdrop.ai/@olivier/goldcart-game-studio-tycoon) | [Lumi](https://playdrop-ai.github.io/stack-worlds/#model=gamedev%2Fgamedev-lumi&clip=Test) and the team, a CRT monitor, a console and game prototypes |
+| [Mercer Street – Life Simulator](https://www.playdrop.ai/@olivier/mercer-street-life-simulator) | The [Poppy refrigerator](https://playdrop-ai.github.io/stack-worlds/#model=household%2Fhousehold-pantry&clip=openAndClose), furniture and people of Mercer Street |
+| [Nell’s Diner Rush](https://www.playdrop.ai/@olivier/nells-diner-rush) | [Nell](https://playdrop-ai.github.io/stack-worlds/#model=diner%2Fdiner-nell&clip=serve), a jukebox, vinyl booths and a stack of pancakes |
+| [Sunstripe Lawn Mowing](https://www.playdrop.ai/@olivier/sunstripe-lawn-mowing) | A [Redwing riding mower](https://playdrop-ai.github.io/stack-worlds/#model=mower%2Fmower-redwing&clip=Mow), garden plants and small details underfoot |
+| [Goldrow Farm Simulator](https://www.playdrop.ai/@olivier/goldrow-farm-simulator) | A [Suncrest combine](https://playdrop-ai.github.io/stack-worlds/#model=homestead%2Fhomestead-suncrest&clip=Harvest), tractors, a tipper and a railway siding |
+| [Talus Red – Alien Invasion RTS](https://www.playdrop.ai/@olivier/talus-red-alien-invasion-rts) | A human landing force, a tracked ore hauler and a [charging Gorer](https://playdrop-ai.github.io/stack-worlds/#model=invasion%2Finvasion-gorer&clip=Trample) |
+| [Lords of Whitecrag](https://www.playdrop.ai/@olivier/lords-of-whitecrag) | [Maera on horseback](https://playdrop-ai.github.io/stack-worlds/#model=warlords%2Fwarlords-maera&clip=March), a dragon in flight and the stronghold of Whitecrag |
+| [Fangtrail – Monster Tamer](https://www.playdrop.ai/@olivier/fangtrail-monster-tamer) | Sena, [Vaeli](https://playdrop-ai.github.io/stack-worlds/#model=tamer%2Ftamer-vaeli&clip=Cheer) and the other creatures of Sunbank |
+| [Iria and the Black Star](https://www.playdrop.ai/@olivier/iria-and-the-black-star) | [Iria](https://playdrop-ai.github.io/stack-worlds/#model=relic%2Frelic-iria&clip=Cleave), her shield and the enemies of Glass Valley |
+| [Nitro Coast Kart Racing](https://www.playdrop.ai/@olivier/nitro-coast-kart-racing) | Eight drivers, the [Zipline kart](https://playdrop-ai.github.io/stack-worlds/#model=kart%2Fkart-zipline&clip=Countersteer) and moving trackside scenery |
+| [Gardens of Briar Hall](https://www.playdrop.ai/@olivier/gardens-of-briar-hall) | [Nell](https://playdrop-ai.github.io/stack-worlds/#model=estate%2Festate-nell&clip=Tend), a fountain, a skiff and the grounds of Briar Hall |
+| [Wreckvolt – Car Arena](https://www.playdrop.ai/@olivier/wreckvolt-car-arena) | [Riff](https://playdrop-ai.github.io/stack-worlds/#model=scrap%2Fscrap-riff&clip=Drift), Swerve and the Hauler racing for the crown |
+| [Rimehaul – Frozen City Survival](https://www.playdrop.ai/@olivier/rimehaul-frozen-city-survival) | [Vera](https://playdrop-ai.github.io/stack-worlds/#model=frost%2Ffrost-vera&clip=Shiver) and the three stages of the town boiler |
+| [Bridge of Kings – Tower Duel](https://www.playdrop.ai/@olivier/bridge-of-kings-tower-duel) | A [flying drake](https://playdrop-ai.github.io/stack-worlds/#model=citadel%2Fcitadel-firedrake&clip=Flight), a captain and the troops guarding the bridge |
+| [Rumble District – 3v3 Arena](https://www.playdrop.ai/@olivier/rumble-district-3v3-arena) | [Zia](https://playdrop-ai.github.io/stack-worlds/#model=brawl%2Fbrawl-zia&clip=Run), Bax and Miri in the rooftop arena |
+| [Malvein – Dungeon Dominion](https://www.playdrop.ai/@olivier/malvein-dungeon-dominion) | An iron heart, gold seams, a moth augur and the [basalt warden](https://playdrop-ai.github.io/stack-worlds/#model=legion%2Flegion-bull&clip=strike) |
+| [Basalt Nine](https://www.playdrop.ai/@olivier/basalt-nine) | [Spinosaurus](https://playdrop-ai.github.io/stack-worlds/#model=menagerie%2Fmenagerie-spinosaurus&clip=Call), a hatchery and a storm-battered research park |
+| [Orra’s Sunvault](https://www.playdrop.ai/@olivier/orras-sunvault) | [Orra the treasure hunter](https://playdrop-ai.github.io/stack-worlds/#model=legion%2Flegion-orra&clip=hop), vanishing steps and a gate that rises with the sun |
+| [Hopwharf](https://www.playdrop.ai/@olivier/hopwharf) | An [otter](https://playdrop-ai.github.io/stack-worlds/#model=menagerie%2Fmenagerie-tide-otter&clip=Leap) threading a festival of boats, trams and trucks |
+| [Knellwake – Horde Survival](https://www.playdrop.ai/@olivier/knellwake-horde-survival) | A [glass hart](https://playdrop-ai.github.io/stack-worlds/#model=legion%2Flegion-shrine-hart&clip=ward) bursting from a ruined choir |
+| [Herdvault](https://www.playdrop.ai/@olivier/herdvault) | A rider, a woven saddle and a [crown-tailed kite](https://playdrop-ai.github.io/stack-worlds/#model=menagerie%2Fmenagerie-firekite&clip=Soar) over a mountain pass |
+| [Plumspire Tower Defense](https://www.playdrop.ai/@olivier/plumspire-tower-defense) | Three orchard heroes, a hive palace and the [cloudstep wyrm](https://playdrop-ai.github.io/stack-worlds/#model=legion%2Flegion-plum-wyrm&clip=cast) |
+| [Siege of Rookfen](https://www.playdrop.ai/@olivier/siege-of-rookfen) | A working [grain mill](https://playdrop-ai.github.io/stack-worlds/#model=banners%2Fbanners-rook-mill&clip=Turn) and gatehouses that give way under siege |
+| [Iron Signal 87](https://www.playdrop.ai/@olivier/iron-signal-87) | A polar convoy, power stations and a [freight train](https://playdrop-ai.github.io/stack-worlds/#model=banners%2Fbanners-snowline-motor&clip=Haul) |
+| [Crownshore](https://www.playdrop.ai/@olivier/crownshore) | Coastal capitals, rival courts and a [drake](https://playdrop-ai.github.io/stack-worlds/#model=banners%2Fbanners-sea-drake&clip=Charge) patrolling the islands |
+| [Puddlewild Zoo](https://www.playdrop.ai/@olivier/puddlewild-zoo) | Animal families, viewing decks and a [peacock](https://playdrop-ai.github.io/stack-worlds/#model=wildlife%2Fzoo-peafowl&clip=Unfurl) unfurling its tail |
+| [Antlerkeep](https://www.playdrop.ai/@olivier/antlerkeep) | [Moru](https://playdrop-ai.github.io/stack-worlds/#model=footfall%2Fheroes-moru&look=city&clip=Walk), a walking giant with a whole town on his back |
+| [Puffwick Hospital](https://www.playdrop.ai/@olivier/puffwick-hospital) | The [forecast office clocktower](https://playdrop-ai.github.io/stack-worlds/#model=clinic%2Fhospital-clocktower) at a hospital for runaway weather |
+| [Crown of Reeds](https://www.playdrop.ai/@olivier/crown-of-reeds) | River trade, caravans and the [Orani Crown Council](https://playdrop-ai.github.io/stack-worlds/#model=frontiers%2Fcommand-reeds-orani-seat2) |
+| [Barleytrail Valley](https://www.playdrop.ai/@olivier/barleytrail-valley) | A [post balloon](https://playdrop-ai.github.io/stack-worlds/#model=valley%2Fsettlements-balloon) above a mountain village built around bread and delivery routes |
+| [Tidechime Isles](https://www.playdrop.ai/@olivier/tidechime-isles) | The [jade shellback](https://playdrop-ai.github.io/stack-worlds/#model=islands%2Fisles-jade-shellback) and islands that change with the tide |
+| [Stagspire Castle Builder](https://www.playdrop.ai/@olivier/stagspire-castle-builder) | The [High Basalt Crown](https://playdrop-ai.github.io/stack-worlds/#model=castles%2Fcastles-basalt-crown), medieval walls and farms outside the gates |
+| [Rift Orchard](https://www.playdrop.ai/@olivier/rift-orchard) | The [Veya sky garden](https://playdrop-ai.github.io/stack-worlds/#model=frontiers%2Fcommand-rift-veya-wonder) among the orbital colonies |
+| [Nilewake](https://www.playdrop.ai/@olivier/nilewake) | The [Pyramid of the River Dawn](https://playdrop-ai.github.io/stack-worlds/#model=antiquity%2Fantiquity-sun-pyramid) above the floodplain |
+| [Bellburrow — Dungeon Supper Club](https://www.playdrop.ai/@olivier/bellburrow-dungeon-builder) | A [bread oven](https://playdrop-ai.github.io/stack-worlds/#model=underworld%2Fdungeon-oven) in a subterranean kitchen full of unusual creatures |
+| [Empires of Many Dawns](https://www.playdrop.ai/@olivier/empires-of-many-dawns) | The [Kezu council hall](https://playdrop-ai.github.io/stack-worlds/#model=eras%2Fepochs-kezu-hall-4) and changing skylines across the ages |
+| [Dynamo Strait](https://www.playdrop.ai/@olivier/dynamo-strait) | Ships, power lines and the [Yerna control center](https://playdrop-ai.github.io/stack-worlds/#model=frontiers%2Fcommand-dynamo-yerna-seat2) |
+| [Via Luma](https://www.playdrop.ai/@olivier/via-luma) | An [amphitheater](https://playdrop-ai.github.io/stack-worlds/#model=antiquity%2Fantiquity-amphitheatre) on a Roman hillside fed by an aqueduct |
+| [Stackout](https://www.playdrop.ai/@olivier/stackout) | Cars, waterfront streets and the [Eiffel Tower](https://playdrop-ai.github.io/stack-worlds/#model=streets%2Fl-paris-eiffel) |
+| [Brightport City Builder](https://www.playdrop.ai/@olivier/brightport-city-builder) | Modular districts and the [Solana high-rise](https://playdrop-ai.github.io/stack-worlds/#model=metropolis%2Fdistrict-solana-shop-3) |
+| [Coaster Cove Tycoon](https://www.playdrop.ai/@olivier/coaster-cove-tycoon) | The [Vista Sunwheel](https://playdrop-ai.github.io/stack-worlds/#model=metropolis%2Fvista-sunwheel), fairground rides and fantasy architecture |
 
 ## Origins
 
