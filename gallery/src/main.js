@@ -25,6 +25,24 @@ const category = {
   icon: 'Pixel icon',
 }
 const stories = {
+  'corsair/corsair-brig':
+    'Choose Broadside to see the guns recoil. Switch to Reef sails and watch the canvas shorten while the masts keep moving.',
+  'divinity/divinity-hand':
+    'Turn the hand to see how each finger curls. Switch from grip to cast to see the fingers open again.',
+  'diner/diner-nell':
+    'Switch between walk and run to see how the stride changes.',
+  'frontline/frontline-bastion':
+    'Try Traverse, then Recoil to see the turret and barrel move on separate pivots.',
+  'dominion/dominion-wyvern':
+    'Watch the wing tips and tail. Try Hover, then Flare to see how the silhouette changes.',
+  'gamedev/gamedev-lumi':
+    'Compare Type and Test to see how a studio artist changes tools.',
+  'homestead/homestead-suncrest':
+    'Choose Harvest to see the reel turn. The auger swings out in Unload.',
+  'reelguard/reelguard-guard':
+    'Choose March, then Strike to switch from a steady gait to a sword attack.',
+  'mower/mower-redwing':
+    'Turn the mower around to see its wheels and roller. Compare Mow and Lift to find the hinged deck.',
   'warlords/warlords-maera':
     'Choose March to watch the horse change its stride. Switch to Strike to see how the rider moves in the saddle.',
   'invasion/invasion-gorer':

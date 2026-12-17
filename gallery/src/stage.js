@@ -203,7 +203,6 @@ export class Stage {
     }
     this.row = row
     this.model = scene
-    this.frame.add(scene)
     scene.traverse((c) => {
       if (!c.isMesh) return
       c.castShadow = true
@@ -227,7 +226,10 @@ export class Stage {
         })
       }
     })
+    // Measure in the imported scene’s own space. The frame still carries the
+    // previous model’s transform until its replacement is centered below.
     const box = new Box3().setFromObject(scene, true)
+    this.frame.add(scene)
     const greatest = Math.max(...box.getSize(new Vector3()).toArray())
     const factor = 1.45 / Math.max(1e-6, greatest)
     this.frame.scale.setScalar(factor)

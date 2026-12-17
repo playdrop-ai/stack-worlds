@@ -1,10 +1,18 @@
 # Stack Worlds model sets
 
-Open the [Frontier sets](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-frontier-sets.zip) in a glTF viewer. Find the Whitecrag cast in `index.json`, open the corresponding GLB and select **In motion**. Look for a rider on a white horse. Search for `warlords/warlords-maera` in the index to find her source. Models in these displays keep their own pivot points and named animation clips.
+## Atlas
+
+Open the [Atlas sets](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-atlas-sets.zip). Search the included index for `corsair/corsair-brig` and open its GLB in a glTF viewer. Choose **In motion** to see the assembled display. To animate a single ship, keep its hierarchy and choose the clip that ends in **Broadside**. The [rig source](../../rigs/corsair/corsair-brig/rig.json) lists its moving parts.
+
+Atlas groups models by the size of the finished scene. A large ship can take up more space than several small props. Use `index.json` to find the file for each model. The displays use the same quantized meshes and editable joints as the Frontier sets.
+
+Atlas stores identical textures and keyframes once per scene. To read a model, resolve each glTF buffer view independently. The display node’s `extras.firstView` and `extras.viewCount` identify its views, which can point to shared bytes. Copy a range before editing its pixels or keyframes in place. The individual GLBs are self-contained.
 
 ## Frontier
 
-The new display files use [KHR_mesh_quantization](https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_mesh_quantization). Each mesh sits on a child of its original joint. Vertex positions count whole cells from a corner of the part. The child restores the corner offset and cell size in meters. Keep these children when copying a rig. The individual GLBs in each [theme](../../docs/packs.md) still use floating point positions and work in viewers without this extension.
+Open the [Frontier sets](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-frontier-sets.zip) in a glTF viewer. Find the Whitecrag cast in `index.json`, open the corresponding GLB and select **In motion**. Look for a rider on a white horse. Search for `warlords/warlords-maera` in the index to find her source. Models in these displays keep their own pivot points and named animation clips.
+
+The display files use [KHR_mesh_quantization](https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_mesh_quantization). Each mesh sits on a child of its original joint. Vertex positions count whole cells from a corner of the part. The child restores the corner offset and cell size in meters. Keep these children when copying a rig. The individual GLBs in each [theme](../../docs/packs.md) still use floating point positions and work in viewers without this extension.
 
 ## Arcade
 
@@ -33,17 +41,17 @@ Use Node 24. Run these commands inside `tools/layouts` in the repository. Replac
 ```sh
 npm ci
 npm run check
-node build.mjs /path/to/all /tmp/frontier-sets frontier
-node audit.mjs /path/to/all /tmp/frontier-sets
+node build.mjs /path/to/all /tmp/atlas-sets atlas
+node audit.mjs /path/to/all /tmp/atlas-sets
 ```
 
-For the earlier layouts, pass `arcade` as the final argument to `build.mjs` and choose fresh output folders. The audit validates the GLBs, compares the original rig hierarchies, looks up mesh and animation data by accessor and checks each icon by reading its pixels back. To render the models locally and play every clip, use an installed Chrome browser or install WebKit for Playwright.
+For the earlier layouts, pass `frontier` or `arcade` as the final argument to `build.mjs` and choose fresh output folders. The audit validates the GLBs, compares the original rig hierarchies, looks up mesh and animation data by accessor and checks each icon by reading its pixels back. To render the models locally and play every clip, use an installed Chrome browser or install WebKit for Playwright.
 
 ```sh
-node preview.mjs /tmp/frontier-sets /tmp/frontier-chrome chrome
+node preview.mjs /tmp/atlas-sets /tmp/atlas-chrome chrome
 npx playwright install webkit
-node preview.mjs /tmp/frontier-sets /tmp/frontier-webkit webkit
-python3 archive.py /tmp/frontier-sets /tmp/frontier-chrome /tmp/frontier-sets.zip
+node preview.mjs /tmp/atlas-sets /tmp/atlas-webkit webkit
+python3 archive.py /tmp/atlas-sets /tmp/atlas-chrome /tmp/atlas-sets.zip
 ```
 
 These layouts use the [same art license and attribution](https://github.com/playdrop-ai/stack-worlds/blob/v2.2.0/ART-LICENSE.md) as the individual files. [Source and tools](https://github.com/playdrop-ai/stack-worlds/tree/v2.2.0/tools/layouts) are available under MIT.

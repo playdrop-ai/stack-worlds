@@ -2,6 +2,18 @@
 
 [Return to the collection](README.md) · [How the art was made](docs/making.md) · [Scale and motion](docs/format.md)
 
+## Send a pull request
+
+[Open a pull request](https://github.com/playdrop-ai/stack-worlds/compare) from your fork. We review submissions over time and add accepted contributions to the collection.
+
+| What you made | What to include |
+| --- | --- |
+| A game | Edit the [Games table](README.md#games). Link the title to a playable build. In the second column, name a model and describe where to find it. A link-only contribution needs no build or art download. |
+| A new design | Include the editable art, its scale, its origin and a preview. Follow [Add one design](#add-one-design) below. |
+| A fix or variation | Point to the original ID and show the change side by side. Preserve existing IDs, pivots and dimensions for compatible fixes. Propose a separate ID if the change would break a game. |
+
+For example, a game entry might read “Find the crane in the harbor and turn the cab to unload the cargo.” A direct game link helps visitors try the work. You keep ownership of your game. Leave its code and promotional artwork in your own project.
+
 ## Set up a checkout
 
 Use Python 3.9 or newer. The mesh and still helpers compile on first use. Install a C++17 compiler that accepts `-std=c++17`, such as Clang or GCC. Set `CXX` to the compiler path if `c++` isn't on your path. The web gallery also needs Node 22 or newer and npm. The converters work offline after the dependencies are installed.

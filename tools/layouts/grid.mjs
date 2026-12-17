@@ -81,6 +81,41 @@ function verifyUV(source, packed, part, edited) {
   }
 }
 
+// Collapse equal ranges without changing buffer view indices. Each call
+// receives its own JSON descriptor. The source byte array stays immutable.
+export function packViews(views, b, edited = new Map()) {
+  let offset = 0;
+  const buffers = [];
+  const seen = new Map();
+  for (const [i, view] of views.entries()) {
+    assert.equal(view.buffer, 0);
+    const start = view.byteOffset ?? 0;
+    assert(Number.isSafeInteger(start) && start >= 0 && start % 4 === 0);
+    assert(Number.isSafeInteger(view.byteLength) && view.byteLength > 0);
+    const bytes = edited.get(i) ?? b.subarray(start, start + view.byteLength);
+    assert.equal(bytes.length, view.byteLength);
+    // Identical immutable views may share a range, e.g. repeated key times.
+    const key = [
+      view.target ?? 0,
+      view.byteStride ?? 0,
+      createHash("sha256").update(bytes).digest("hex"),
+    ].join("/");
+    const previous = seen.get(key);
+    if (previous) {
+      assert(previous.bytes.equals(bytes));
+      view.byteOffset = previous.offset;
+      continue;
+    }
+    seen.set(key, { bytes, offset });
+    view.byteOffset = offset;
+    buffers.push(bytes);
+    const pad = (4 - (bytes.length % 4)) % 4;
+    if (pad) buffers.push(Buffer.alloc(pad));
+    offset += bytes.length + pad;
+  }
+  return Buffer.concat(buffers, offset);
+}
+
 // The positions in a single part all share a grid, even for non-integral
 // pivots and uneven models. Record offsets from a corner in whole cells.
 // The child matrix restores the offset and unit size below the original
@@ -157,35 +192,10 @@ export function packGrid(source, density) {
     delete node.mesh;
     (node.children ??= []).push(child);
   }
-  let offset = 0;
-  const buffers = [];
-  const seen = new Map();
-  for (const [i, view] of g.bufferViews.entries()) {
-    const start = view.byteOffset || 0;
-    const bytes = edited.get(i) ?? b.subarray(start, start + view.byteLength);
-    assert.equal(bytes.length, view.byteLength);
-    // Identical immutable views may share a range, e.g. repeated key times.
-    const key = [
-      view.target ?? 0,
-      view.byteStride ?? 0,
-      createHash("sha256").update(bytes).digest("hex"),
-    ].join("/");
-    const previous = seen.get(key);
-    if (previous) {
-      assert(previous.bytes.equals(bytes));
-      view.byteOffset = previous.offset;
-      continue;
-    }
-    seen.set(key, { bytes, offset });
-    view.byteOffset = offset;
-    buffers.push(bytes);
-    const pad = (4 - (bytes.length % 4)) % 4;
-    if (pad) buffers.push(Buffer.alloc(pad));
-    offset += bytes.length + pad;
-  }
-  g.buffers[0].byteLength = offset;
+  const packed = packViews(g.bufferViews, b, edited);
+  g.buffers[0].byteLength = packed.length;
   g.extensionsUsed = g.extensionsRequired = [extension];
-  return { g, b: Buffer.concat(buffers) };
+  return { g, b: packed };
 }
 
 // Check every reconstructed vertex in voxel units. Retain triangle order,

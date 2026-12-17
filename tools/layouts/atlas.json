@@ -1,0 +1,61 @@
+{
+  "themes": {
+    "saltgale": "fleet",
+    "lion-gate": "oath",
+    "estuary": "estuary",
+    "raincrown": "rains",
+    "cairnmarch": "beacon",
+    "goldcart": "studio",
+    "mercer-street": "mercer",
+    "streetcar-diner": "diner",
+    "sunstripe": "garden",
+    "goldrow": "harvest"
+  },
+  "families": {
+    "corsair": {
+      "key": "fleet",
+      "title": "Saltgale Fleet"
+    },
+    "reelguard": {
+      "key": "oath",
+      "title": "Siege of Lion Gate"
+    },
+    "frontline": {
+      "key": "estuary",
+      "title": "River Crossing"
+    },
+    "divinity": {
+      "key": "rains",
+      "title": "River Gods"
+    },
+    "dominion": {
+      "key": "beacon",
+      "title": "Beacon Mountains"
+    },
+    "gamedev": {
+      "key": "studio",
+      "title": "Cartridge Studio"
+    },
+    "household": {
+      "key": "mercer",
+      "title": "Mercer Street Interiors"
+    },
+    "diner": {
+      "key": "diner",
+      "title": "Streetcar Diner"
+    },
+    "mower": {
+      "key": "garden",
+      "title": "Garden Routes"
+    },
+    "homestead": {
+      "key": "harvest",
+      "title": "Harvest Railway"
+    }
+  },
+  "designs": 1509,
+  "clips": 1491,
+  "joints": 2660,
+  "actor": 219,
+  "icon": 466
+}

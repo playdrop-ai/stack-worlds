@@ -1,7 +1,7 @@
 // A display scene for a library of rigid voxel rigs. Each removable display node
 // has one child in the original metre space. In grid mode add an unanimated
 // leaf to each joint. All original rotations, offsets and clips survive intact.
-import { extension, packGrid } from "./grid.mjs";
+import { extension, packGrid, packViews } from "./grid.mjs";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 
@@ -73,7 +73,7 @@ function bounds(g) {
 }
 const move = (x, by) =>
   Object.fromEntries(Object.entries(x).map(([k, v]) => [k, v + by]));
-export function assemble(title, items, grid = false) {
+export function assemble(title, items, grid = false, share = false) {
   const stage = { name: title, nodes: [] };
   const g = {
     asset: {
@@ -149,8 +149,9 @@ export function assemble(title, items, grid = false) {
         id,
         displayOnly: true,
         sourceDigest: sha(data),
-        byteOffset: offset,
-        byteLength: b.length,
+        ...(share
+          ? { firstView: g.bufferViews.length, viewCount: part.bufferViews.length }
+          : { byteOffset: offset, byteLength: b.length }),
       },
     };
     stage.nodes.push(g.nodes.push(rack, unit) - 2);
@@ -231,7 +232,7 @@ export function assemble(title, items, grid = false) {
       })),
     }));
     g.animations.push(...local);
-    timelines.set(id, { source: b, start: rack.extras.byteOffset });
+    timelines.set(id, { source: b, start: offset - b.length });
     if (local.length)
       group.push(
         local.find((a) =>
@@ -296,6 +297,11 @@ export function assemble(title, items, grid = false) {
     g.animations.unshift(preview);
   }
   if (!g.animations.length) delete g.animations;
-  g.buffers = [{ byteLength: offset }];
-  return writeGLB(g, Buffer.concat(binary));
+  // Animate first. Original samplers still address their own source GLBs
+  // while the ensemble is being retimed. Pool the final scene only once.
+  const full = Buffer.concat(binary);
+  assert.equal(full.length, offset);
+  const bytes = share ? packViews(g.bufferViews, full) : full;
+  g.buffers = [{ byteLength: bytes.length }];
+  return writeGLB(g, bytes);
 }

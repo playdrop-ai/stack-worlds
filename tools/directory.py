@@ -52,13 +52,15 @@ def main():
         "",
         "## Models arranged in scenes",
         "",
-        f"Open a [Frontier scene]({release}/stack-worlds-frontier-sets.zip) to see a whole group move together. The [Arcade scenes](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-arcade-sets.zip) cover the earlier collection. Both downloads reuse the models in the table below. See [how to take out one model](../tools/layouts/README.md).",
+        f"Open an [Atlas scene]({release}/stack-worlds-atlas-sets.zip) and choose **In motion** to see the moving parts together. You can also download the [Frontier scenes](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-frontier-sets.zip) or the [Arcade scenes](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-arcade-sets.zip). See [how to take out one model](../tools/layouts/README.md).",
         "",
         "## By theme",
         "",
         f"Choose a title for the interactive gallery, a ZIP for the editable sources and exports, or a PlayDrop page for individual assets. All {len(main_ids):,} designs appear once in the table. Sizes are compressed decimal units.",
     ]
     sections = {
+        "saltgale": "Ships, armies and island kingdoms",
+        "goldcart": "Studios, homes, diners and farmland",
         "orbital-front": "Alien worlds, lost kingdoms and racing circuits",
         "crucible-dungeons": "Dungeons, dinosaurs and frontier adventures",
         "raven-court": "Sieges, convoys and island kingdoms",

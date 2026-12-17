@@ -7,13 +7,33 @@ export function publicAsset(id, moving, look) {
   return leaf
 }
 
+// Older collections group multiple games without per-model credits.
+// Only link a shared landmark to the games in which it was verified.
+const landmarks = new Map([
+  ['antiquity/antiquity-sun-pyramid', ['nilewake']],
+  ['antiquity/antiquity-amphitheatre', ['via-luma']],
+  ['metropolis/district-solana-shop-3', ['brightport-city-builder']],
+  ['metropolis/vista-sunwheel', ['coaster-cove-tycoon', 'brightport-city-builder']],
+])
+
 export function gameLinks(row, theme) {
-  return row.games || (theme.games.length === 1 ? theme.games : [])
+  if (row.games) return row.games
+  if (theme.games.length === 1) return theme.games
+  return (landmarks.get(row.id) || []).filter((slug) => theme.games.includes(slug))
 }
 
 export function motionFor(row, clip) {
   if (row.clips.includes(clip)) return clip
   const preview = {
+    'corsair/corsair-brig': 'Broadside',
+    'divinity/divinity-hand': 'grip',
+    'diner/diner-nell': 'run',
+    'frontline/frontline-bastion': 'Traverse',
+    'dominion/dominion-wyvern': 'Soar',
+    'gamedev/gamedev-lumi': 'Test',
+    'homestead/homestead-suncrest': 'Harvest',
+    'reelguard/reelguard-guard': 'Strike',
+    'mower/mower-redwing': 'Mow',
     'warlords/warlords-maera': 'March',
     'warlords/warlords-dragon': 'Strike',
     'invasion/invasion-gorer': 'Trample',

@@ -55,18 +55,36 @@ function icons(k, file) {
     counts.icon++;
   }
 }
-function compare(bundle, ref, idx, nodeBase, dst) {
+function compare(bundle, ref, idx, nodeBase, dst, firstView) {
   const { b: gBin, g } = bundle,
     { b: bin, g: original } = ref;
-  const offset = dst.extras.byteOffset;
-  assert.equal(dst.extras.byteLength, bin.length);
-  assert(bin.equals(gBin.subarray(offset, offset + bin.length)));
+  const shared = firstView !== null;
+  if (shared) {
+    assert.equal(dst.extras.firstView, firstView);
+    assert.equal(dst.extras.viewCount, original.bufferViews.length);
+    assert(!("byteOffset" in dst.extras) && !("byteLength" in dst.extras));
+  } else {
+    const offset = dst.extras.byteOffset;
+    assert.equal(dst.extras.byteLength, bin.length);
+    assert(bin.equals(gBin.subarray(offset, offset + bin.length)));
+  }
   const matchView = (target, src) => {
-    assert.deepEqual(g.bufferViews[target], {
-      ...original.bufferViews[src],
-      byteOffset: offset + (original.bufferViews[src].byteOffset || 0),
-    });
+    const actual = g.bufferViews[target];
+    const ref = original.bufferViews[src];
+    const start = ref.byteOffset ?? 0;
+    const at = actual.byteOffset ?? 0;
+    if (shared) assert.equal(target, firstView + src);
+    else assert.equal(at, dst.extras.byteOffset + start);
+    assert.deepEqual(actual, { ...ref, byteOffset: at });
+    assert.equal(at % 4, 0);
+    assert(at >= 0 && at + ref.byteLength <= gBin.length);
+    assert(bin.subarray(start, start + ref.byteLength).equals(
+      gBin.subarray(at, at + ref.byteLength),
+    ));
   };
+  if (shared) {
+    for (const i of original.bufferViews.keys()) matchView(firstView + i, i);
+  }
   const matchAccessor = (target, src) => {
     const a = g.accessors[target],
       b = original.accessors[src];
@@ -163,6 +181,7 @@ async function checkScene(k, file) {
     counts.previews++;
     assert(g.animations[0].extras.preview);
   }
+  let views = 0;
   for (const [i, idx] of g.scenes[0].nodes.entries()) {
     const rack = g.nodes[idx],
       unit = g.nodes[rack.children[0]],
@@ -187,7 +206,9 @@ async function checkScene(k, file) {
     // JSON serialization canonicalizes negative zero. Binary data is compared separately.
     ref.g = JSON.parse(JSON.stringify(ref.g));
     assert.equal(rack.children[0], idx + 1);
-    compare(bundle, ref, idx, idx + 2, rack);
+    const shared = k.edition === "atlas";
+    compare(bundle, ref, idx, idx + 2, rack, shared ? views : null);
+    views += ref.g.bufferViews.length;
     counts.models++;
     if (item.kind === "actor") counts.actor++;
   }
@@ -200,8 +221,11 @@ for (const k of kits) {
 }
 const grid = kits.some((k) => k.grid);
 if (grid) {
+  const edition = kits[0].edition ?? "frontier";
+  assert(["atlas", "frontier"].includes(edition));
+  assert(kits.every((v) => (v.edition ?? "frontier") === edition));
   const layout = JSON.parse(
-    fs.readFileSync(new URL("./frontier.json", import.meta.url)),
+    fs.readFileSync(new URL("./" + edition + ".json", import.meta.url)),
   );
   const ids = [...designs.values()]
     .filter((r) => Object.hasOwn(layout.families, r.set) && r.tier === "design")

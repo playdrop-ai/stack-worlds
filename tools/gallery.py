@@ -133,6 +133,16 @@ def main():
     order = list(
         dict.fromkeys(
             [
+                "corsair/corsair-brig",
+                "divinity/divinity-hand",
+                "diner/diner-nell",
+                "household/household-range",
+                "frontline/frontline-bastion",
+                "dominion/dominion-wyvern",
+                "gamedev/gamedev-lumi",
+                "homestead/homestead-suncrest",
+                "reelguard/reelguard-guard",
+                "mower/mower-redwing",
                 "warlords/warlords-maera",
                 "invasion/invasion-gorer",
                 "tamer/tamer-vaeli",

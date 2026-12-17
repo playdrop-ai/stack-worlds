@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { extension, packGrid, validateGrid } from "./grid.mjs";
+import { extension, packGrid, packViews, validateGrid } from "./grid.mjs";
 
 // One face, an offset joint, and opaque bytes outside the two attributes.
 function sample(span = 12, start = -1.53125, density = 16) {
@@ -116,5 +116,31 @@ test("keeps floats for fractional UVs, large and filtered atlas images", () => {
     const data = packGrid(src, 16);
     assert.equal(data.g.accessors[3].componentType, 5126);
     validateGrid(src, data, 16);
+  }
+});
+
+test("pools identical ranges across models without moving their references", () => {
+  const b = Buffer.from([1,2,3,0,1,2,3,0,7,8,9,0,1,2,3,0]);
+  const views = [0,4,8,12].map((byteOffset) => ({
+    buffer: 0, byteOffset, byteLength: 3,
+  }));
+  const original = Buffer.from(b);
+  views[3].target = 34962;
+  const compact = packViews(views, b);
+  assert.deepEqual(views.map((v) => v.byteOffset), [0,0,4,8]);
+  assert.deepEqual([...compact], [1,2,3,0,7,8,9,0,1,2,3,0]);
+  assert(b.equals(original));
+  assert(packViews(views, compact).equals(compact));
+  compact[1] = 0;
+  assert(b.equals(original));
+});
+
+test("keeps different strides separate and rejects invalid ranges", () => {
+  const views = [4,8].map((byteStride) => ({
+    byteOffset: 0, byteLength: 8, buffer: 0, byteStride,
+  }));
+  assert.equal(packViews(views, Buffer.alloc(8)).length, 16);
+  for (const byteOffset of [-4,2,4,1.5]) {
+    assert.throws(() => packViews([{ ...views[0], byteOffset }], Buffer.alloc(8)));
   }
 });

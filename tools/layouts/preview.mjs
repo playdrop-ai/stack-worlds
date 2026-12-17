@@ -152,10 +152,16 @@ try {
       }
       let playing = null;
       if (root.animations.length) {
-        mixer.clipAction(root.animations[0]).play();
-        mixer.update(0.39);
-        gl.render(scene, camera);
-        playing = gl.domElement.toDataURL();
+        // Use the same phases as the transform check. A fixed second can land
+        // in the opening hold of a longer clip, such as a train at a station.
+        const first = root.animations[0];
+        mixer.clipAction(first).play();
+        for (const phase of [0.29, 0.42, 0.83]) {
+          mixer.setTime(phase * first.duration);
+          gl.render(scene, camera);
+          playing = gl.domElement.toDataURL();
+          if (playing !== base) break;
+        }
       }
       mixer.stopAllAction();
       mixer.uncacheRoot(group);
@@ -191,6 +197,7 @@ try {
       assert.notEqual(
         sha(png),
         sha(Buffer.from(playing.split(",")[1], "base64")),
+        row.key + ": no visible motion in preview",
       );
     assert.equal(problems.length, 0, problems.slice(0, 3).join("\n"));
     const name = path.join(dest, row.key + ".png");

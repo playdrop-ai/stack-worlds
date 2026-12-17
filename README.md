@@ -1,26 +1,56 @@
 # Stack Worlds
 
-[![Stack Worlds. A dragon flies above a mounted knight, an alien and a racing car.](docs/img/frontier.png)](https://playdrop-ai.github.io/stack-worlds/)
+[![Stack Worlds. A red-sailed brig passes the lighthouse under a golden bird.](docs/img/atlas.png)](https://playdrop-ai.github.io/stack-worlds/)
 
-**[Explore the models in 3D](https://playdrop-ai.github.io/stack-worlds/)** · [Get the complete collection](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-all.zip) · [Pick a smaller pack](docs/packs.md) · [View on PlayDrop](https://www.playdrop.ai/asset-packs/olivier/stack-worlds)
+**[Explore the models in 3D](https://playdrop-ai.github.io/stack-worlds/)** · [Get the complete collection](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-all.zip) · [Pick a smaller pack](docs/packs.md) · [View on PlayDrop](https://www.playdrop.ai/asset-packs/olivier/stack-worlds)
 
-Seat a driver in a kart, animate an alien charge or build a city on a giant’s back. Stack Worlds is an editable library of **7,609 designs** from 36 games. Try one model in your browser, paint it in your team colors and take it into your own game.
+Reef a ship’s sails, open a diner or give a wyvern a place to land. Explore **10,094 free game assets** in stacked pixels, including 9,118 original designs from [46 games](#games). Paint a model in your team colors and bring it into your own game.
+
+The art is free for personal and commercial use with [credit](#license). Get editable VOX files, animated GLBs and transparent PNGs. The tools are open source under the MIT license.
 
 | What you need | What you get |
 | --- | --- |
-| A skyline | 2,439 buildings and structures, from a market stall to the Eiffel Tower |
-| Life in the streets | 1,756 animals, characters and vehicles |
-| The little details | 2,350 props, plants and pieces of scenery |
-| A game interface | [1,064 transparent pixel icons](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-icons.zip) |
-| Movement | [816 animated models, 2,376 named clips and four towns for Moru](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-motion.zip) |
+| A skyline | 2,620 buildings and structures, from a market stall to the Eiffel Tower |
+| Life in the streets | 1,975 animals, characters and vehicles |
+| The little details | 2,993 props, plants and pieces of scenery |
+| A game interface | [1,530 transparent pixel icons](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-icons.zip) |
+| Movement | [1,108 animated models, 3,867 named clips and four towns for Moru](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-motion.zip) |
 
-The moving models are alternate versions. The [1,016 variants, parts and earlier studies](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-extras.zip) and [190 ground tiles](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-tiles.zip) are separate from the 7,609 designs.
+The moving models are alternate versions. The [1,016 variants, parts and earlier studies](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-extras.zip) and [190 ground tiles](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-tiles.zip) are separate from the 9,118 designs.
 
-[Watch the Frontier trailer](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-frontier-landscape.mp4) · [Vertical cut](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-frontier-portrait.mp4) · [Watch the one-minute making of](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/making-stack-worlds-landscape.mp4) · [Read the illustrated guide](docs/making.md)
+[Watch the Atlas trailer](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-atlas-landscape.mp4) · [Vertical cut](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-atlas-portrait.mp4) · [Watch the one-minute making of](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/making-stack-worlds-landscape.mp4) · [Read the illustrated guide](docs/making.md)
 
-## New in 2.2
+## New in 2.3
 
-[Download the Frontier sets](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-frontier-sets.zip) to explore 1,305 designs from ten new games in 77 glTF scenes and 6 transparent icon grids. Find [Maera on horseback](https://playdrop-ai.github.io/stack-worlds/#model=warlords%2Fwarlords-maera&clip=March), watch a [Gorer charge](https://playdrop-ai.github.io/stack-worlds/#model=invasion%2Finvasion-gorer&clip=Trample) or try a [car mid-drift](https://playdrop-ai.github.io/stack-worlds/#model=scrap%2Fscrap-riff&clip=Drift). The 388 new moving models have 1,281 named clips. Open a scene and choose **In motion** to see its cast move together. [Take one model out](tools/layouts/) to use it at the original scale.
+The [Atlas collection](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-atlas-sets.zip) brings 1,509 designs from ten more games. The archive contains 63 glTF displays and 8 grids of transparent icons. The 292 moving models have 1,491 named clips.
+
+- Watch [a broadside](https://playdrop-ai.github.io/stack-worlds/#model=corsair%2Fcorsair-brig&clip=Broadside) and [the same crew reefing the sails](https://playdrop-ai.github.io/stack-worlds/#model=corsair%2Fcorsair-brig&clip=Reef%20sails). The masts, yards and sails form a chain of pivots in [the rig](rigs/corsair/corsair-brig/rig.json).
+- Compare [a wing folding](https://playdrop-ai.github.io/stack-worlds/#model=dominion%2Fdominion-wyvern&clip=Flare) with [a hand closing](https://playdrop-ai.github.io/stack-worlds/#model=divinity%2Fdivinity-hand&clip=grip). Both need more than one hinge.
+- Turn [the combine](https://playdrop-ai.github.io/stack-worlds/#model=homestead%2Fhomestead-suncrest&clip=Harvest) to inspect the spinning reel. Choose **Unload** to swing out the auger.
+
+Open a GLB display and select **In motion** to animate the cast together. [Take one model out](tools/layouts/) to use it at the original scale.
+
+## Explore by collection
+
+[Find any of these 280 assets](docs/samples.md) by its place in a picture. Every model and icon links to its own gallery entry.
+
+| Buildings & landmarks | Vehicles |
+| --- | --- |
+| [![A skyline of old stone, boardwalk rides and modern high-rises around the Eiffel Tower](docs/img/samples/buildings-small.jpg)](docs/samples.md#buildings) | [![Racing karts, working boats, city trucks, tractors and aircraft](docs/img/samples/vehicles-small.jpg)](docs/samples.md#vehicles) |
+| **Interior design** | **Props & scenery** |
+| [![A jukebox and an orange refrigerator surrounded by beds, furniture, lamps and kitchen appliances](docs/img/samples/interiors-small.jpg)](docs/samples.md#interiors) | [![Flowering trees, a diner lunch, a gate, a fountain, scooters and scattered treasures](docs/img/samples/props-small.jpg)](docs/samples.md#props) |
+| **Characters** | **Wildlife** |
+| [![Captain Mara Rook with cooks, racing drivers, adventurers and soldiers](docs/img/samples/characters-small.jpg)](docs/samples.md#characters) | [![A panda, an elephant and a young horned dinosaur among animals of land and sea](docs/img/samples/wildlife-small.jpg)](docs/samples.md#wildlife) |
+| **Monsters** | **Pixel icons** |
+| [![The many-toothed Mouth of the Drowned Belfry among monsters from several fantasy games](docs/img/samples/monsters-small.jpg)](docs/samples.md#monsters) | [![Pixel icons for hearts, treasure, controls, equipment, travel and abilities](docs/img/samples/icons-small.jpg)](docs/samples.md#icons) |
+
+## Inventory
+
+The 10,094 distinct assets include 9,118 main designs, 762 additional models and parts, 30 variants and 184 ground tiles. Some early studies and tiles appear in several folders. We excluded 230 repeats along with alternate file formats, previews, animation clips and the separate pieces of each rig. Run [`python tools/count_art.py`](tools/count_art.py) to reproduce the total from the source artwork. It compares the colors and positions of the visible pixels or voxels, ignoring empty margins.
+
+## More ways to build
+
+[Frontier sets](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-frontier-sets.zip) · [Frontier trailer](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-frontier-landscape.mp4)
 
 [![Drivers in six different chassis with matching team paint](docs/img/grid.png)](docs/format.md#seat-a-driver-in-a-kart)
 
@@ -82,12 +112,26 @@ python tools/town.py
 - [Format and animation guide](docs/format.md) covers axes, palettes, scale, attachments, keyframes, exports and performance.
 - [Build and contribute](CONTRIBUTING.md) explains how to add a compatible design, rebuild the gallery and test the tools.
 
+## Share your work
+
+Have a new model, a better animation or a game that uses Stack Worlds? [Send a pull request](CONTRIBUTING.md#send-a-pull-request). For a game, add its title, a playable link and one thing to look for in the table below. We review submissions over time and add accepted work to the collection.
+
 ## Games
 
 These games use art from Stack Worlds or the original collections it grew from. Some games draw layered sprites, some build meshes from the volumes, and others animate pieces with their own game logic.
 
 | Play | Look for |
 | --- | --- |
+| [Saltgale – Pirate Ship Adventure](https://www.playdrop.ai/@olivier/saltgale-pirate-ship-adventure) | Rook’s brig, cannon batteries, sails and a lighthouse |
+| [Oathwheel – Slot Army Roguelite](https://www.playdrop.ai/@olivier/oathwheel-slot-army-roguelite) | The Lion Gate sentinel, the Sapphire drake and battle emblems |
+| [Brasswater – Modern Combat RTS](https://www.playdrop.ai/@olivier/brasswater-modern-combat-rts) | A rescue specialist, an armored carrier and a pumping station |
+| [Raincrown – Island God Simulator](https://www.playdrop.ai/@olivier/raincrown-island-god-simulator) | An articulated hand, a mill, a caravan and people at work |
+| [Cairnmarch – Fantasy RTS](https://www.playdrop.ai/@olivier/cairnmarch-fantasy-rts) | Tavia, a wyvern, a sun bird and a mountain citadel |
+| [Goldcart – Game Studio Tycoon](https://www.playdrop.ai/@olivier/goldcart-game-studio-tycoon) | Lumi and the team, a CRT monitor, a console and game prototypes |
+| [Mercer Street – Life Simulator](https://www.playdrop.ai/@olivier/mercer-street-life-simulator) | The people of Mercer Street and furniture for a lived-in home |
+| [Nell’s Diner Rush](https://www.playdrop.ai/@olivier/nells-diner-rush) | Nell, a jukebox, vinyl booths and a stack of pancakes |
+| [Sunstripe Lawn Mowing](https://www.playdrop.ai/@olivier/sunstripe-lawn-mowing) | A riding mower, garden plants and a dozen small details underfoot |
+| [Goldrow Farm Simulator](https://www.playdrop.ai/@olivier/goldrow-farm-simulator) | A combine, tractors, a tipper and a railway siding |
 | [Talus Red – Alien Invasion RTS](https://www.playdrop.ai/@olivier/talus-red-alien-invasion-rts) | A human landing force, a tracked ore hauler and a charging Gorer |
 | [Lords of Whitecrag](https://www.playdrop.ai/@olivier/lords-of-whitecrag) | Maera on horseback, a dragon in flight and the stronghold of Whitecrag |
 | [Fangtrail – Monster Tamer](https://www.playdrop.ai/@olivier/fangtrail-monster-tamer) | Sena, the creatures of Sunbank and the team icons |

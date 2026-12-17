@@ -12,16 +12,19 @@ const source = (f) => fs.readFileSync(path.join(src, f));
 const exportsFolder = fs.existsSync(path.join(src, "animated")) ? "" : "build/";
 const lib = JSON.parse(source("library.json"));
 const index = JSON.parse(source("collections.json"));
-const edition =
-  process.argv[4] || (index.version === "2.1.0" ? "arcade" : "frontier");
-assert(["arcade", "frontier"].includes(edition));
-const grid = edition === "frontier";
-assert(
-  grid ? index.version === "2.2.0" : ["2.1.0", "2.2.0"].includes(index.version),
-);
-const layout = JSON.parse(
-  fs.readFileSync(new URL("./frontier.json", import.meta.url)),
-);
+const releases = new Map([
+  ["2.1.0", "arcade"],
+  ["2.2.0", "frontier"],
+  ["2.3.0", "atlas"],
+]);
+const available = [...releases.keys()].indexOf(index.version);
+const edition = process.argv[4] || releases.get(index.version);
+assert(available >= 0 && [...releases.values()].slice(0, available + 1).includes(edition));
+const grid = edition !== "arcade";
+const layout = grid
+  ? JSON.parse(fs.readFileSync(new URL("./" + edition + ".json", import.meta.url)))
+  : null;
+const iconTheme = edition === "atlas" ? "atlas-instruments" : edition + "-icons";
 const byId = new Map(lib.map((v) => [v.id, v]));
 const kits = [];
 const pieces = new Map();
@@ -70,28 +73,39 @@ function model(r) {
     clips: g.animations?.length || 0,
   };
 }
+const estimates = new WeakMap();
+const cost = (r) => {
+  // Group by the representation we actually give the player. Some ships use
+  // more than one sheet of full-precision vertex data before conversion.
+  if (edition !== "atlas") return r.data.length;
+  if (!estimates.has(r)) {
+    const sample = assemble(r.name, [r], true);
+    estimates.set(r, sample.length);
+  }
+  return estimates.get(r);
+};
 function partition(list) {
   const softLimit = 5.7e6;
   // Minimize extra downloads while avoiding a dense display or an oversized GLB.
   const result = [[]];
   let bytes = 0;
   for (const r of list) {
-    assert(r.data.length < softLimit);
-    if (bytes + r.data.length > softLimit || result.at(-1).length >= 23) {
+    assert(cost(r) < softLimit, r.id);
+    if (bytes + cost(r) > softLimit || result.at(-1).length >= 23) {
       result.push([]);
       bytes = 0;
     }
     result.at(-1).push(r);
-    bytes += r.data.length;
+    bytes += cost(r);
   }
   // Balance the last row without changing the order in the catalogue.
   for (let i = result.length - 1; i > 0; i--) {
     const a = result[i - 1],
       b = result[i];
-    const bytes = (l) => l.reduce((s, r) => s + r.data.length, 0);
+    const bytes = (l) => l.reduce((s, r) => s + cost(r), 0);
     while (
       a.length > b.length + 1 &&
-      bytes(b) + a.at(-1).data.length < softLimit
+      bytes(b) + cost(a.at(-1)) < softLimit
     )
       b.unshift(a.pop());
   }
@@ -114,7 +128,7 @@ function makeStage(t, kind) {
       species[id].toLowerCase() + "-" + kind + (suffix ? "-" + (j + 1) : "");
     const filename = sub + ".glb";
     assert(list.length > 1 || grid, name);
-    const file = assemble(name, list, grid);
+    const file = assemble(name, list, grid, edition === "atlas");
     const clips = list.reduce((n, r) => n + r.clips, 0);
     const doc = readGLB(file).g;
     const demo = !!doc.animations?.[0].extras.preview;
@@ -222,7 +236,7 @@ function icons(t) {
 for (const t of index.themes) {
   if (Object.hasOwn(species, t.id))
     for (const kind of Object.keys(byKind)) makeStage(t, kind);
-  if (t.id === (grid ? "frontier-icons" : "arcade-icons")) icons(t);
+  if (t.id === iconTheme) icons(t);
 }
 const members = lib.filter(
   (r) =>
@@ -238,6 +252,9 @@ assert.equal(
 );
 assert.equal(pieces.size, grid ? layout.designs : 689);
 assert.equal(kits.length, new Set(kits.map((k) => k.key)).size);
+if (edition === "atlas") {
+  for (const k of kits) k.edition = edition;
+}
 write("index.json", JSON.stringify(kits, null, 2) + "\n");
 for (const k of kits) console.log(k.key, k.ids.length, k.clips, k.bytes);
 console.log(
