@@ -18,6 +18,8 @@ The art is free for personal and commercial use with [credit](#license). Get edi
 | A game interface | [1,530 transparent pixel icons](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-icons.zip) |
 | Movement | [1,108 animated models, 3,867 named clips and four towns for Moru](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-motion.zip) |
 
+**[Try five ships in Godot 4.6](examples/godot-ships).** Open the project and press F5. Fire a broadside, reef the sails or drag a ship into your own scene.
+
 The moving models are alternate versions. The [1,016 variants, parts and earlier studies](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-extras.zip) and [190 ground tiles](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-tiles.zip) are separate from the 9,118 designs.
 
 [Watch the Atlas trailer](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-atlas-landscape.mp4) · [Vertical cut](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-atlas-portrait.mp4) · [Watch the one-minute making of](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/making-stack-worlds-landscape.mp4) · [Read the illustrated guide](docs/making.md)
