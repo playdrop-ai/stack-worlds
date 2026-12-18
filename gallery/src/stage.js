@@ -1,5 +1,4 @@
 import {
-  AnimationMixer,
   Box3,
   Color,
   DirectionalLight,
@@ -12,6 +11,7 @@ import {
   Vector3,
   WebGLRenderer,
 } from 'three'
+import { Playback } from './playback.js'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 
@@ -182,14 +182,12 @@ export class Stage {
   clear() {
     ++this.generation
     this.renderer.domElement.hidden = true
-    this.clips = []
     this.maps = []
     if (this.model) {
-      this.mixer?.stopAllAction()
-      this.mixer?.uncacheRoot(this.model)
+      this.motion?.dispose()
       this.frame.remove(this.model)
       release(this.model)
-      this.mixer = null
+      this.motion = null
       this.model = null
     }
   }
@@ -234,20 +232,16 @@ export class Stage {
     const factor = 1.45 / Math.max(1e-6, greatest)
     this.frame.scale.setScalar(factor)
     this.frame.position.copy(box.getCenter(new Vector3())).multiplyScalar(-factor)
-    this.clips = animations
-    this.mixer = animations.length ? new AnimationMixer(scene) : null
+    this.motion = animations.length ? new Playback(scene, animations, parser.json.animations) : null
     this.manual = false
     this.setClip(clip)
     this.renderer.domElement.hidden = false
     this.paint()
   }
   setClip(name) {
-    this.clip = this.clips.find((x) => x.name === name) || this.clips[0]
-    if (this.mixer) {
-      this.mixer.stopAllAction()
-      this.mixer.clipAction(this.clip).reset().play()
-      this.mixer.setTime(0)
-    }
+    this.motion?.select(name)
+    this.last = 0
+    this.renderer.shadowMap.needsUpdate = true
     if (!this.manual) this.fit()
     else this.paint()
   }
@@ -269,16 +263,14 @@ export class Stage {
     const bounds = new Box3(),
       point = new Vector3(),
       matrix = new Matrix4()
-    const t = this.mixer?.time ?? 0
-    const count = this.clip ? 13 : 1
-    for (let i = 0; i < count; i++) {
-      if (this.clip) this.mixer.setTime((this.clip.duration * i) / count)
+    const measure = () => {
       this.frame.updateMatrixWorld(true)
       this.model.traverse((c) => {
         if (c.isMesh) project(c, vp, bounds, point, matrix)
       })
     }
-    if (this.clip) this.mixer.setTime(t)
+    if (this.motion) this.motion.sample(measure)
+    else measure()
     this.center = bounds.getCenter(new Vector3()).applyMatrix4(this.camera.matrixWorld)
     this.span = bounds.getSize(new Vector3())
     this.eye = eye
@@ -311,6 +303,7 @@ export class Stage {
     this.paint()
   }
   setPlay(active) {
+    if (active && this.motion?.ended) this.motion.seek(0)
     this.play = active
     this.last = 0
     this.paint()
@@ -322,7 +315,7 @@ export class Stage {
   render(now) {
     this.tick = 0
     if (!this.model || !this.visible || document.hidden) return
-    const moving = this.play && this.mixer
+    const moving = this.play && this.motion && !this.motion.ended
     // Bound sustained GPU work. Input and stills are drawn on demand.
     if ((this.spin || moving) && this.last && now - this.last < 1000 / 36) {
       this.paint()
@@ -331,7 +324,8 @@ export class Stage {
     const step = this.last ? Math.min(0.09, (now - this.last) / 1000) : 0
     this.last = now
     if (moving) {
-      this.mixer.update(step)
+      this.motion.update(step)
+      if (this.motion.ended) this.onPlaybackEnd?.()
       this.renderer.shadowMap.needsUpdate = true
     }
     if (this.spin) {
@@ -343,6 +337,6 @@ export class Stage {
       this.controls.update()
     }
     this.renderer.render(this.scene, this.camera)
-    if (moving || this.spin) this.paint()
+    if ((moving && !this.motion.ended) || this.spin) this.paint()
   }
 }

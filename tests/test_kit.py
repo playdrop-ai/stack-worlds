@@ -2,6 +2,7 @@
 # ruff: noqa: E402
 
 import json
+import shutil
 from pathlib import Path
 import struct
 import sys
@@ -152,6 +153,28 @@ class ExportTest(unittest.TestCase):
         self.assertTrue((uv >= 0).all() and (uv <= 1).all())
         for p, r, s in idx.reshape(-1, 3):
             self.assertGreater(np.dot(np.cross(v[r] - v[p], v[s] - v[p]), n[p]), 0)
+
+    def test_play_once(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            source = ROOT / "rigs/footfall/heroes-moru"
+            folder = Path(tmp) / "rig"
+            shutil.copytree(source, folder)
+            path = folder / "rig.json"
+            original = animate.build(path)
+            rig = json.loads(path.read_text("utf-8"))
+            first = rig["clips"][0]
+            first["loop"] = True
+            path.write_text(json.dumps(rig))
+            self.assertEqual(animate.build(path), original)
+            first["loop"] = False
+            path.write_text(json.dumps(rig))
+            actions = parse_glb(animate.build(path))["animations"]
+            self.assertEqual(actions[0]["extras"], {"loop": False})
+            self.assertTrue(all("extras" not in action for action in actions[1:]))
+            first["loop"] = "false"
+            path.write_text(json.dumps(rig))
+            with self.assertRaisesRegex(ValueError, "boolean"):
+                animate.build(path)
 
     def test_rigs(self):
         for key in [

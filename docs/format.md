@@ -112,7 +112,7 @@ With no destination, the tool prints the most common colors and their frequencie
 
 ![A peacock spreads its fan beside an elephant and a red panda](img/animals.jpg)
 
-Use the [animated GLBs](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-motion.zip) for ordinary runtime playback. Each clip has a name. Select one, play it on a loop and advance with elapsed seconds. For ground movement translate a parent in your game. The delivered static VOX is a single pose. The joint files let you swap parts without depending on how an editor interprets scene animation.
+Use the [animated GLBs](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-motion.zip) for ordinary runtime playback. Each clip has a name. Select one and advance with elapsed seconds. Most movements repeat. For a single action such as a fall, hold its last pose until you switch clips. For ground movement translate a parent in your game. The delivered static VOX is a single pose. The joint files let you swap parts without depending on how an editor interprets scene animation.
 
 [`rig.json` for Moru](../rigs/footfall/heroes-moru/rig.json) is a small example. For an animal with a long chain of moving parts, see the [Spinosaurus](../rigs/menagerie/menagerie-spinosaurus/rig.json). Version 1 describes rigid nodes.
 
@@ -122,6 +122,7 @@ A rotating wheel can complete a full turn and land on the *negative* of its star
 - `pivotXYZ` is the rotation center in the local **voxel grid**, measured from the minimum corner. The exporter subtracts it before the meter conversion. A half cell is valid.
 - `translation` gives the pivot's position in its parent frame, in **glTF meters**. A root uses world space. Geometry, children and any attached models turn together.
 - Each item of `clips` has a `name` and `tracks`. A track addresses a `node` index and a `path` of `translation`, `rotation` or `scale`. A node and path occur at most once per clip.
+- The optional boolean `loop` defaults to `true`. Use `"loop": false` for a single action. The GLB exporter stores this hint in `animations[i].extras.loop`. glTF players choose their own playback behavior. In Three.js, read the flag from `gltf.parser.json.animations[i]`, call `action.setLoop(THREE.LoopOnce, 1)` and set `action.clampWhenFinished = true`. Call `action.reset().play()` to replay it.
 - `keys` contain strictly increasing seconds followed by three components for position or scale, or a quaternion in `x, y, z, w` order for rotation. Values are local transforms. A translation track replaces that node's local translation during playback. Use matching endpoints to loop. The exporter normalizes quaternions and emits glTF `LINEAR` interpolation.
 
 ```sh

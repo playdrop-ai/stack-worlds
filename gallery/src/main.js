@@ -416,8 +416,9 @@ async function select(row, skin, clip) {
     if (!stage) {
       stage = new Stage(el('view'))
       stage.onSpinStop = () => turn(false)
+      stage.onPlaybackEnd = () => swapIcon(el('playback'), 'play', 'Replay animation')
     }
-    stage.setPlay(playing)
+    play(playing)
     await stage.open(data, row, clipName)
     if (id !== serial) return
     stageMessage()
@@ -551,7 +552,7 @@ function events() {
     turn(false)
     stage?.fit()
   }
-  el('playback').onclick = () => play(!playing)
+  el('playback').onclick = () => play(stage?.motion?.ended || !playing)
   el('clip').onchange = (e) => {
     clipName = e.target.value
     stage?.setClip(clipName)

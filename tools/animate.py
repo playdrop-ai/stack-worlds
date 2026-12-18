@@ -1,4 +1,4 @@
-"""Bake hinged voxel pieces and looping transform tracks to animated glTF 2.0."""
+"""Bake hinged voxel pieces and transform tracks to animated glTF 2.0."""
 
 import argparse
 import json
@@ -42,6 +42,8 @@ def assemble(path):
     inputs = {}
     animations = scene.doc["animations"] = []
     for clip in data["clips"]:
+        if not isinstance(clip.get("loop", True), bool):
+            raise ValueError("The loop flag must be a boolean")
         samplers, channels = [], []
         seen = set()
         for track in clip["tracks"]:
@@ -81,9 +83,11 @@ def assemble(path):
             )
         if not channels:
             raise ValueError("Empty clip")
-        animations.append(
-            {"name": clip["name"], "samplers": samplers, "channels": channels}
-        )
+        animation = {"name": clip["name"], "samplers": samplers, "channels": channels}
+        # glTF leaves repeat behavior up to the player. Keep looping files byte-stable.
+        if clip.get("loop") is False:
+            animation["extras"] = {"loop": False}
+        animations.append(animation)
     return scene
 
 

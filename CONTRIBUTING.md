@@ -47,7 +47,7 @@ Check `build/previews/garage/roadster.png` from the side and from above. Try `--
 - Pick the theme ID from [collections.json](collections.json). `--write` places the editable file and updates both catalogs. It does not upload anything. Keep valuable original drawings or recipes beside the matching example or art script.
 - Give the object enough room to read from the intended camera distance. Face new models toward −Y, ground them at Z = 0, check thin silhouettes at a small size and test the asset alongside two existing models. Preserve the proportions on every axis.
 - For a color or size variation use [customize.py](docs/format.md#variants-and-level-of-detail). Keep a skin or a distance proxy with its parent design. Count a new design only when it adds a distinct shape, role or function.
-- For animation begin with the [rig guide](docs/format.md#motion). Put the joint files beside `rig.json`, then add an entry to [rigs/index.json](rigs/index.json). Match the static model's ID and density. Check contact, occlusion and looping from several angles.
+- For animation begin with the [rig guide](docs/format.md#motion). Put the joint files beside `rig.json`, then add an entry to [rigs/index.json](rigs/index.json). Match the static model's ID and density. Check contact and occlusion from several angles. Watch the transition across a loop or mark the clip with `"loop": false` and check its final pose.
 
 ## Check the change
 
