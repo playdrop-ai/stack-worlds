@@ -16,7 +16,7 @@ def make(layouts: Path, previews: Path, archive: Path):
     files['index.json'] = layouts / 'index.json'
     grid = any(r.get('grid') for r in entries)
     edition = entries[0].get('edition', 'frontier' if grid else 'arcade')
-    assert edition in ('atlas', 'frontier', 'arcade')
+    assert edition in ('forge', 'atlas', 'frontier', 'arcade')
     assert all(entry.get('edition', 'frontier' if grid else 'arcade') == edition for entry in entries)
     count = json.loads((tools / (edition + '.json')).read_text())['designs'] if grid else 689
     assert len(stills) == sum(r['kind'] != 'icon' for r in entries)
@@ -40,7 +40,7 @@ def make(layouts: Path, previews: Path, archive: Path):
     manifest = []
     with ZipFile(archive, 'x') as z:
         def write(name, data):
-            item = ZipInfo(name, (2026, 12, 17 if edition == "atlas" else 16, 0, 0, 0))
+            item = ZipInfo(name, (2026, 12, {"forge": 18, "atlas": 17}.get(edition, 16), 0, 0, 0))
             item.create_system = 3
             item.external_attr = 0o100644 << 16
             z.writestr(item, data, compress_type=ZIP_DEFLATED, compresslevel=7)

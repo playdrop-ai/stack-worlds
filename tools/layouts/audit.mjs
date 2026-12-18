@@ -3,6 +3,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert/strict";
+import { selection } from "./membership.mjs";
 import { createRequire } from "node:module";
 import { readGLB, sha } from "./model-set.mjs";
 import { packGrid, validateGrid, extension } from "./grid.mjs";
@@ -143,6 +144,7 @@ function compare(bundle, ref, idx, nodeBase, dst, firstView) {
   for (const [j, a] of local.entries()) {
     const old = original.animations[j];
     assert.equal(old.name, a.extras.clip);
+    assert.equal(old.extras?.loop, a.extras.loop);
     assert.deepEqual(
       a.channels,
       old.channels.map((c) => ({
@@ -206,7 +208,7 @@ async function checkScene(k, file) {
     // JSON serialization canonicalizes negative zero. Binary data is compared separately.
     ref.g = JSON.parse(JSON.stringify(ref.g));
     assert.equal(rack.children[0], idx + 1);
-    const shared = k.edition === "atlas";
+    const shared = ["atlas", "forge"].includes(k.edition);
     compare(bundle, ref, idx, idx + 2, rack, shared ? views : null);
     views += ref.g.bufferViews.length;
     counts.models++;
@@ -222,13 +224,14 @@ for (const k of kits) {
 const grid = kits.some((k) => k.grid);
 if (grid) {
   const edition = kits[0].edition ?? "frontier";
-  assert(["atlas", "frontier"].includes(edition));
+  assert(["atlas", "frontier", "forge"].includes(edition));
   assert(kits.every((v) => (v.edition ?? "frontier") === edition));
   const layout = JSON.parse(
     fs.readFileSync(new URL("./" + edition + ".json", import.meta.url)),
   );
+  const { members } = selection(JSON.parse(source("collections.json")), layout, edition);
   const ids = [...designs.values()]
-    .filter((r) => Object.hasOwn(layout.families, r.set) && r.tier === "design")
+    .filter((r) => members.has(r.id) && Object.hasOwn(layout.families, r.set) && r.tier === "design")
     .map((r) => r.id);
   assert.deepEqual([...seen].sort(), ids.sort());
   assert.equal(seen.size, layout.designs);

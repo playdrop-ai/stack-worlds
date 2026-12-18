@@ -1,5 +1,11 @@
 # Stack Worlds model sets
 
+## Forge
+
+The [Forge sets](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.4.0/stack-worlds-forge-sets.zip) include a fantasy army, dragons in flight, racing cars and office furniture. Open a display in your 3D editor and take the models you need. Additions to the zoo, fleet, homes and waterfront sit alongside these new collections. The blue lotus has its own file, so you can add it to an existing temple garden.
+
+Try the separate wing and body movements of a dragon. Look up the model ID and clip name in the animation's `extras`. If `extras.loop` is `false`, play the action once and keep its final pose. The synchronized previews only use repeating movements. Older set downloads keep their original selection, even when a game contributes more designs.
+
 ## Atlas
 
 Open the [Atlas sets](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-atlas-sets.zip). Search the included index for `corsair/corsair-brig` and open its GLB in a glTF viewer. Choose **In motion** to see the assembled display. To animate a single ship, keep its hierarchy and choose the clip that ends in **Broadside**. The [rig source](../../rigs/corsair/corsair-brig/rig.json) lists its moving parts.
@@ -41,17 +47,17 @@ Use Node 24. Run these commands inside `tools/layouts` in the repository. Replac
 ```sh
 npm ci
 npm run check
-node build.mjs /path/to/all /tmp/atlas-sets atlas
-node audit.mjs /path/to/all /tmp/atlas-sets
+node build.mjs /path/to/all /tmp/forge-sets forge
+node audit.mjs /path/to/all /tmp/forge-sets
 ```
 
-For the earlier layouts, pass `frontier` or `arcade` as the final argument to `build.mjs` and choose fresh output folders. The audit validates the GLBs, compares the original rig hierarchies, looks up mesh and animation data by accessor and checks each icon by reading its pixels back. To render the models locally and play every clip, use an installed Chrome browser or install WebKit for Playwright.
+For the earlier layouts, pass `atlas`, `frontier` or `arcade` as the final argument to `build.mjs` and choose fresh output folders. The audit validates the GLBs, compares the original rig hierarchies, looks up mesh and animation data by accessor and checks each icon by reading its pixels back. To render the models locally and play every clip, use an installed Chrome browser or install WebKit for Playwright.
 
 ```sh
-node preview.mjs /tmp/atlas-sets /tmp/atlas-chrome chrome
+node preview.mjs /tmp/forge-sets /tmp/forge-chrome chrome
 npx playwright install webkit
-node preview.mjs /tmp/atlas-sets /tmp/atlas-webkit webkit
-python3 archive.py /tmp/atlas-sets /tmp/atlas-chrome /tmp/atlas-sets.zip
+node preview.mjs /tmp/forge-sets /tmp/forge-webkit webkit
+python3 archive.py /tmp/forge-sets /tmp/forge-chrome /tmp/forge-sets.zip
 ```
 
 These layouts use the [same art license and attribution](https://github.com/playdrop-ai/stack-worlds/blob/v2.2.0/ART-LICENSE.md) as the individual files. [Source and tools](https://github.com/playdrop-ai/stack-worlds/tree/v2.2.0/tools/layouts) are available under MIT.

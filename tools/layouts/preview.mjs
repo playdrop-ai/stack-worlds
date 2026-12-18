@@ -126,9 +126,14 @@ try {
         source = 0;
       const before = new Map();
       group.traverse((o) => before.set(o, o.matrixWorld.elements.slice()));
-      for (const clip of root.animations) {
+      for (const [i, clip] of root.animations.entries()) {
         if (!(clip.duration > 0)) throw Error("duration");
         const action = mixer.clipAction(clip).play();
+        const once = root.parser.json.animations[i].extras?.loop === false;
+        if (once) {
+          action.setLoop(T.LoopOnce, 1);
+          action.clampWhenFinished = true;
+        }
         let moves = false;
         for (const step of [0.29, 0.13, 0.41]) {
           mixer.update(step * clip.duration);
@@ -143,6 +148,11 @@ try {
               moves = true;
           });
           if (moves) break;
+        }
+        if (once) {
+          mixer.update(clip.duration);
+          if (action.time !== clip.duration || !action.paused)
+            throw Error("single action failed to hold " + k.key + " " + clip.name);
         }
         if (!moves) throw Error("frozen " + k.key + " " + clip.name);
         changed++;

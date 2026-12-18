@@ -1,6 +1,6 @@
 {
   "name": "stack-worlds-layouts",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "private": true,
   "license": "MIT",
   "type": "module",
@@ -8,7 +8,7 @@
     "node": ">=22.15"
   },
   "scripts": {
-    "check": "node --check build.mjs && node --check audit.mjs && node --check grid.mjs && node --check model-set.mjs && node --check preview.mjs && node --test grid.test.mjs"
+    "check": "node --check build.mjs && node --check audit.mjs && node --check grid.mjs && node --check model-set.mjs && node --check preview.mjs && node --test grid.test.mjs membership.test.mjs"
   },
   "dependencies": {
     "gltf-validator": "2.0.0-dev.3.10",

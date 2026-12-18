@@ -4,6 +4,7 @@ import { crc32 } from "node:zlib";
 import path from "node:path";
 import fs from "node:fs";
 import assert from "node:assert/strict";
+import { selection } from "./membership.mjs";
 import { assemble, sha, readGLB } from "./model-set.mjs";
 const { PNG } = createRequire(import.meta.url)("pngjs");
 const [src, dir] = process.argv.slice(2, 4).map((s) => path.resolve(s));
@@ -16,6 +17,7 @@ const releases = new Map([
   ["2.1.0", "arcade"],
   ["2.2.0", "frontier"],
   ["2.3.0", "atlas"],
+  ["2.4.0", "forge"],
 ]);
 const available = [...releases.keys()].indexOf(index.version);
 const edition = process.argv[4] || releases.get(index.version);
@@ -24,7 +26,9 @@ const grid = edition !== "arcade";
 const layout = grid
   ? JSON.parse(fs.readFileSync(new URL("./" + edition + ".json", import.meta.url)))
   : null;
-const iconTheme = edition === "atlas" ? "atlas-instruments" : edition + "-icons";
+const shared = ["atlas", "forge"].includes(edition);
+const selected = grid ? selection(index, layout, edition) : null;
+const iconTheme = selected?.iconTheme ?? "arcade-icons";
 const byId = new Map(lib.map((v) => [v.id, v]));
 const kits = [];
 const pieces = new Map();
@@ -77,7 +81,7 @@ const estimates = new WeakMap();
 const cost = (r) => {
   // Group by the representation we actually give the player. Some ships use
   // more than one sheet of full-precision vertex data before conversion.
-  if (edition !== "atlas") return r.data.length;
+  if (!shared) return r.data.length;
   if (!estimates.has(r)) {
     const sample = assemble(r.name, [r], true);
     estimates.set(r, sample.length);
@@ -128,7 +132,7 @@ function makeStage(t, kind) {
       species[id].toLowerCase() + "-" + kind + (suffix ? "-" + (j + 1) : "");
     const filename = sub + ".glb";
     assert(list.length > 1 || grid, name);
-    const file = assemble(name, list, grid, edition === "atlas");
+    const file = assemble(name, list, grid, shared);
     const clips = list.reduce((n, r) => n + r.clips, 0);
     const doc = readGLB(file).g;
     const demo = !!doc.animations?.[0].extras.preview;
@@ -233,7 +237,7 @@ function icons(t) {
     });
   }
 }
-for (const t of index.themes) {
+for (const t of selected?.shelves ?? index.themes) {
   if (Object.hasOwn(species, t.id))
     for (const kind of Object.keys(byKind)) makeStage(t, kind);
   if (t.id === iconTheme) icons(t);
@@ -241,7 +245,7 @@ for (const t of index.themes) {
 const members = lib.filter(
   (r) =>
     (grid
-      ? Object.hasOwn(layout.families, r.set)
+      ? selected.members.has(r.id) && Object.hasOwn(layout.families, r.set)
       : ["legion", "menagerie", "banners"].includes(r.set)) &&
     r.tier === "design",
 );
@@ -252,7 +256,7 @@ assert.equal(
 );
 assert.equal(pieces.size, grid ? layout.designs : 689);
 assert.equal(kits.length, new Set(kits.map((k) => k.key)).size);
-if (edition === "atlas") {
+if (shared) {
   for (const k of kits) k.edition = edition;
 }
 write("index.json", JSON.stringify(kits, null, 2) + "\n");

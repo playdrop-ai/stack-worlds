@@ -1,0 +1,61 @@
+{
+  "themes": {
+    "mournquay": "quay",
+    "pyrevow": "pyre",
+    "crestshift": "paddock",
+    "pitchfloor": "founders",
+    "puddlewild-river": "sanctuary",
+    "saltgale-captains": "captains",
+    "mercer-neighbors": "neighbors",
+    "brightport-river": "haven",
+    "temple-gardens": "lotus"
+  },
+  "families": {
+    "wardens": {
+      "key": "quay",
+      "title": "Mournquay War Council"
+    },
+    "drake": {
+      "key": "pyre",
+      "title": "Pyrevow Dragon Flight"
+    },
+    "circuit": {
+      "key": "paddock",
+      "title": "Crestshift Grand Prix"
+    },
+    "venture": {
+      "key": "founders",
+      "title": "Pitchfloor Startup Office"
+    },
+    "zoo": {
+      "key": "sanctuary",
+      "title": "River Rescue"
+    },
+    "corsair": {
+      "key": "captains",
+      "title": "Captains and Flagships"
+    },
+    "household": {
+      "key": "neighbors",
+      "title": "Neighborhood Stories"
+    },
+    "stack-city": {
+      "key": "haven",
+      "title": "Brightport Waterfront"
+    },
+    "antiquity": {
+      "key": "lotus",
+      "title": "Blue Lotus Garden"
+    }
+  },
+  "includeOnly": {
+    "temple-gardens": [
+      "antiquity/antiquity-sluice-lotus"
+    ]
+  },
+  "designs": 769,
+  "clips": 560,
+  "joints": 1567,
+  "actor": 106,
+  "icon": 252
+}

@@ -220,7 +220,7 @@ export function assemble(title, items, grid = false, share = false) {
     unit.children = part.scenes[0].nodes.map((k) => k + base.nodes);
     const local = (part.animations || []).map((a) => ({
       name: name + " · " + a.name,
-      extras: { id, clip: a.name },
+      extras: { id, clip: a.name, ...(a.extras?.loop === false ? { loop: false } : {}) },
       samplers: a.samplers.map((s) => ({
         ...s,
         input: s.input + base.accessors,
@@ -233,13 +233,16 @@ export function assemble(title, items, grid = false, share = false) {
     }));
     g.animations.push(...local);
     timelines.set(id, { source: b, start: offset - b.length });
-    if (local.length)
+    // A one-shot stays available as a separate named clip. Repeating that
+    // move in a group preview would make fallen units spring back to life.
+    const cycles = local.filter((a) => a.extras.loop !== false);
+    if (cycles.length)
       group.push(
-        local.find((a) =>
+        cycles.find((a) =>
           /^(walk|trot|move|drive|soar|glide|gallop|rush)$/i.test(
             a.extras.clip,
           ),
-        ) || local[0],
+        ) || cycles[0],
       );
   }
   if (group.length > 1) {
