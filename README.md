@@ -34,7 +34,7 @@ The moving models are alternate versions. The [1,016 variants, parts and earlier
 
 Some actions play once. When a glTF animation has `extras.loop` set to `false`, hold its last pose until the next action. [See the playback example](docs/format.md).
 
-Need the original 2D exports from PlayDrop? [Download the sprite sheets and interface art separately](https://www.playdrop.ai/asset-packs/olivier/stack-worlds-sprite-views). Earlier version links still work.
+Need the original 2D exports from PlayDrop? [Download the sprite sheets and interface art separately](https://www.playdrop.ai/asset-packs/olivier/stack-worlds-sprite-views). PlayDrop keeps the current pack and its previous version. To rebuild a game with older art, choose the matching tag in [GitHub Releases](https://github.com/playdrop-ai/stack-worlds/releases).
 
 ## Atlas in 2.3
 
