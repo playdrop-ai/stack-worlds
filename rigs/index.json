@@ -11621,5 +11621,2742 @@
     "clips": [
       "Outload"
     ]
+  },
+  {
+    "id": "wardens/wardens-ilyra",
+    "file": "rigs/wardens/wardens-ilyra/rig.json",
+    "parts": 13,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-mason",
+    "file": "rigs/wardens/wardens-mason/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-vanguard",
+    "file": "rigs/wardens/wardens-vanguard/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-longbow",
+    "file": "rigs/wardens/wardens-longbow/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-canon",
+    "file": "rigs/wardens/wardens-canon/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-sorin",
+    "file": "rigs/wardens/wardens-sorin/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-neres",
+    "file": "rigs/wardens/wardens-neres/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-digger",
+    "file": "rigs/wardens/wardens-digger/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-thrall",
+    "file": "rigs/wardens/wardens-thrall/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-wraith",
+    "file": "rigs/wardens/wardens-wraith/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-cantor",
+    "file": "rigs/wardens/wardens-cantor/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-fiend",
+    "file": "rigs/wardens/wardens-fiend/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-eska",
+    "file": "rigs/wardens/wardens-eska/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-keeper",
+    "file": "rigs/wardens/wardens-keeper/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-spear",
+    "file": "rigs/wardens/wardens-spear/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-hunter",
+    "file": "rigs/wardens/wardens-hunter/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-oracle",
+    "file": "rigs/wardens/wardens-oracle/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-marshal",
+    "file": "rigs/wardens/wardens-marshal/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-rider",
+    "file": "rigs/wardens/wardens-rider/rig.json",
+    "parts": 21,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike"
+    ]
+  },
+  {
+    "id": "wardens/wardens-stag",
+    "file": "rigs/wardens/wardens-stag/rig.json",
+    "parts": 21,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike"
+    ]
+  },
+  {
+    "id": "wardens/wardens-scorpion",
+    "file": "rigs/wardens/wardens-scorpion/rig.json",
+    "parts": 11,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike"
+    ]
+  },
+  {
+    "id": "wardens/wardens-ossuary",
+    "file": "rigs/wardens/wardens-ossuary/rig.json",
+    "parts": 17,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike"
+    ]
+  },
+  {
+    "id": "wardens/wardens-briar",
+    "file": "rigs/wardens/wardens-briar/rig.json",
+    "parts": 11,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike"
+    ]
+  },
+  {
+    "id": "wardens/wardens-wagon",
+    "file": "rigs/wardens/wardens-wagon/rig.json",
+    "parts": 10,
+    "clips": [
+      "Watch",
+      "March"
+    ]
+  },
+  {
+    "id": "wardens/wardens-tern",
+    "file": "rigs/wardens/wardens-tern/rig.json",
+    "parts": 14,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-turnkey",
+    "file": "rigs/wardens/wardens-turnkey/rig.json",
+    "parts": 17,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-assayer",
+    "file": "rigs/wardens/wardens-assayer/rig.json",
+    "parts": 15,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke",
+      "Weigh"
+    ]
+  },
+  {
+    "id": "wardens/wardens-vey",
+    "file": "rigs/wardens/wardens-vey/rig.json",
+    "parts": 15,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-caldran",
+    "file": "rigs/wardens/wardens-caldran/rig.json",
+    "parts": 15,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-belfry",
+    "file": "rigs/wardens/wardens-belfry/rig.json",
+    "parts": 14,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-gloomray",
+    "file": "rigs/wardens/wardens-gloomray/rig.json",
+    "parts": 13,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-hartwing",
+    "file": "rigs/wardens/wardens-hartwing/rig.json",
+    "parts": 19,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-tovren",
+    "file": "rigs/wardens/wardens-tovren/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-laska",
+    "file": "rigs/wardens/wardens-laska/rig.json",
+    "parts": 12,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-nessar",
+    "file": "rigs/wardens/wardens-nessar/rig.json",
+    "parts": 15,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-maira",
+    "file": "rigs/wardens/wardens-maira/rig.json",
+    "parts": 16,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-rath",
+    "file": "rigs/wardens/wardens-rath/rig.json",
+    "parts": 24,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke"
+    ]
+  },
+  {
+    "id": "wardens/wardens-tithemaw",
+    "file": "rigs/wardens/wardens-tithemaw/rig.json",
+    "parts": 29,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike",
+      "Invoke",
+      "Founder"
+    ]
+  },
+  {
+    "id": "wardens/wardens-admiral",
+    "file": "rigs/wardens/wardens-admiral/rig.json",
+    "parts": 19,
+    "clips": [
+      "Watch",
+      "March",
+      "Strike"
+    ]
+  },
+  {
+    "id": "drake/drake-suncrown",
+    "file": "rigs/drake/drake-suncrown/rig.json",
+    "parts": 23,
+    "clips": [
+      "Flight",
+      "Dive",
+      "Inferno",
+      "Rest",
+      "First call",
+      "Glide",
+      "Fire dive"
+    ]
+  },
+  {
+    "id": "drake/drake-tidefang",
+    "file": "rigs/drake/drake-tidefang/rig.json",
+    "parts": 25,
+    "clips": [
+      "Flight",
+      "Dive",
+      "Inferno",
+      "Rest",
+      "First call",
+      "Glide",
+      "Fire dive"
+    ]
+  },
+  {
+    "id": "drake/drake-giltwing",
+    "file": "rigs/drake/drake-giltwing/rig.json",
+    "parts": 25,
+    "clips": [
+      "Flight",
+      "Dive",
+      "Inferno",
+      "Rest",
+      "First call",
+      "Glide",
+      "Fire dive"
+    ]
+  },
+  {
+    "id": "drake/drake-thornmaw",
+    "file": "rigs/drake/drake-thornmaw/rig.json",
+    "parts": 23,
+    "clips": [
+      "Flight",
+      "Dive",
+      "Inferno",
+      "Rest",
+      "First call",
+      "Glide",
+      "Fire dive"
+    ]
+  },
+  {
+    "id": "drake/drake-moonveil",
+    "file": "rigs/drake/drake-moonveil/rig.json",
+    "parts": 27,
+    "clips": [
+      "Flight",
+      "Dive",
+      "Inferno",
+      "Rest",
+      "First call",
+      "Glide",
+      "Fire dive"
+    ]
+  },
+  {
+    "id": "drake/drake-anvilhorn",
+    "file": "rigs/drake/drake-anvilhorn/rig.json",
+    "parts": 23,
+    "clips": [
+      "Flight",
+      "Dive",
+      "Inferno",
+      "Rest",
+      "First call",
+      "Glide",
+      "Fire dive"
+    ]
+  },
+  {
+    "id": "drake/drake-twinfin",
+    "file": "rigs/drake/drake-twinfin/rig.json",
+    "parts": 27,
+    "clips": [
+      "Flight",
+      "Dive",
+      "Inferno",
+      "Rest",
+      "First call",
+      "Glide",
+      "Fire dive"
+    ]
+  },
+  {
+    "id": "drake/drake-skylance",
+    "file": "rigs/drake/drake-skylance/rig.json",
+    "parts": 25,
+    "clips": [
+      "Flight",
+      "Dive",
+      "Inferno",
+      "Rest",
+      "First call",
+      "Glide",
+      "Fire dive"
+    ]
+  },
+  {
+    "id": "drake/drake-nightglass",
+    "file": "rigs/drake/drake-nightglass/rig.json",
+    "parts": 23,
+    "clips": [
+      "Flight",
+      "Dive",
+      "Inferno",
+      "Rest",
+      "First call",
+      "Glide",
+      "Fire dive"
+    ]
+  },
+  {
+    "id": "drake/drake-cliff-tern",
+    "file": "rigs/drake/drake-cliff-tern/rig.json",
+    "parts": 7,
+    "clips": [
+      "Watch",
+      "Takeoff",
+      "Wingbeat",
+      "Soar"
+    ]
+  },
+  {
+    "id": "drake/drake-galley",
+    "file": "rigs/drake/drake-galley/rig.json",
+    "parts": 10,
+    "clips": [
+      "Patrol",
+      "Bank",
+      "Chime",
+      "Plummet"
+    ]
+  },
+  {
+    "id": "drake/drake-warden",
+    "file": "rigs/drake/drake-warden/rig.json",
+    "parts": 17,
+    "clips": [
+      "Soar",
+      "Stoop",
+      "Strike",
+      "Fall"
+    ]
+  },
+  {
+    "id": "drake/drake-citadel",
+    "file": "rigs/drake/drake-citadel/rig.json",
+    "parts": 17,
+    "clips": [
+      "Procession",
+      "Peal",
+      "Awaken",
+      "Dethroned"
+    ]
+  },
+  {
+    "id": "drake/drake-brasshoof",
+    "file": "rigs/drake/drake-brasshoof/rig.json",
+    "parts": 31,
+    "clips": [
+      "March",
+      "Stampede",
+      "Bellow",
+      "Winded",
+      "Overthrow"
+    ]
+  },
+  {
+    "id": "drake/drake-regent",
+    "file": "rigs/drake/drake-regent/rig.json",
+    "parts": 20,
+    "clips": [
+      "Vigil",
+      "Awakening",
+      "West toll",
+      "East toll",
+      "Recoil",
+      "Downfall"
+    ]
+  },
+  {
+    "id": "drake/drake-oracle",
+    "file": "rigs/drake/drake-oracle/rig.json",
+    "parts": 8,
+    "clips": [
+      "Scan",
+      "Blink",
+      "Charge",
+      "Release"
+    ]
+  },
+  {
+    "id": "drake/drake-noria",
+    "file": "rigs/drake/drake-noria/rig.json",
+    "parts": 14,
+    "clips": [
+      "Drawing water"
+    ]
+  },
+  {
+    "id": "drake/drake-rain-cart",
+    "file": "rigs/drake/drake-rain-cart/rig.json",
+    "parts": 9,
+    "clips": [
+      "Roll",
+      "Spray",
+      "Burst"
+    ]
+  },
+  {
+    "id": "drake/drake-rain-bearer",
+    "file": "rigs/drake/drake-rain-bearer/rig.json",
+    "parts": 6,
+    "clips": [
+      "March",
+      "Brace",
+      "Scatter"
+    ]
+  },
+  {
+    "id": "circuit/circuit-sora",
+    "file": "rigs/circuit/circuit-sora/rig.json",
+    "parts": 6,
+    "clips": [
+      "Launch",
+      "Hairpin",
+      "Brake"
+    ]
+  },
+  {
+    "id": "circuit/circuit-finch",
+    "file": "rigs/circuit/circuit-finch/rig.json",
+    "parts": 6,
+    "clips": [
+      "Launch",
+      "Hairpin",
+      "Brake"
+    ]
+  },
+  {
+    "id": "circuit/circuit-morven",
+    "file": "rigs/circuit/circuit-morven/rig.json",
+    "parts": 5,
+    "clips": [
+      "Launch",
+      "Hairpin",
+      "Brake"
+    ]
+  },
+  {
+    "id": "circuit/circuit-asen",
+    "file": "rigs/circuit/circuit-asen/rig.json",
+    "parts": 5,
+    "clips": [
+      "Launch",
+      "Hairpin",
+      "Brake"
+    ]
+  },
+  {
+    "id": "circuit/circuit-flint",
+    "file": "rigs/circuit/circuit-flint/rig.json",
+    "parts": 6,
+    "clips": [
+      "Launch",
+      "Hairpin",
+      "Brake"
+    ]
+  },
+  {
+    "id": "circuit/circuit-verna",
+    "file": "rigs/circuit/circuit-verna/rig.json",
+    "parts": 6,
+    "clips": [
+      "Launch",
+      "Hairpin",
+      "Brake"
+    ]
+  },
+  {
+    "id": "circuit/circuit-daska",
+    "file": "rigs/circuit/circuit-daska/rig.json",
+    "parts": 6,
+    "clips": [
+      "Launch",
+      "Hairpin",
+      "Brake"
+    ]
+  },
+  {
+    "id": "circuit/circuit-solan",
+    "file": "rigs/circuit/circuit-solan/rig.json",
+    "parts": 6,
+    "clips": [
+      "Launch",
+      "Hairpin",
+      "Brake"
+    ]
+  },
+  {
+    "id": "circuit/circuit-livra",
+    "file": "rigs/circuit/circuit-livra/rig.json",
+    "parts": 6,
+    "clips": [
+      "Launch",
+      "Hairpin",
+      "Brake"
+    ]
+  },
+  {
+    "id": "circuit/circuit-venn",
+    "file": "rigs/circuit/circuit-venn/rig.json",
+    "parts": 6,
+    "clips": [
+      "Launch",
+      "Hairpin",
+      "Brake"
+    ]
+  },
+  {
+    "id": "circuit/circuit-hoku",
+    "file": "rigs/circuit/circuit-hoku/rig.json",
+    "parts": 6,
+    "clips": [
+      "Launch",
+      "Hairpin",
+      "Brake"
+    ]
+  },
+  {
+    "id": "circuit/circuit-orza",
+    "file": "rigs/circuit/circuit-orza/rig.json",
+    "parts": 6,
+    "clips": [
+      "Launch",
+      "Hairpin",
+      "Brake"
+    ]
+  },
+  {
+    "id": "circuit/circuit-auvro",
+    "file": "rigs/circuit/circuit-auvro/rig.json",
+    "parts": 8,
+    "clips": [
+      "Launch",
+      "Hairpin",
+      "Brake"
+    ]
+  },
+  {
+    "id": "circuit/circuit-virra",
+    "file": "rigs/circuit/circuit-virra/rig.json",
+    "parts": 7,
+    "clips": [
+      "Launch",
+      "Hairpin",
+      "Brake"
+    ]
+  },
+  {
+    "id": "circuit/circuit-teral",
+    "file": "rigs/circuit/circuit-teral/rig.json",
+    "parts": 7,
+    "clips": [
+      "Launch",
+      "Hairpin",
+      "Brake"
+    ]
+  },
+  {
+    "id": "circuit/circuit-driver-maas",
+    "file": "rigs/circuit/circuit-driver-maas/rig.json",
+    "parts": 9,
+    "clips": [
+      "Lift",
+      "Cheer",
+      "Applaud",
+      "Inspect"
+    ]
+  },
+  {
+    "id": "circuit/circuit-driver-kado",
+    "file": "rigs/circuit/circuit-driver-kado/rig.json",
+    "parts": 9,
+    "clips": [
+      "Lift",
+      "Cheer",
+      "Applaud",
+      "Inspect"
+    ]
+  },
+  {
+    "id": "circuit/circuit-driver-vale",
+    "file": "rigs/circuit/circuit-driver-vale/rig.json",
+    "parts": 10,
+    "clips": [
+      "Lift",
+      "Cheer",
+      "Applaud",
+      "Inspect"
+    ]
+  },
+  {
+    "id": "circuit/circuit-driver-olfen",
+    "file": "rigs/circuit/circuit-driver-olfen/rig.json",
+    "parts": 9,
+    "clips": [
+      "Lift",
+      "Cheer",
+      "Applaud",
+      "Inspect"
+    ]
+  },
+  {
+    "id": "circuit/circuit-driver-serrin",
+    "file": "rigs/circuit/circuit-driver-serrin/rig.json",
+    "parts": 9,
+    "clips": [
+      "Lift",
+      "Cheer",
+      "Applaud",
+      "Inspect"
+    ]
+  },
+  {
+    "id": "circuit/circuit-driver-iri",
+    "file": "rigs/circuit/circuit-driver-iri/rig.json",
+    "parts": 9,
+    "clips": [
+      "Lift",
+      "Cheer",
+      "Applaud",
+      "Inspect"
+    ]
+  },
+  {
+    "id": "circuit/circuit-driver-orin",
+    "file": "rigs/circuit/circuit-driver-orin/rig.json",
+    "parts": 9,
+    "clips": [
+      "Lift",
+      "Cheer",
+      "Applaud",
+      "Inspect"
+    ]
+  },
+  {
+    "id": "circuit/circuit-driver-lin",
+    "file": "rigs/circuit/circuit-driver-lin/rig.json",
+    "parts": 9,
+    "clips": [
+      "Lift",
+      "Cheer",
+      "Applaud",
+      "Inspect"
+    ]
+  },
+  {
+    "id": "circuit/circuit-driver-roa",
+    "file": "rigs/circuit/circuit-driver-roa/rig.json",
+    "parts": 9,
+    "clips": [
+      "Lift",
+      "Cheer",
+      "Applaud",
+      "Inspect"
+    ]
+  },
+  {
+    "id": "circuit/circuit-driver-kellan",
+    "file": "rigs/circuit/circuit-driver-kellan/rig.json",
+    "parts": 9,
+    "clips": [
+      "Lift",
+      "Cheer",
+      "Applaud",
+      "Inspect"
+    ]
+  },
+  {
+    "id": "circuit/circuit-driver-sol",
+    "file": "rigs/circuit/circuit-driver-sol/rig.json",
+    "parts": 10,
+    "clips": [
+      "Lift",
+      "Cheer",
+      "Applaud",
+      "Inspect"
+    ]
+  },
+  {
+    "id": "circuit/circuit-driver-ace",
+    "file": "rigs/circuit/circuit-driver-ace/rig.json",
+    "parts": 9,
+    "clips": [
+      "Lift",
+      "Cheer",
+      "Applaud",
+      "Inspect"
+    ]
+  },
+  {
+    "id": "circuit/circuit-pit-fitter",
+    "file": "rigs/circuit/circuit-pit-fitter/rig.json",
+    "parts": 7,
+    "clips": [
+      "Service"
+    ]
+  },
+  {
+    "id": "circuit/circuit-caldra-beacon",
+    "file": "rigs/circuit/circuit-caldra-beacon/rig.json",
+    "parts": 2,
+    "clips": [
+      "Sweep"
+    ]
+  },
+  {
+    "id": "circuit/circuit-morning-sloop",
+    "file": "rigs/circuit/circuit-morning-sloop/rig.json",
+    "parts": 4,
+    "clips": [
+      "CloseHauled"
+    ]
+  },
+  {
+    "id": "circuit/circuit-caldra-torre",
+    "file": "rigs/circuit/circuit-caldra-torre/rig.json",
+    "parts": 3,
+    "clips": [
+      "Ring"
+    ]
+  },
+  {
+    "id": "circuit/circuit-ibara-express",
+    "file": "rigs/circuit/circuit-ibara-express/rig.json",
+    "parts": 5,
+    "clips": [
+      "Coast"
+    ]
+  },
+  {
+    "id": "circuit/circuit-tamar-balloon",
+    "file": "rigs/circuit/circuit-tamar-balloon/rig.json",
+    "parts": 2,
+    "clips": [
+      "Wind"
+    ]
+  },
+  {
+    "id": "circuit/circuit-lucent-wheel",
+    "file": "rigs/circuit/circuit-lucent-wheel/rig.json",
+    "parts": 18,
+    "clips": [
+      "OneRevolution"
+    ]
+  },
+  {
+    "id": "circuit/circuit-sorrel-cabin",
+    "file": "rigs/circuit/circuit-sorrel-cabin/rig.json",
+    "parts": 4,
+    "clips": [
+      "Ride"
+    ]
+  },
+  {
+    "id": "circuit/circuit-bracken-mill",
+    "file": "rigs/circuit/circuit-bracken-mill/rig.json",
+    "parts": 2,
+    "clips": [
+      "Turn"
+    ]
+  },
+  {
+    "id": "circuit/circuit-bracken-clock",
+    "file": "rigs/circuit/circuit-bracken-clock/rig.json",
+    "parts": 5,
+    "clips": [
+      "Minute"
+    ]
+  },
+  {
+    "id": "circuit/circuit-palis-crane",
+    "file": "rigs/circuit/circuit-palis-crane/rig.json",
+    "parts": 3,
+    "clips": [
+      "LiftAndReturn"
+    ]
+  },
+  {
+    "id": "circuit/circuit-palis-radar",
+    "file": "rigs/circuit/circuit-palis-radar/rig.json",
+    "parts": 2,
+    "clips": [
+      "Sweep"
+    ]
+  },
+  {
+    "id": "circuit/circuit-palis-pilot",
+    "file": "rigs/circuit/circuit-palis-pilot/rig.json",
+    "parts": 4,
+    "clips": [
+      "Patrol"
+    ]
+  },
+  {
+    "id": "circuit/circuit-cima-turbine",
+    "file": "rigs/circuit/circuit-cima-turbine/rig.json",
+    "parts": 3,
+    "clips": [
+      "TradeWind"
+    ]
+  },
+  {
+    "id": "circuit/circuit-cima-array",
+    "file": "rigs/circuit/circuit-cima-array/rig.json",
+    "parts": 3,
+    "clips": [
+      "Survey"
+    ]
+  },
+  {
+    "id": "circuit/circuit-cima-dome",
+    "file": "rigs/circuit/circuit-cima-dome/rig.json",
+    "parts": 2,
+    "clips": [
+      "Track"
+    ]
+  },
+  {
+    "id": "circuit/circuit-starter",
+    "file": "rigs/circuit/circuit-starter/rig.json",
+    "parts": 15,
+    "clips": [
+      "Signal"
+    ]
+  },
+  {
+    "id": "circuit/circuit-caldra-stand",
+    "file": "rigs/circuit/circuit-caldra-stand/rig.json",
+    "parts": 10,
+    "clips": [
+      "ScarfWave"
+    ]
+  },
+  {
+    "id": "circuit/circuit-limelight",
+    "file": "rigs/circuit/circuit-limelight/rig.json",
+    "parts": 3,
+    "clips": [
+      "Sweep"
+    ]
+  },
+  {
+    "id": "circuit/circuit-cab-road",
+    "file": "rigs/circuit/circuit-cab-road/rig.json",
+    "parts": 9,
+    "clips": [
+      "Switchback"
+    ]
+  },
+  {
+    "id": "circuit/circuit-cab-team",
+    "file": "rigs/circuit/circuit-cab-team/rig.json",
+    "parts": 9,
+    "clips": [
+      "Switchback"
+    ]
+  },
+  {
+    "id": "circuit/circuit-cab-works",
+    "file": "rigs/circuit/circuit-cab-works/rig.json",
+    "parts": 8,
+    "clips": [
+      "Switchback"
+    ]
+  },
+  {
+    "id": "circuit/circuit-cab-club",
+    "file": "rigs/circuit/circuit-cab-club/rig.json",
+    "parts": 8,
+    "clips": [
+      "Switchback"
+    ]
+  },
+  {
+    "id": "circuit/circuit-orsena-tower",
+    "file": "rigs/circuit/circuit-orsena-tower/rig.json",
+    "parts": 3,
+    "clips": [
+      "Lift"
+    ]
+  },
+  {
+    "id": "circuit/circuit-orsena-relay",
+    "file": "rigs/circuit/circuit-orsena-relay/rig.json",
+    "parts": 5,
+    "clips": [
+      "Circling"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-abe",
+    "file": "rigs/venture/venture-founder-abe/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-amal",
+    "file": "rigs/venture/venture-founder-amal/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-anu",
+    "file": "rigs/venture/venture-founder-anu/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-dev",
+    "file": "rigs/venture/venture-founder-dev/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-fern",
+    "file": "rigs/venture/venture-founder-fern/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-imani",
+    "file": "rigs/venture/venture-founder-imani/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-jo",
+    "file": "rigs/venture/venture-founder-jo/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-kai",
+    "file": "rigs/venture/venture-founder-kai/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-kit",
+    "file": "rigs/venture/venture-founder-kit/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-lina",
+    "file": "rigs/venture/venture-founder-lina/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-luz",
+    "file": "rigs/venture/venture-founder-luz/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-min",
+    "file": "rigs/venture/venture-founder-min/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-mira",
+    "file": "rigs/venture/venture-founder-mira/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-nell",
+    "file": "rigs/venture/venture-founder-nell/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-nico",
+    "file": "rigs/venture/venture-founder-nico/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-oleg",
+    "file": "rigs/venture/venture-founder-oleg/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-paz",
+    "file": "rigs/venture/venture-founder-paz/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-rae",
+    "file": "rigs/venture/venture-founder-rae/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-sid",
+    "file": "rigs/venture/venture-founder-sid/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-sora",
+    "file": "rigs/venture/venture-founder-sora/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-timo",
+    "file": "rigs/venture/venture-founder-timo/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-zen",
+    "file": "rigs/venture/venture-founder-zen/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "venture/venture-founder-zoe",
+    "file": "rigs/venture/venture-founder-zoe/rig.json",
+    "parts": 13,
+    "clips": [
+      "Stand",
+      "Walk",
+      "Type",
+      "Pitch",
+      "Cheer",
+      "Slump",
+      "Call",
+      "Wave",
+      "Sketch",
+      "Review",
+      "Stretch",
+      "Explain",
+      "Sendoff",
+      "Strike",
+      "Hoist"
+    ]
+  },
+  {
+    "id": "zoo/zoo-river-kite",
+    "file": "rigs/zoo/zoo-river-kite/rig.json",
+    "parts": 7,
+    "clips": [
+      "Breeze"
+    ]
+  },
+  {
+    "id": "zoo/zoo-sunbird",
+    "file": "rigs/zoo/zoo-sunbird/rig.json",
+    "parts": 14,
+    "clips": [
+      "Drive",
+      "Welcome"
+    ]
+  },
+  {
+    "id": "zoo/zoo-shelduck",
+    "file": "rigs/zoo/zoo-shelduck/rig.json",
+    "parts": 6,
+    "clips": [
+      "At anchor",
+      "Dart"
+    ]
+  },
+  {
+    "id": "zoo/zoo-osprey-davit",
+    "file": "rigs/zoo/zoo-osprey-davit/rig.json",
+    "parts": 7,
+    "clips": [
+      "Transfer"
+    ]
+  },
+  {
+    "id": "zoo/zoo-maru",
+    "file": "rigs/zoo/zoo-maru/rig.json",
+    "parts": 15,
+    "clips": [
+      "Roll",
+      "Sketch",
+      "Wave"
+    ]
+  },
+  {
+    "id": "zoo/zoo-ivo",
+    "file": "rigs/zoo/zoo-ivo/rig.json",
+    "parts": 15,
+    "clips": [
+      "Walk",
+      "Photograph",
+      "Wave"
+    ]
+  },
+  {
+    "id": "zoo/zoo-sol",
+    "file": "rigs/zoo/zoo-sol/rig.json",
+    "parts": 20,
+    "clips": [
+      "Walk",
+      "Signal",
+      "Wave"
+    ]
+  },
+  {
+    "id": "zoo/zoo-gate-clock",
+    "file": "rigs/zoo/zoo-gate-clock/rig.json",
+    "parts": 6,
+    "clips": [
+      "Carousel"
+    ]
+  },
+  {
+    "id": "zoo/zoo-tali",
+    "file": "rigs/zoo/zoo-tali/rig.json",
+    "parts": 14,
+    "clips": [
+      "Walk",
+      "Wave",
+      "Talk",
+      "Drive"
+    ]
+  },
+  {
+    "id": "zoo/zoo-jun",
+    "file": "rigs/zoo/zoo-jun/rig.json",
+    "parts": 14,
+    "clips": [
+      "Walk",
+      "Wave",
+      "Drink",
+      "Talk",
+      "Point"
+    ]
+  },
+  {
+    "id": "zoo/zoo-bee",
+    "file": "rigs/zoo/zoo-bee/rig.json",
+    "parts": 16,
+    "clips": [
+      "Walk",
+      "Wave",
+      "Drink",
+      "Talk",
+      "Spot"
+    ]
+  },
+  {
+    "id": "corsair/corsair-salamander",
+    "file": "rigs/corsair/corsair-salamander/rig.json",
+    "parts": 17,
+    "clips": [
+      "Under way",
+      "Broadside",
+      "Reef sails",
+      "Foundering"
+    ]
+  },
+  {
+    "id": "corsair/corsair-auk",
+    "file": "rigs/corsair/corsair-auk/rig.json",
+    "parts": 11,
+    "clips": [
+      "Under way",
+      "Broadside",
+      "Reef sails",
+      "Foundering"
+    ]
+  },
+  {
+    "id": "corsair/corsair-heron",
+    "file": "rigs/corsair/corsair-heron/rig.json",
+    "parts": 23,
+    "clips": [
+      "Under way",
+      "Broadside",
+      "Reef sails",
+      "Foundering"
+    ]
+  },
+  {
+    "id": "corsair/corsair-fulmar",
+    "file": "rigs/corsair/corsair-fulmar/rig.json",
+    "parts": 25,
+    "clips": [
+      "Under way",
+      "Broadside",
+      "Reef sails",
+      "Foundering"
+    ]
+  },
+  {
+    "id": "corsair/corsair-lantern",
+    "file": "rigs/corsair/corsair-lantern/rig.json",
+    "parts": 41,
+    "clips": [
+      "Under way",
+      "Broadside",
+      "Reef sails",
+      "Foundering"
+    ]
+  },
+  {
+    "id": "corsair/corsair-regent",
+    "file": "rigs/corsair/corsair-regent/rig.json",
+    "parts": 42,
+    "clips": [
+      "Under way",
+      "Broadside",
+      "Reef sails",
+      "Foundering"
+    ]
+  },
+  {
+    "id": "corsair/corsair-windrose",
+    "file": "rigs/corsair/corsair-windrose/rig.json",
+    "parts": 33,
+    "clips": [
+      "Under way",
+      "Broadside",
+      "Reef sails",
+      "Counter-rotate",
+      "Foundering"
+    ]
+  },
+  {
+    "id": "corsair/corsair-redclaw",
+    "file": "rigs/corsair/corsair-redclaw/rig.json",
+    "parts": 22,
+    "clips": [
+      "Under way",
+      "Broadside",
+      "Reef sails",
+      "Heave alongside",
+      "Foundering"
+    ]
+  },
+  {
+    "id": "corsair/corsair-knell",
+    "file": "rigs/corsair/corsair-knell/rig.json",
+    "parts": 29,
+    "clips": [
+      "Under way",
+      "Broadside",
+      "Reef sails",
+      "Ring for the dead",
+      "Foundering"
+    ]
+  },
+  {
+    "id": "corsair/corsair-shellguard",
+    "file": "rigs/corsair/corsair-shellguard/rig.json",
+    "parts": 9,
+    "clips": [
+      "At the wheel",
+      "Lookout",
+      "Parry",
+      "Counter"
+    ]
+  },
+  {
+    "id": "corsair/corsair-bluejack",
+    "file": "rigs/corsair/corsair-bluejack/rig.json",
+    "parts": 11,
+    "clips": [
+      "At the wheel",
+      "Lookout",
+      "Parry",
+      "Counter"
+    ]
+  },
+  {
+    "id": "corsair/corsair-hush",
+    "file": "rigs/corsair/corsair-hush/rig.json",
+    "parts": 9,
+    "clips": [
+      "At the wheel",
+      "Lookout",
+      "Parry",
+      "Counter"
+    ]
+  },
+  {
+    "id": "corsair/corsair-rozen",
+    "file": "rigs/corsair/corsair-rozen/rig.json",
+    "parts": 10,
+    "clips": [
+      "At the wheel",
+      "Lookout",
+      "Parry",
+      "Counter"
+    ]
+  },
+  {
+    "id": "corsair/corsair-tarn",
+    "file": "rigs/corsair/corsair-tarn/rig.json",
+    "parts": 12,
+    "clips": [
+      "At the wheel",
+      "Lookout",
+      "Parry",
+      "Counter"
+    ]
+  },
+  {
+    "id": "corsair/corsair-moss",
+    "file": "rigs/corsair/corsair-moss/rig.json",
+    "parts": 12,
+    "clips": [
+      "At the wheel",
+      "Lookout",
+      "Parry",
+      "Counter"
+    ]
+  },
+  {
+    "id": "corsair/corsair-sable",
+    "file": "rigs/corsair/corsair-sable/rig.json",
+    "parts": 11,
+    "clips": [
+      "At the wheel",
+      "Lookout",
+      "Parry",
+      "Counter"
+    ]
+  },
+  {
+    "id": "corsair/corsair-toll",
+    "file": "rigs/corsair/corsair-toll/rig.json",
+    "parts": 13,
+    "clips": [
+      "At the wheel",
+      "Lookout",
+      "Parry",
+      "Counter"
+    ]
+  },
+  {
+    "id": "corsair/corsair-karst",
+    "file": "rigs/corsair/corsair-karst/rig.json",
+    "parts": 10,
+    "clips": [
+      "At the wheel",
+      "Lookout",
+      "Parry",
+      "Counter"
+    ]
+  },
+  {
+    "id": "corsair/corsair-ari",
+    "file": "rigs/corsair/corsair-ari/rig.json",
+    "parts": 7,
+    "clips": [
+      "Sweep the horizon"
+    ]
+  },
+  {
+    "id": "corsair/corsair-pike",
+    "file": "rigs/corsair/corsair-pike/rig.json",
+    "parts": 5,
+    "clips": [
+      "Make repairs"
+    ]
+  },
+  {
+    "id": "corsair/corsair-zuri",
+    "file": "rigs/corsair/corsair-zuri/rig.json",
+    "parts": 6,
+    "clips": [
+      "Beat to quarters",
+      "Answer the bell"
+    ]
+  },
+  {
+    "id": "corsair/corsair-jo",
+    "file": "rigs/corsair/corsair-jo/rig.json",
+    "parts": 5,
+    "clips": [
+      "Answer the tabor"
+    ]
+  },
+  {
+    "id": "corsair/corsair-watch-rail",
+    "file": "rigs/corsair/corsair-watch-rail/rig.json",
+    "parts": 3,
+    "clips": [
+      "Change watch"
+    ]
+  },
+  {
+    "id": "corsair/corsair-homeward",
+    "file": "rigs/corsair/corsair-homeward/rig.json",
+    "parts": 11,
+    "clips": [
+      "Pull for shore"
+    ]
+  },
+  {
+    "id": "corsair/corsair-hand-lantern",
+    "file": "rigs/corsair/corsair-hand-lantern/rig.json",
+    "parts": 2,
+    "clips": [
+      "Sway with the waves"
+    ]
+  },
+  {
+    "id": "corsair/corsair-sunfish",
+    "file": "rigs/corsair/corsair-sunfish/rig.json",
+    "parts": 4,
+    "clips": [
+      "Breeze"
+    ]
+  },
+  {
+    "id": "corsair/corsair-bonnet",
+    "file": "rigs/corsair/corsair-bonnet/rig.json",
+    "parts": 3,
+    "clips": [
+      "Reef sails"
+    ]
+  },
+  {
+    "id": "corsair/corsair-ash-0",
+    "file": "rigs/corsair/corsair-ash-0/rig.json",
+    "parts": 2,
+    "clips": [
+      "Foundry flag"
+    ]
+  },
+  {
+    "id": "corsair/corsair-ash-1",
+    "file": "rigs/corsair/corsair-ash-1/rig.json",
+    "parts": 2,
+    "clips": [
+      "Casting cycle"
+    ]
+  },
+  {
+    "id": "corsair/corsair-ash-2",
+    "file": "rigs/corsair/corsair-ash-2/rig.json",
+    "parts": 2,
+    "clips": [
+      "Furnace pennant"
+    ]
+  },
+  {
+    "id": "corsair/corsair-ash-3",
+    "file": "rigs/corsair/corsair-ash-3/rig.json",
+    "parts": 2,
+    "clips": [
+      "Eruption"
+    ]
+  },
+  {
+    "id": "corsair/corsair-ash-4",
+    "file": "rigs/corsair/corsair-ash-4/rig.json",
+    "parts": 2,
+    "clips": [
+      "Toll banner"
+    ]
+  },
+  {
+    "id": "corsair/corsair-rime-0",
+    "file": "rigs/corsair/corsair-rime-0/rig.json",
+    "parts": 2,
+    "clips": [
+      "Pier signal"
+    ]
+  },
+  {
+    "id": "corsair/corsair-rime-2",
+    "file": "rigs/corsair/corsair-rime-2/rig.json",
+    "parts": 2,
+    "clips": [
+      "Follow the stars"
+    ]
+  },
+  {
+    "id": "corsair/corsair-rime-4",
+    "file": "rigs/corsair/corsair-rime-4/rig.json",
+    "parts": 2,
+    "clips": [
+      "Distress signal"
+    ]
+  },
+  {
+    "id": "corsair/corsair-fen-0",
+    "file": "rigs/corsair/corsair-fen-0/rig.json",
+    "parts": 2,
+    "clips": [
+      "Market signal"
+    ]
+  },
+  {
+    "id": "corsair/corsair-fen-1",
+    "file": "rigs/corsair/corsair-fen-1/rig.json",
+    "parts": 2,
+    "clips": [
+      "Swing"
+    ]
+  },
+  {
+    "id": "corsair/corsair-fen-2",
+    "file": "rigs/corsair/corsair-fen-2/rig.json",
+    "parts": 2,
+    "clips": [
+      "Show the pearl"
+    ]
+  },
+  {
+    "id": "corsair/corsair-gale-0",
+    "file": "rigs/corsair/corsair-gale-0/rig.json",
+    "parts": 2,
+    "clips": [
+      "Watch light"
+    ]
+  },
+  {
+    "id": "corsair/corsair-gale-1",
+    "file": "rigs/corsair/corsair-gale-1/rig.json",
+    "parts": 4,
+    "clips": [
+      "Sound the gongs"
+    ]
+  },
+  {
+    "id": "corsair/corsair-gale-2",
+    "file": "rigs/corsair/corsair-gale-2/rig.json",
+    "parts": 4,
+    "clips": [
+      "Catch the gale"
+    ]
+  },
+  {
+    "id": "corsair/corsair-gale-3",
+    "file": "rigs/corsair/corsair-gale-3/rig.json",
+    "parts": 2,
+    "clips": [
+      "Storm arc"
+    ]
+  },
+  {
+    "id": "corsair/corsair-gale-4",
+    "file": "rigs/corsair/corsair-gale-4/rig.json",
+    "parts": 2,
+    "clips": [
+      "Lookout basket"
+    ]
+  },
+  {
+    "id": "corsair/corsair-choir-0",
+    "file": "rigs/corsair/corsair-choir-0/rig.json",
+    "parts": 2,
+    "clips": [
+      "Peal"
+    ]
+  },
+  {
+    "id": "corsair/corsair-choir-2",
+    "file": "rigs/corsair/corsair-choir-2/rig.json",
+    "parts": 2,
+    "clips": [
+      "Song"
+    ]
+  },
+  {
+    "id": "corsair/corsair-choir-3",
+    "file": "rigs/corsair/corsair-choir-3/rig.json",
+    "parts": 2,
+    "clips": [
+      "Ghost flag"
+    ]
+  },
+  {
+    "id": "corsair/corsair-lock-0",
+    "file": "rigs/corsair/corsair-lock-0/rig.json",
+    "parts": 2,
+    "clips": [
+      "Change the guard"
+    ]
+  },
+  {
+    "id": "corsair/corsair-lock-1",
+    "file": "rigs/corsair/corsair-lock-1/rig.json",
+    "parts": 4,
+    "clips": [
+      "Open the harbour"
+    ]
+  },
+  {
+    "id": "corsair/corsair-lock-2",
+    "file": "rigs/corsair/corsair-lock-2/rig.json",
+    "parts": 4,
+    "clips": [
+      "Weigh the gold"
+    ]
+  },
+  {
+    "id": "corsair/corsair-lock-3",
+    "file": "rigs/corsair/corsair-lock-3/rig.json",
+    "parts": 2,
+    "clips": [
+      "Royal standard"
+    ]
+  },
+  {
+    "id": "corsair/corsair-lock-4",
+    "file": "rigs/corsair/corsair-lock-4/rig.json",
+    "parts": 3,
+    "clips": [
+      "Pennants"
+    ]
+  },
+  {
+    "id": "corsair/corsair-mist-0",
+    "file": "rigs/corsair/corsair-mist-0/rig.json",
+    "parts": 2,
+    "clips": [
+      "Shelter pennant"
+    ]
+  },
+  {
+    "id": "corsair/corsair-mist-1",
+    "file": "rigs/corsair/corsair-mist-1/rig.json",
+    "parts": 2,
+    "clips": [
+      "Sightstone"
+    ]
+  },
+  {
+    "id": "corsair/corsair-mist-2",
+    "file": "rigs/corsair/corsair-mist-2/rig.json",
+    "parts": 3,
+    "clips": [
+      "Hour of mourning"
+    ]
+  },
+  {
+    "id": "corsair/corsair-bronze-buoy",
+    "file": "rigs/corsair/corsair-bronze-buoy/rig.json",
+    "parts": 5,
+    "clips": [
+      "Roll in the swell"
+    ]
+  },
+  {
+    "id": "corsair/corsair-grapnel",
+    "file": "rigs/corsair/corsair-grapnel/rig.json",
+    "parts": 5,
+    "clips": [
+      "Unfold the hook"
+    ]
+  },
+  {
+    "id": "corsair/corsair-castaway",
+    "file": "rigs/corsair/corsair-castaway/rig.json",
+    "parts": 5,
+    "clips": [
+      "Hail the flagship"
+    ]
+  },
+  {
+    "id": "corsair/corsair-diving-bell",
+    "file": "rigs/corsair/corsair-diving-bell/rig.json",
+    "parts": 3,
+    "clips": [
+      "Sound the deep"
+    ]
+  },
+  {
+    "id": "corsair/corsair-flame",
+    "file": "rigs/corsair/corsair-flame/rig.json",
+    "parts": 4,
+    "clips": [
+      "Beacon alight"
+    ]
+  },
+  {
+    "id": "corsair/corsair-race-pin",
+    "file": "rigs/corsair/corsair-race-pin/rig.json",
+    "parts": 2,
+    "clips": [
+      "Show the course"
+    ]
+  },
+  {
+    "id": "corsair/corsair-bell-buoy",
+    "file": "rigs/corsair/corsair-bell-buoy/rig.json",
+    "parts": 3,
+    "clips": [
+      "Breeze"
+    ]
+  },
+  {
+    "id": "corsair/corsair-sunwing",
+    "file": "rigs/corsair/corsair-sunwing/rig.json",
+    "parts": 10,
+    "clips": [
+      "Soar and beat"
+    ]
+  },
+  {
+    "id": "corsair/corsair-toll-house",
+    "file": "rigs/corsair/corsair-toll-house/rig.json",
+    "parts": 3,
+    "clips": [
+      "Swing the windlasses"
+    ]
+  },
+  {
+    "id": "corsair/corsair-quarter-flag",
+    "file": "rigs/corsair/corsair-quarter-flag/rig.json",
+    "parts": 4,
+    "clips": [
+      "Strike the colours"
+    ]
+  },
+  {
+    "id": "corsair/corsair-carronade",
+    "file": "rigs/corsair/corsair-carronade/rig.json",
+    "parts": 2,
+    "clips": [
+      "The gun rolls in the swell"
+    ]
+  },
+  {
+    "id": "corsair/corsair-lace-sling",
+    "file": "rigs/corsair/corsair-lace-sling/rig.json",
+    "parts": 3,
+    "clips": [
+      "Under load"
+    ]
+  },
+  {
+    "id": "corsair/corsair-serpent-rail",
+    "file": "rigs/corsair/corsair-serpent-rail/rig.json",
+    "parts": 3,
+    "clips": [
+      "The chain lamps swing"
+    ]
+  },
+  {
+    "id": "corsair/corsair-rose-helm",
+    "file": "rigs/corsair/corsair-rose-helm/rig.json",
+    "parts": 2,
+    "clips": [
+      "Hard over"
+    ]
+  },
+  {
+    "id": "corsair/corsair-traveller",
+    "file": "rigs/corsair/corsair-traveller/rig.json",
+    "parts": 4,
+    "clips": [
+      "Carry a chest"
+    ]
+  },
+  {
+    "id": "household/household-luma-counter",
+    "file": "rigs/household/household-luma-counter/rig.json",
+    "parts": 5,
+    "clips": [
+      "evening",
+      "openShop",
+      "makeChange"
+    ]
+  },
+  {
+    "id": "household/household-bower-chestnut",
+    "file": "rigs/household/household-bower-chestnut/rig.json",
+    "parts": 11,
+    "clips": [
+      "breeze"
+    ]
+  },
+  {
+    "id": "household/household-luna-cradle",
+    "file": "rigs/household/household-luna-cradle/rig.json",
+    "parts": 7,
+    "clips": [
+      "turnMobile",
+      "rock"
+    ]
+  },
+  {
+    "id": "household/household-cake-shop",
+    "file": "rigs/household/household-cake-shop/rig.json",
+    "parts": 5,
+    "clips": [
+      "readTogether"
+    ]
+  },
+  {
+    "id": "household/household-painted-canal",
+    "file": "rigs/household/household-painted-canal/rig.json",
+    "parts": 5,
+    "clips": [
+      "readTogether"
+    ]
+  },
+  {
+    "id": "household/household-big-wheel",
+    "file": "rigs/household/household-big-wheel/rig.json",
+    "parts": 8,
+    "clips": [
+      "readTogether"
+    ]
+  },
+  {
+    "id": "household/household-pip",
+    "file": "rigs/household/household-pip/rig.json",
+    "parts": 9,
+    "clips": [
+      "breathe",
+      "peekaboo",
+      "sleep"
+    ]
+  },
+  {
+    "id": "household/household-portico",
+    "file": "rigs/household/household-portico/rig.json",
+    "parts": 10,
+    "clips": [
+      "openAndFold"
+    ]
+  },
+  {
+    "id": "household/household-winch",
+    "file": "rigs/household/household-winch/rig.json",
+    "parts": 2,
+    "clips": [
+      "wind"
+    ]
+  },
+  {
+    "id": "household/household-clover",
+    "file": "rigs/household/household-clover/rig.json",
+    "parts": 23,
+    "clips": [
+      "listen",
+      "trot",
+      "dash",
+      "wag",
+      "noseDown",
+      "sleep",
+      "sit",
+      "spring",
+      "strokeDog",
+      "shakePaw",
+      "fetchBall",
+      "fieldTrial",
+      "passThrough"
+    ]
+  },
+  {
+    "id": "household/household-garden-hurdle",
+    "file": "rigs/household/household-garden-hurdle/rig.json",
+    "parts": 3,
+    "clips": [
+      "swing",
+      "nearGate",
+      "farGate"
+    ]
+  },
+  {
+    "id": "household/household-striped-sock",
+    "file": "rigs/household/household-striped-sock/rig.json",
+    "parts": 6,
+    "clips": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "household/household-birthday-present",
+    "file": "rigs/household/household-birthday-present/rig.json",
+    "parts": 2,
+    "clips": [
+      "unwrap"
+    ]
+  },
+  {
+    "id": "household/household-little-mercer",
+    "file": "rigs/household/household-little-mercer/rig.json",
+    "parts": 8,
+    "clips": [
+      "roundDance"
+    ]
+  },
+  {
+    "id": "household/household-honey-timer",
+    "file": "rigs/household/household-honey-timer/rig.json",
+    "parts": 4,
+    "clips": [
+      "buzz"
+    ]
+  },
+  {
+    "id": "household/household-ballet-box",
+    "file": "rigs/household/household-ballet-box/rig.json",
+    "parts": 4,
+    "clips": [
+      "spin"
+    ]
+  },
+  {
+    "id": "household/household-pocket-planets",
+    "file": "rigs/household/household-pocket-planets/rig.json",
+    "parts": 6,
+    "clips": [
+      "orbit"
+    ]
+  },
+  {
+    "id": "household/household-picnic-cloth",
+    "file": "rigs/household/household-picnic-cloth/rig.json",
+    "parts": 8,
+    "clips": [
+      "unroll"
+    ]
+  },
+  {
+    "id": "household/household-willow-basket",
+    "file": "rigs/household/household-willow-basket/rig.json",
+    "parts": 3,
+    "clips": [
+      "unpack"
+    ]
+  },
+  {
+    "id": "household/household-chaffinch",
+    "file": "rigs/household/household-chaffinch/rig.json",
+    "parts": 5,
+    "clips": [
+      "flight",
+      "peck"
+    ]
+  },
+  {
+    "id": "household/household-twine-mop",
+    "file": "rigs/household/household-twine-mop/rig.json",
+    "parts": 2,
+    "clips": [
+      "sweep",
+      "reach"
+    ]
+  },
+  {
+    "id": "household/household-swallow-bell",
+    "file": "rigs/household/household-swallow-bell/rig.json",
+    "parts": 3,
+    "clips": [
+      "chime"
+    ]
+  },
+  {
+    "id": "household/household-sun-wheel",
+    "file": "rigs/household/household-sun-wheel/rig.json",
+    "parts": 2,
+    "clips": [
+      "breeze"
+    ]
+  },
+  {
+    "id": "household/household-clockwork-thrush",
+    "file": "rigs/household/household-clockwork-thrush/rig.json",
+    "parts": 4,
+    "clips": [
+      "flutter"
+    ]
+  },
+  {
+    "id": "household/household-route-eight",
+    "file": "rigs/household/household-route-eight/rig.json",
+    "parts": 9,
+    "clips": [
+      "drive",
+      "boarding",
+      "pullIn"
+    ]
+  },
+  {
+    "id": "stack-city/stack-city-sunbreak-removals",
+    "file": "rigs/stack-city/stack-city-sunbreak-removals/rig.json",
+    "parts": 6,
+    "clips": [
+      "Drive",
+      "Unload"
+    ]
+  },
+  {
+    "id": "stack-city/stack-city-leila",
+    "file": "rigs/stack-city/stack-city-leila/rig.json",
+    "parts": 9,
+    "clips": [
+      "Walk",
+      "Welcome"
+    ]
+  },
+  {
+    "id": "stack-city/stack-city-tide-pump",
+    "file": "rigs/stack-city/stack-city-tide-pump/rig.json",
+    "parts": 4,
+    "clips": [
+      "Drain"
+    ]
+  },
+  {
+    "id": "stack-city/stack-city-swift-launch",
+    "file": "rigs/stack-city/stack-city-swift-launch/rig.json",
+    "parts": 3,
+    "clips": [
+      "Patrol"
+    ]
+  },
+  {
+    "id": "stack-city/stack-city-sunrunner",
+    "file": "rigs/stack-city/stack-city-sunrunner/rig.json",
+    "parts": 9,
+    "clips": [
+      "Sail",
+      "Bow landing",
+      "Stern landing"
+    ]
+  },
+  {
+    "id": "stack-city/stack-city-saffron-courier",
+    "file": "rigs/stack-city/stack-city-saffron-courier/rig.json",
+    "parts": 14,
+    "clips": [
+      "Pedal",
+      "Right turn"
+    ]
+  },
+  {
+    "id": "stack-city/stack-city-navin",
+    "file": "rigs/stack-city/stack-city-navin/rig.json",
+    "parts": 17,
+    "clips": [
+      "Walk",
+      "Lamp signal"
+    ]
+  },
+  {
+    "id": "stack-city/stack-city-mika",
+    "file": "rigs/stack-city/stack-city-mika/rig.json",
+    "parts": 19,
+    "clips": [
+      "Walk",
+      "Clear the line"
+    ]
+  },
+  {
+    "id": "stack-city/stack-city-inesa",
+    "file": "rigs/stack-city/stack-city-inesa/rig.json",
+    "parts": 18,
+    "clips": [
+      "Walk",
+      "Check the plans"
+    ]
+  },
+  {
+    "id": "stack-city/stack-city-shore-leave",
+    "file": "rigs/stack-city/stack-city-shore-leave/rig.json",
+    "parts": 17,
+    "clips": [
+      "Walk",
+      "Whistle"
+    ]
+  },
+  {
+    "id": "stack-city/stack-city-tiller",
+    "file": "rigs/stack-city/stack-city-tiller/rig.json",
+    "parts": 18,
+    "clips": [
+      "Trot",
+      "Sniff"
+    ]
+  },
+  {
+    "id": "stack-city/stack-city-market-morning",
+    "file": "rigs/stack-city/stack-city-market-morning/rig.json",
+    "parts": 17,
+    "clips": [
+      "Walk",
+      "Check the shopping"
+    ]
+  },
+  {
+    "id": "stack-city/stack-city-bass-case",
+    "file": "rigs/stack-city/stack-city-bass-case/rig.json",
+    "parts": 17,
+    "clips": [
+      "Walk",
+      "Listen"
+    ]
+  },
+  {
+    "id": "stack-city/stack-city-sachi",
+    "file": "rigs/stack-city/stack-city-sachi/rig.json",
+    "parts": 18,
+    "clips": [
+      "Call the lift"
+    ]
+  },
+  {
+    "id": "stack-city/stack-city-gullwing",
+    "file": "rigs/stack-city/stack-city-gullwing/rig.json",
+    "parts": 17,
+    "clips": [
+      "Coast",
+      "S bend",
+      "Left platform",
+      "Right platform"
+    ]
+  },
+  {
+    "id": "stack-city/stack-city-sunburst",
+    "file": "rigs/stack-city/stack-city-sunburst/rig.json",
+    "parts": 6,
+    "clips": [
+      "Cruise",
+      "FigureEight"
+    ]
+  },
+  {
+    "id": "stack-city/stack-city-pelican-crane",
+    "file": "rigs/stack-city/stack-city-pelican-crane/rig.json",
+    "parts": 6,
+    "clips": [
+      "Swing a lintel"
+    ]
   }
 ]

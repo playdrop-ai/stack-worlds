@@ -25,6 +25,14 @@ export function gameLinks(row, theme) {
 export function motionFor(row, clip) {
   if (row.clips.includes(clip)) return clip
   const preview = {
+    'drake/drake-suncrown': 'Flight',
+    'wardens/wardens-ilyra': 'March',
+    'circuit/circuit-sora': 'Hairpin',
+    'venture/venture-founder-amal': 'Pitch',
+    'corsair/corsair-salamander': 'Under way',
+    'zoo/zoo-shelduck': 'Dart',
+    'household/household-luma-counter': 'openShop',
+    'stack-city/stack-city-sunbreak-removals': 'Drive',
     'corsair/corsair-brig': 'Broadside',
     'divinity/divinity-hand': 'grip',
     'diner/diner-nell': 'run',

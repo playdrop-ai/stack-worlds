@@ -25,6 +25,22 @@ const category = {
   icon: 'Pixel icon',
 }
 const stories = {
+  'drake/drake-suncrown':
+    'Watch the elbows as Suncrown flies. Choose Rest to see the wings fold against the body.',
+  'wardens/wardens-ilyra':
+    'Watch the captain march with a shield. Choose Strike to see the timing of the sword arm.',
+  'circuit/circuit-sora':
+    'Turn the car around to face you. Compare the front wheels in Hairpin and Launch.',
+  'venture/venture-founder-amal':
+    'From the first pitch to the first customer call, Amal has a dozen ways to get through a day. Try Pitch, Slump and Cheer.',
+  'corsair/corsair-salamander':
+    'Watch the sails in Under way, then order a Broadside. Try Foundering to see the ship go down.',
+  'zoo/zoo-shelduck':
+    'Watch the bow of the rescue boat in Dart, then compare it with At anchor.',
+  'household/household-luma-counter':
+    'Open the stall and watch the counter. Choose Make Change to see a sale.',
+  'stack-city/stack-city-sunbreak-removals':
+    'Find the sliding door on the moving van. Switch from Drive to Unload to see it open.',
   'corsair/corsair-brig':
     'Choose Broadside to see the guns recoil. Switch to Reef sails and watch the canvas shorten while the masts keep moving.',
   'divinity/divinity-hand':

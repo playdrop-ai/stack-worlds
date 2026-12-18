@@ -12,4 +12,4 @@ Example credit for an edited model
 
 Adjust the last sentence to describe your changes, or omit it for an unchanged copy. Use the attribution only to identify the source. Brand rights, game software, third-party materials and endorsement are outside this grant. This grant applies to the GitHub edition. Files obtained through a different distribution channel carry the license shown there.
 
-The [tools](LICENSE) have an MIT license. The [slicer routines](tools/vendor/LICENSE) retain Daniel White's MIT notice.
+The [tools](LICENSE) have an MIT license. The [slicer routines](https://github.com/playdrop-ai/stack-worlds/blob/main/tools/vendor/LICENSE) retain Daniel White's MIT notice.

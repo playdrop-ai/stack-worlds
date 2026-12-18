@@ -133,6 +133,14 @@ def main():
     order = list(
         dict.fromkeys(
             [
+                "drake/drake-suncrown",
+                "wardens/wardens-ilyra",
+                "circuit/circuit-sora",
+                "venture/venture-founder-amal",
+                "corsair/corsair-salamander",
+                "zoo/zoo-shelduck",
+                "household/household-luma-counter",
+                "stack-city/stack-city-sunbreak-removals",
                 "corsair/corsair-brig",
                 "divinity/divinity-hand",
                 "diner/diner-nell",

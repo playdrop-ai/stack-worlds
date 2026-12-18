@@ -1112,6 +1112,28 @@ footer .wordmark {
     min-width: 214px;
   }
 }
+@media (min-width: 746px) and (max-height: 510px) {
+  .head {
+    height: 58px;
+  }
+  body:not(.expanded) #stage {
+    min-height: clamp(294px, calc(100svh - 70px), 428px);
+  }
+  #detail {
+    padding: 14px 18px;
+  }
+  #name {
+    font-size: clamp(27px, 3.7vw, 37px);
+    margin-top: 6px;
+  }
+  #story {
+    margin-top: 7px;
+    line-height: 1.32;
+  }
+  #facts {
+    margin: 12px 0;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   * {
     transition: none !important;

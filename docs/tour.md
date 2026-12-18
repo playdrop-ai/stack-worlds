@@ -2,7 +2,7 @@
 
 [![Watch 10,000+ free game assets in action. A pirate brig sails past an island with a lighthouse and a pagoda.](img/stack-worlds-film.jpg)](https://www.youtube.com/watch?v=dgInKrOmYBg)
 
-[Watch the film on YouTube](https://www.youtube.com/watch?v=dgInKrOmYBg) · [Open the picture guide](https://raw.githubusercontent.com/playdrop-ai/stack-worlds/main/docs/stack-worlds-guide.pdf) · [Browse all 46 games](../README.md#games) · [Download a themed pack](packs.md)
+[Watch the film on YouTube](https://www.youtube.com/watch?v=dgInKrOmYBg) · [Open the picture guide](https://raw.githubusercontent.com/playdrop-ai/stack-worlds/main/docs/stack-worlds-guide.pdf) · [Browse all 50 games](../README.md#games) · [Download a themed pack](packs.md)
 
 Start at a timestamp, then open a model to turn it in 3D, repaint it or download a copy. Icons open as flat pixel art.
 

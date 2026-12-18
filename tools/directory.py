@@ -52,13 +52,15 @@ def main():
         "",
         "## Models arranged in scenes",
         "",
-        f"Open an [Atlas scene]({release}/stack-worlds-atlas-sets.zip) and choose **In motion** to see the moving parts together. You can also download the [Frontier scenes](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-frontier-sets.zip) or the [Arcade scenes](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-arcade-sets.zip). See [how to take out one model](../tools/layouts/README.md).",
+        f"Open a [Forge scene]({release}/stack-worlds-forge-sets.zip) and choose **In motion** to see the moving parts together. Earlier downloads include the [Atlas scenes](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-atlas-sets.zip), [Frontier scenes](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.2.0/stack-worlds-frontier-sets.zip) or the [Arcade scenes](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.1.0/stack-worlds-arcade-sets.zip). See [how to take out one model](../tools/layouts/README.md).",
         "",
         "## By theme",
         "",
-        f"Choose a title for the interactive gallery, a ZIP for the editable sources and exports, or a PlayDrop page for individual assets. All {len(main_ids):,} designs appear once in the table. Sizes are compressed decimal units.",
+        f"Choose a title for the interactive gallery, a ZIP for the editable sources and exports, or a PlayDrop page for individual assets. All {len(main_ids):,} designs appear once in the table. Sizes are compressed decimal units. On PlayDrop you can find the blue lotus from Temple Gardens in [Brightport Waterfront]({PACK}-brightport-river). The earlier [2D sheets]({PACK}-sprite-views) have their own download.",
     ]
     sections = {
+        "mournquay": "Fantasy campaigns, dragon flights, motor racing and startups",
+        "puddlewild-river": "Rescue boats, captains, neighbors and waterfronts",
         "saltgale": "Ships, armies and island kingdoms",
         "goldcart": "Studios, homes, diners and farmland",
         "orbital-front": "Alien worlds, lost kingdoms and racing circuits",

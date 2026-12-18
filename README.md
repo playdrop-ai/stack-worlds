@@ -1,30 +1,42 @@
 # Stack Worlds
 
-[![Stack Worlds. Watch the 2:34 film on YouTube. A brig passes the lighthouse under a golden bird.](docs/img/atlas.png)](https://www.youtube.com/watch?v=dgInKrOmYBg)
+[![Stack Worlds. Watch the 2:34 film on YouTube. A dragon flies above a captain with a sword and shield, a city building and a red sports car.](docs/img/forge.png)](https://www.youtube.com/watch?v=dgInKrOmYBg)
 
 [Watch the 2:34 film on YouTube](https://www.youtube.com/watch?v=dgInKrOmYBg) · [Find a scene, play its game and open a model](docs/tour.md)
 
-**[Explore the models in 3D](https://playdrop-ai.github.io/stack-worlds/)** · [Get the complete collection](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-all.zip) · [Pick a smaller pack](docs/packs.md) · [View on PlayDrop](https://www.playdrop.ai/asset-packs/olivier/stack-worlds)
+**[Explore the models in 3D](https://playdrop-ai.github.io/stack-worlds/)** · [Get the complete collection](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.4.0/stack-worlds-all.zip) · [Pick a smaller pack](docs/packs.md) · [View on PlayDrop](https://www.playdrop.ai/asset-packs/olivier/stack-worlds)
 
-Reef a ship’s sails, open a diner or give a wyvern a place to land. Explore **10,094 free game assets** in stacked pixels, including 9,118 original designs from [46 games](#games). Paint a model in your team colors and bring it into your own game.
+Set a dragon in flight, build a racing paddock or furnish your first office. Explore **11,314 free game assets** in stacked pixels, including 10,338 original designs from [50 games](#games). Paint a model in your team colors and bring it into your own game.
 
 The art is free for personal and commercial use with [credit](#license). Get editable VOX files, animated GLBs and transparent PNGs. The tools are open source under the MIT license.
 
 | What you need | What you get |
 | --- | --- |
-| A skyline | 2,620 buildings and structures, from a market stall to the Eiffel Tower |
-| Life in the streets | 1,975 animals, characters and vehicles |
-| The little details | 2,993 props, plants and pieces of scenery |
-| A game interface | [1,530 transparent pixel icons](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-icons.zip) |
-| Movement | [1,108 animated models, 3,867 named clips and four towns for Moru](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-motion.zip) |
+| A skyline | 2,845 buildings and structures, from a market stall to the Eiffel Tower |
+| Life in the streets | 2,141 animals, characters and vehicles |
+| The little details | 3,418 props, plants and pieces of scenery |
+| A game interface | [1,934 transparent pixel icons](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.4.0/stack-worlds-icons.zip) |
+| Movement | [1,363 animated models, 4,819 named clips and four towns for Moru](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.4.0/stack-worlds-motion.zip) |
 
 **[Try five ships in Godot 4.6](examples/godot-ships).** Open the project and press F5. Fire a broadside, reef the sails or drag a ship into your own scene.
 
-The moving models are alternate versions. The [1,016 variants, parts and earlier studies](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-extras.zip) and [190 ground tiles](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-tiles.zip) are separate from the 9,118 designs.
+The moving models are alternate versions. The [1,016 variants, parts and earlier studies](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.4.0/stack-worlds-extras.zip) and [190 ground tiles](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.4.0/stack-worlds-tiles.zip) are separate from the 10,338 designs.
 
 [Watch the Atlas trailer](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-atlas-landscape.mp4) · [Vertical cut](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-atlas-portrait.mp4) · [Watch the one-minute making of](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.0.0/making-stack-worlds-landscape.mp4) · [Read the illustrated guide](docs/making.md)
 
-## New in 2.3
+## New in 2.4
+
+[Forge](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.4.0/stack-worlds-forge-sets.zip) adds 1,220 designs, including 255 animated models. Browse them in 52 glTF scenes and 7 icon sheets. The collection includes four new games and additions to the zoo, fleet, neighborhood, city and temple gardens.
+
+- Compare [Suncrown in flight](https://playdrop-ai.github.io/stack-worlds/#model=drake%2Fdrake-suncrown&clip=Flight) with [the same dragon at rest](https://playdrop-ai.github.io/stack-worlds/#model=drake%2Fdrake-suncrown&clip=Rest). Orbit the shoulder to see how the wing folds.
+- Watch [Ilyra strike](https://playdrop-ai.github.io/stack-worlds/#model=wardens%2Fwardens-ilyra&clip=Strike) and [Sora take a hairpin](https://playdrop-ai.github.io/stack-worlds/#model=circuit%2Fcircuit-sora&clip=Hairpin). Import the GLB to keep the child joints in place.
+- Follow [Amal at the keyboard](https://playdrop-ai.github.io/stack-worlds/#model=venture%2Fventure-founder-amal&clip=Type) into [a pitch to investors](https://playdrop-ai.github.io/stack-worlds/#model=venture%2Fventure-founder-amal&clip=Pitch). Pick a pose for the same character in different scenes.
+
+Some actions play once. When a glTF animation has `extras.loop` set to `false`, hold its last pose until the next action. [See the playback example](docs/format.md).
+
+Need the original 2D exports from PlayDrop? [Download the sprite sheets and interface art separately](https://www.playdrop.ai/asset-packs/olivier/stack-worlds-sprite-views). Earlier version links still work.
+
+## Atlas in 2.3
 
 The [Atlas collection](https://github.com/playdrop-ai/stack-worlds/releases/download/v2.3.0/stack-worlds-atlas-sets.zip) brings 1,509 designs from ten more games. The archive contains 63 glTF displays and 8 grids of transparent icons. The 292 moving models have 1,491 named clips.
 
@@ -50,7 +62,7 @@ Open a GLB display and select **In motion** to animate the cast together. [Take 
 
 ## Inventory
 
-The 10,094 distinct assets include 9,118 main designs, 762 additional models and parts, 30 variants and 184 ground tiles. Some early studies and tiles appear in several folders. We excluded 230 repeats along with alternate file formats, previews, animation clips and the separate pieces of each rig. Run [`python tools/count_art.py`](tools/count_art.py) to reproduce the total from the source artwork. It compares the colors and positions of the visible pixels or voxels, ignoring empty margins.
+The 11,314 distinct assets include 10,338 main designs, 762 additional models and parts, 30 variants and 184 ground tiles. Some early studies and tiles appear in several folders. We excluded 230 repeats along with alternate file formats, previews, animation clips and the separate pieces of each rig. Run [`python tools/count_art.py`](tools/count_art.py) to reproduce the total from the source artwork. It compares the colors and positions of the visible pixels or voxels, ignoring empty margins.
 
 ## More ways to build
 
@@ -128,6 +140,10 @@ Choose a game on the left to play it. The links on the right open individual mod
 
 | Play | Look for |
 | --- | --- |
+| [Pyrevow – Dragon Raids](https://www.playdrop.ai/@olivier/pyrevow-dragon-raids) | [Suncrown](https://playdrop-ai.github.io/stack-worlds/#model=drake%2Fdrake-suncrown&clip=Inferno), dragon nests, fortified gates and tower defenses |
+| [Pitchfloor — Startup Tycoon](https://www.playdrop.ai/@olivier/pitchfloor-startup-tycoon) | [Amal](https://playdrop-ai.github.io/stack-worlds/#model=venture%2Fventure-founder-amal&clip=Pitch), founder portraits, office chairs and a phone booth |
+| [Wardens of Mournquay – Fantasy RTS](https://www.playdrop.ai/@olivier/wardens-of-mournquay) | [Captain Ilyra](https://playdrop-ai.github.io/stack-worlds/#model=wardens%2Fwardens-ilyra&clip=March), siege engines, barracks and sentries |
+| [Crestshift Circuit Racing](https://www.playdrop.ai/@olivier/crestshift-circuit-racing) | [Sora](https://playdrop-ai.github.io/stack-worlds/#model=circuit%2Fcircuit-sora&clip=Launch), race cars, grandstands and pit lane equipment |
 | [Saltgale – Pirate Ship Adventure](https://www.playdrop.ai/@olivier/saltgale-pirate-ship-adventure) | [Rook’s brig](https://playdrop-ai.github.io/stack-worlds/#model=corsair%2Fcorsair-brig&clip=Broadside), cannon batteries, sails and a lighthouse |
 | [Oathwheel – Slot Army Roguelite](https://www.playdrop.ai/@olivier/oathwheel-slot-army-roguelite) | The [Lion Gate sentinel](https://playdrop-ai.github.io/stack-worlds/#model=reelguard%2Freelguard-guard&clip=Strike), the Sapphire drake and battle emblems |
 | [Brasswater – Modern Combat RTS](https://www.playdrop.ai/@olivier/brasswater-modern-combat-rts) | A rescue specialist, a [Bastion crawler](https://playdrop-ai.github.io/stack-worlds/#model=frontline%2Ffrontline-bastion&clip=Traverse) and a pumping station |
